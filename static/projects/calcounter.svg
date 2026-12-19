@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+  <title id="t">CalCounter</title>
+  <desc id="d">Calorie and nutrition tracker with micronutrients, barcode scanner and recipes, built with Flutter.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#05261a"/><stop offset="1" stop-color="#0a0f16"/></linearGradient>
+    <linearGradient id="br" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4ade80"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+    <radialGradient id="gl" cx=".3" cy=".2" r=".8"><stop stop-color="#22c55e" stop-opacity=".22"/><stop offset="1" stop-color="#22c55e" stop-opacity="0"/></radialGradient>
+    <filter id="g"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#gl)"/>
+
+  <!-- app icon -->
+  <g transform="translate(150 150)">
+    <rect width="300" height="300" rx="68" fill="#080f0b" stroke="#22c55e" stroke-opacity=".35" stroke-width="3"/>
+    <circle cx="150" cy="150" r="92" fill="none" stroke="#22c55e" stroke-width="26" stroke-opacity=".22"/>
+    <circle cx="150" cy="150" r="92" fill="none" stroke="#4ade80" stroke-width="26"
+            stroke-dasharray="430 150" stroke-linecap="round" transform="rotate(-40 150 150)" filter="url(#g)"/>
+    <text x="150" y="176" text-anchor="middle" font-family="Vazirmatn,system-ui,sans-serif"
+          font-size="96" font-weight="800" fill="#86efac">C</text>
+  </g>
+
+  <text x="540" y="250" font-family="Vazirmatn,system-ui,sans-serif" font-size="94" font-weight="700" fill="#86efac">CalCounter</text>
+  <text x="540" y="318" font-family="Vazirmatn,system-ui,sans-serif" font-size="31" fill="#a7f3d0" fill-opacity=".92">شمارش کالری، ساده و دقیق</text>
+  <g font-family="Vazirmatn,system-ui,sans-serif" font-size="27" fill="#93b3a6">
+    <text x="540" y="390">۳۵+ ریزمغذی · اسکنر بارکد</text>
+    <text x="540" y="434">دستور پخت · هدف روزانه</text>
+    <text x="540" y="486" fill="#4ade80">فلاتر · Dart · SQLite</text>
+  </g>
+  <rect x="540" y="520" width="248" height="4" rx="2" fill="#22c55e" fill-opacity=".5"/>
+</svg>

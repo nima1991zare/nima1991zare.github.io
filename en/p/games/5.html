@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta name="nima-mode" content="static">
+  <meta name="nima-api-base" content="https://nimabuilds.pythonanywhere.com">
+  <meta name="nima-static-whatsapp" content="https://wa.me/989176057349">
+  <meta name="nima-static-email" content="nima1991zare@gmail.com">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Kelimeh — Nima</title>
+  <meta name="description" content="A Persian word-game suite built in Unity: Wordle, Spelling Bee, Connections, Letter Boxed and Mini Crossword share one deterministic solver engine and a frequ">
+  <meta name="author" content="Nima Zare">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#050810">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="product">
+  <meta property="og:site_name" content="Nima — Full-Stack Developer">
+  <meta property="og:title" content="Kelimeh">
+  <meta property="og:description" content="A Persian word-game suite built in Unity: Wordle, Spelling Bee, Connections, Letter Boxed and Mini Crossword share one deterministic solver engine and a frequ">
+  <meta property="og:url" content="https://nimabuild.podu.dev/en/p/games/5">
+  <meta property="og:image" content="https://nimabuild.podu.dev/static/projects/kelimeh.jpg">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="fa_IR">
+  <meta name="twitter:image" content="https://nimabuild.podu.dev/static/projects/kelimeh.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kelimeh">
+  <meta name="twitter:description" content="A Persian word-game suite built in Unity: Wordle, Spelling Bee, Connections, Letter Boxed and Mini Crossword share one deterministic solver engine and a frequ">
+  <link rel="canonical" href="https://nimabuild.podu.dev/en/p/games/5">
+  <link rel="alternate" hreflang="fa" href="https://nimabuild.podu.dev/p/games/5">
+  <link rel="alternate" hreflang="en" href="https://nimabuild.podu.dev/en/p/games/5">
+  <link rel="alternate" hreflang="x-default" href="https://nimabuild.podu.dev/p/games/5">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "Kelimeh", "description": "A Persian word-game suite built in Unity: Wordle, Spelling Bee, Connections, Letter Boxed and Mini Crossword share one deterministic solver engine and a frequency-tiered corpus. The architecture is ready; the corpus is the current release gate.", "image": "https://nimabuild.podu.dev/static/projects/kelimeh.jpg", "url": "https://nimabuild.podu.dev/en/p/games/5", "inLanguage": "en-US", "creator": {"@type": "Person", "name": "Nima Zare", "url": "https://nimabuild.podu.dev/", "jobTitle": "Full-Stack Developer & Product Builder"}, "alternateName": "کلمه"}</script>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-readable summary">
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="/static/icons/apple-touch-icon.png">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="/static/fonts/spacegrotesk_v22_V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="/static/fonts/dmsans_v17_rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="/static/fonts/vazirmatn_v16_Dxxo8j6PP2D_kU2muijlGMWWMmk.woff2">
+  <link rel="stylesheet" href="/static/css/fonts.css">
+  <link rel="stylesheet" href="/static/css/product.css?v=7">
+  <link rel="stylesheet" href="/static/css/dark.css?v=14">
+  <link rel="stylesheet" href="/static/css/particles.css?v=3">
+  <script src="/static/js/theme.js?v=3"></script>
+</head>
+<body class="product-page" id="top" data-particle-phase="2">
+  <canvas id="morph-canvas" aria-hidden="true"></canvas>
+  <div class="particle-vignette" aria-hidden="true"></div>
+  <div class="particle-noise" aria-hidden="true"></div>
+  <div class="pd-progress" id="pd-progress" aria-hidden="true"></div>
+  <div class="pd-cursor-glow" id="pd-cursor-glow" aria-hidden="true"></div>
+
+  <header class="pd-topbar" id="pd-topbar">
+    <a class="pd-brand" href="/">
+      <img src="/static/icons/logo-mark.png" alt="" width="36" height="36">
+      <span class="pd-brand-text"><b>NIMA</b><small data-i18n="pd.brand">Product studio</small></span>
+    </a>
+    <div class="pd-top-actions">
+      <a class="pd-back" id="pd-back" href="/">← All work</a>
+      <button class="pd-lang" id="lang-switch" type="button" aria-label="Switch language — EN / فا">
+        <span class="lang-opt" data-lang="en">EN</span><span class="pd-lang-sep">/</span><span class="lang-opt" data-lang="fa">فا</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="pd-wrap">
+    <section class="pd-hero">
+      <div class="pd-media-col">
+        <figure class="pd-media" id="pd-media">
+          <div class="pd-media-bar">
+            <span class="pd-dots"><i></i><i></i><i></i></span>
+            <span class="pd-media-url" id="pd-media-url">nima.dev</span>
+            <span class="pd-media-live"><i></i><span data-i18n="pd.preview">Preview</span></span>
+          </div>
+          <div class="pd-media-screen" id="pd-media-screen">
+            <img src="/static/projects/kelimeh.jpg" alt="Kelimeh" width="1200" height="675">
+          </div>
+          <figcaption class="pd-media-foot">
+            <span id="pd-media-caption"></span>
+            <span id="pd-media-code"></span>
+          </figcaption>
+        </figure>
+        <div class="pd-media-note">
+          <span class="pd-media-note-dot"></span>
+          <span id="pd-media-note-text">Real interface, real data.</span>
+        </div>
+      </div>
+
+      <div class="pd-info">
+        <span class="pd-badge" id="pd-badge">GAME</span>
+        <h1 class="pd-title" id="pd-title">Kelimeh</h1>
+        <p class="pd-tagline" id="pd-tagline"></p>
+        <div class="pd-price-row">
+          <p class="pd-price" id="pd-price"></p>
+          <span class="pd-availability" id="pd-availability"></span>
+        </div>
+        <p class="pd-desc" id="pd-desc">A Persian word-game suite built in Unity: Wordle, Spelling Bee, Connections, Letter Boxed and Mini Crossword share one deterministic solver engine and a frequency-tiered corpus. The architecture is ready; the corpus is the current release gate.</p>
+        <div class="vtech pd-tech" id="pd-tech"><span>Unity</span><span>C#</span><span>.NET</span><span>Word games</span></div>
+        <div class="pd-actions" id="pd-actions"></div>
+        <div class="pd-trust" id="pd-trust">
+          <div><b>01</b><span data-i18n="pd.trustOnRequest">Source available on request</span></div>
+          <div><b>02</b><span data-i18n="pd.trustSetup">Setup notes, not guesswork</span></div>
+          <div><b>03</b><span data-i18n="pd.trustCustom">One design pass</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pd-section pd-reveal" id="pd-why">
+      <div class="pd-kicker"><span></span><p data-i18n="pd.whyKicker">Why it exists</p></div>
+      <div class="pd-why-grid">
+        <h2 id="pd-why-title"></h2>
+        <ul class="pd-benefits" id="pd-benefits"></ul>
+      </div>
+      <div class="pd-best">
+        <span data-i18n="pd.bestFor">Best for</span>
+        <p id="pd-best-for"></p>
+      </div>
+    </section>
+
+    <section class="pd-section pd-reveal" id="pd-demo">
+      <div class="pd-demo-head">
+        <div>
+          <div class="pd-kicker"><span></span><p id="pd-demo-kicker">Live demo</p></div>
+          <h2 id="pd-demo-title"></h2>
+        </div>
+        <a class="pd-text-link" id="pd-demo-open" href="#" target="_blank" rel="noopener"><span data-i18n="pd.openDemo">Open full demo</span><span>↗</span></a>
+      </div>
+      <div class="pd-demo-shell" id="pd-demo-shell">
+        <div class="pd-demo-bar">
+          <span class="pd-dots"><i></i><i></i><i></i></span>
+          <span class="pd-demo-url" id="pd-demo-url">nima.dev/demo</span>
+          <span class="pd-demo-live" id="pd-demo-kind"><i></i><span>LIVE</span></span>
+        </div>
+        <div class="pd-demo-stage" id="pd-demo-stage">
+          <img id="pd-demo-poster" alt="" loading="lazy" width="1200" height="675">
+          <button class="pd-demo-play" id="pd-demo-play" type="button">
+            <span class="pd-play-icon" aria-hidden="true"></span>
+            <span class="pd-play-copy"><b data-i18n="pd.launchDemo">Launch interactive demo</b><small data-i18n="pd.launchHint">Loads right here, no new tab.</small></span>
+          </button>
+          <div class="pd-demo-loading" id="pd-demo-loading" hidden><span></span><b data-i18n="pd.loadingDemo">Loading the demo…</b></div>
+          <div class="pd-demo-empty" id="pd-demo-empty" hidden>
+            <span data-i18n="pd.noDemo">Interactive demo available on request.</span>
+            <a href="#pd-cta" data-i18n="pd.askDemo">Ask for a walkthrough</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pd-section pd-reveal" id="pd-includes-section">
+      <div class="pd-includes-head">
+        <div>
+          <div class="pd-kicker"><span></span><p data-i18n="pd.includesKicker">What you get</p></div>
+          <h2 id="pd-includes-title"></h2>
+        </div>
+        <p class="pd-includes-note" id="pd-includes-note"></p>
+      </div>
+      <ul class="pd-includes" id="pd-includes"></ul>
+    </section>
+
+    <section class="pd-section pd-reveal pd-source" id="pd-source" hidden>
+      <div class="pd-kicker"><span></span><p data-i18n="pd.sourceKicker">Source</p></div>
+      <a class="pd-source-card" id="pd-source-link" target="_blank" rel="noopener" hidden>
+        <span class="pd-source-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-1.9c-3.1.67-3.76-1.5-3.76-1.5-.5-1.3-1.24-1.65-1.24-1.65-1.02-.7.08-.68.08-.68 1.12.08 1.71 1.16 1.71 1.16 1 1.72 2.62 1.22 3.26.93.1-.72.39-1.22.71-1.5-2.48-.28-5.08-1.24-5.08-5.52 0-1.22.43-2.22 1.14-3-.11-.28-.5-1.42.11-2.96 0 0 .94-.3 3.07 1.15a10.6 10.6 0 0 1 5.6 0c2.13-1.45 3.07-1.15 3.07-1.15.61 1.54.22 2.68.11 2.96.71.78 1.14 1.78 1.14 3 0 4.3-2.6 5.24-5.09 5.52.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg>
+        </span>
+        <span class="pd-source-copy">
+          <span class="pd-source-kicker" data-i18n="pd.publicRepo">Public repository</span>
+          <b id="pd-source-repo"></b>
+          <small id="pd-source-meta"></small>
+        </span>
+        <span class="pd-source-link"><span data-i18n="pd.viewRepo">View repository</span><span>↗</span></span>
+      </a>
+      <div class="pd-source-card" id="pd-source-fallback" hidden>
+        <span class="pd-source-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-1.9c-3.1.67-3.76-1.5-3.76-1.5-.5-1.3-1.24-1.65-1.24-1.65-1.02-.7.08-.68.08-.68 1.12.08 1.71 1.16 1.71 1.16 1 1.72 2.62 1.22 3.26.93.1-.72.39-1.22.71-1.5-2.48-.28-5.08-1.24-5.08-5.52 0-1.22.43-2.22 1.14-3-.11-.28-.5-1.42.11-2.96 0 0 .94-.3 3.07 1.15a10.6 10.6 0 0 1 5.6 0c2.13-1.45 3.07-1.15 3.07-1.15.61 1.54.22 2.68.11 2.96.71.78 1.14 1.78 1.14 3 0 4.3-2.6 5.24-5.09 5.52.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg>
+        </span>
+        <span class="pd-source-copy">
+          <span class="pd-source-kicker" data-i18n="pd.sourceKicker">Source</span>
+          <b data-i18n="pd.trustOnRequest">Source available on request</b>
+          <small data-i18n="pd.sourceOnRequestNote">Code and handover terms are agreed in the proposal.</small>
+        </span>
+      </div>
+    </section>
+
+    <section class="pd-section pd-reveal pd-related" id="pd-related">
+      <div class="pd-related-head">
+        <div class="pd-kicker"><span></span><p data-i18n="pd.relatedKicker">Keep looking</p></div>
+        <h2 data-i18n="pd.relatedTitle">More from the archive.</h2>
+      </div>
+      <div class="pd-related-grid" id="pd-related-grid"></div>
+    </section>
+
+    <section class="pd-cta pd-reveal" id="pd-cta">
+      <div class="pd-cta-copy">
+        <span class="pd-cta-kicker" data-i18n="pd.ctaKicker">Make it yours</span>
+        <h2 data-i18n="pd.ctaTitle">Want this, adapted to your brand?</h2>
+        <p data-i18n="pd.ctaBody">Send the product name and what should change. I will reply with scope, timeline and a fixed price — not a discovery call.</p>
+      </div>
+      <div class="pd-cta-actions">
+        <a class="pd-btn pd-btn-light" id="pd-cta-primary" href="/start"><span data-i18n="pd.startProject">Start a project</span><span>↗</span></a>
+        <a class="pd-cta-back" id="pd-cta-secondary" href="/"><span data-i18n="pd.backWork">Back to all work</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pd-footer">
+    <a class="pd-brand pd-brand-foot" href="/">
+      <img src="/static/icons/logo-mark.png" alt="" width="28" height="28">
+      <span class="pd-brand-text"><b>NIMA</b><small data-i18n="pd.brand">Product studio</small></span>
+    </a>
+    <p>© <span id="year"></span> NIMA — <span data-i18n="pd.footer">Designed, built and shipped by one person.</span></p>
+    <div class="pd-footer-links">
+      <a id="pd-services-link" href="/capabilities"><span data-i18n="pd.services">Services</span></a>
+      <a href="https://github.com/nimabuild" target="_blank" rel="noopener"><span data-i18n="nav.opensource">Open Source</span></a>
+      <a id="pd-resume-link" href="/static/docs/Nima-Zare-Resume-FA-2026.pdf" target="_blank" rel="noopener"><span data-i18n="pd.resume">Resume</span></a>
+      <a class="pd-top-link" href="#top"><span data-i18n="pd.top">Back to top</span><span>↑</span></a>
+    </div>
+  </footer>
+
+  <script id="product-data" type="application/json">{"type": "games", "id": 5, "title_en": "Kelimeh", "title_fa": "کلمه", "desc_en": "A Persian word-game suite built in Unity: Wordle, Spelling Bee, Connections, Letter Boxed and Mini Crossword share one deterministic solver engine and a frequency-tiered corpus. The architecture is ready; the corpus is the current release gate.", "desc_fa": "مجموعه بازی‌های کلمهٔ فارسی با Unity: وردل، زنبور کلمات، اتصال‌ها، جعبهٔ حروف و جدول کوچک، همه روی یک موتور حل‌کنندهٔ قطعی و یک پیکرهٔ واژگان سطح‌بندی‌شده. معماری آماده است و پیکرهٔ واژگان، دروازهٔ انتشار فعلی است.", "tech": "Unity · C# · .NET · Word games", "price": 0.0, "currency": "IRT", "buyable": 0, "url": "https://github.com/nimabuild/kelimeh", "repo_url": "https://github.com/nimabuild/kelimeh", "demo_url": "/static/demos/kelimeh/", "demo_kind": "prototype", "demo_only": false, "image": "/static/projects/kelimeh.jpg", "copy": {"en": {"tagline": "Five Persian word games. One solver.", "benefits": ["Wordle, Spelling Bee, Connections, Letter Boxed and Mini Crossword.", "A deterministic engine and a frequency-tiered Persian corpus.", "Unity architecture that is ready for the content release gate."], "best_for": "Publishers and studios looking for a Persian word-game platform, not a demo."}, "fa": {"tagline": "پنج بازی کلمه فارسی. یک حل‌کننده.", "benefits": ["وردل، زنبور کلمات، اتصال‌ها، جعبه حروف و جدول کوچک.", "موتور قطعی و پیکره واژگان فارسی سطح‌بندی‌شده بر اساس بسامد.", "معماری Unity آماده عبور از دروازه انتشار محتوا."], "best_for": "ناشرها و استودیوهایی که پلتفرم بازی کلمه فارسی می‌خواهند، نه یک دمو."}}, "related": [{"id": 1, "title_en": "Terrain Painter", "title_fa": "نقاش زمین", "desc_en": "Draw the ground under a rolling ball to keep it alive. Ink is limited, strokes crumble after seconds, and the physics run at a fixed 120 Hz. A complete HTML5 arcade game in a single file — touch and mouse ready, zero dependencies.", "desc_fa": "زیر توپِ در حال حرکت زمین بکشید تا زنده بماند. جوهر محدود است، خط‌ها بعد از چند ثانیه فرو می‌ریزند و فیزیک بازی با نرخ ثابت ۱۲۰ هرتز اجرا می‌شود. یک بازی آرکید کامل HTML5 در یک فایل — سازگار با لمس و ماوس، بدون هیچ وابستگی.", "image": "/static/projects/terrain-painter.png", "tech": "HTML5 Canvas · JavaScript · Web Audio", "demo_url": "/static/demos/terrain-painter/index.html"}, {"id": 2, "title_en": "Sound Dash", "title_fa": "ساند دَش", "desc_en": "A 3D lane-runner driven by YOUR music. Pick any song on your device — the game analyses beats, BPM and energy offline, then builds an obstacle course perfectly synced to the track. Endless content, fully offline. Built in Godot 4.", "desc_fa": "یک بازی سه‌بعدی لِین‌رانر که با موسیقیِ خودِ شما اجرا می‌شود. هر آهنگی را انتخاب کنید — بازی ضرب‌ها، BPM و انرژی را آفلاین تحلیل می‌کند و مسیر موانع را دقیقاً هماهنگ با آهنگ می‌سازد. محتوای بی‌پایان، کاملاً آفلاین. ساخته‌شده با Godot 4.", "image": "/static/projects/sound-dash.png", "tech": "Godot 4 · GDScript · Audio DSP", "demo_url": "/static/demos/sound-dash/index.html"}, {"id": 4, "title_en": "Shadow Runner", "title_fa": "شدو رانر", "desc_en": "A cross-platform 3D stealth runner set in a city where safety moves with the sun. Survive exposure, dash between shadows, collect relics and master 1,000 deterministic levels across 50 districts. Includes six characters, two camera views, touch controls and offline PWA support.", "desc_fa": "یک رانر مخفی‌کاری سه‌بعدی چندسکویی در شهری که منطقه امن آن با خورشید جابه‌جا می‌شود. بین سایه‌ها حرکت کنید، از نور جان سالم به در ببرید و در ۱۰۰۰ مرحله قطعی در ۵۰ منطقه پیش بروید. دارای شش شخصیت، دو نمای دوربین، کنترل لمسی و اجرای آفلاین.", "image": "/static/projects/shadow-runner.svg", "tech": "Three.js · JavaScript · Vite · Capacitor · PWA", "demo_url": "/static/demos/shadow-runner/index.html"}]}</script>
+  <script src="/static/js/i18n.js?v=51"></script>
+  <script src="/static/js/morph.js?v=23"></script>
+  <script src="/static/js/particles.js?v=2"></script>
+  <script src="/static/js/product.js?v=11"></script>
+</body>
+</html>

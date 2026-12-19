@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta name="nima-mode" content="static">
+  <meta name="nima-api-base" content="https://nimabuilds.pythonanywhere.com">
+  <meta name="nima-static-whatsapp" content="https://wa.me/989176057349">
+  <meta name="nima-static-email" content="nima1991zare@gmail.com">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Instagram DM Order Automation — Nima</title>
+  <meta name="description" content="Persian-first product replies and order capture from Instagram DMs, managed through a Telegram admin bot.">
+  <meta name="author" content="Nima Zare">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#050810">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="product">
+  <meta property="og:site_name" content="Nima — Full-Stack Developer">
+  <meta property="og:title" content="Instagram DM Order Automation">
+  <meta property="og:description" content="Persian-first product replies and order capture from Instagram DMs, managed through a Telegram admin bot.">
+  <meta property="og:url" content="https://nimabuild.podu.dev/en/p/bots/3">
+  <meta property="og:image" content="https://nimabuild.podu.dev/static/icons/og-image.png">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="fa_IR">
+  <meta name="twitter:image" content="https://nimabuild.podu.dev/static/icons/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Instagram DM Order Automation">
+  <meta name="twitter:description" content="Persian-first product replies and order capture from Instagram DMs, managed through a Telegram admin bot.">
+  <link rel="canonical" href="https://nimabuild.podu.dev/en/p/bots/3">
+  <link rel="alternate" hreflang="fa" href="https://nimabuild.podu.dev/p/bots/3">
+  <link rel="alternate" hreflang="en" href="https://nimabuild.podu.dev/en/p/bots/3">
+  <link rel="alternate" hreflang="x-default" href="https://nimabuild.podu.dev/p/bots/3">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "Instagram DM Order Automation", "description": "Persian-first product replies and order capture from Instagram DMs, managed through a Telegram admin bot.", "image": "https://nimabuild.podu.dev/static/icons/og-image.png", "url": "https://nimabuild.podu.dev/en/p/bots/3", "inLanguage": "en-US", "creator": {"@type": "Person", "name": "Nima Zare", "url": "https://nimabuild.podu.dev/", "jobTitle": "Full-Stack Developer & Product Builder"}, "alternateName": "اتوماسیون سفارش دایرکت اینستاگرام"}</script>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-readable summary">
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="/static/icons/apple-touch-icon.png">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="/static/fonts/spacegrotesk_v22_V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="/static/fonts/dmsans_v17_rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="/static/fonts/vazirmatn_v16_Dxxo8j6PP2D_kU2muijlGMWWMmk.woff2">
+  <link rel="stylesheet" href="/static/css/fonts.css">
+  <link rel="stylesheet" href="/static/css/product.css?v=7">
+  <link rel="stylesheet" href="/static/css/dark.css?v=14">
+  <link rel="stylesheet" href="/static/css/particles.css?v=3">
+  <script src="/static/js/theme.js?v=3"></script>
+</head>
+<body class="product-page" id="top" data-particle-phase="2">
+  <canvas id="morph-canvas" aria-hidden="true"></canvas>
+  <div class="particle-vignette" aria-hidden="true"></div>
+  <div class="particle-noise" aria-hidden="true"></div>
+  <div class="pd-progress" id="pd-progress" aria-hidden="true"></div>
+  <div class="pd-cursor-glow" id="pd-cursor-glow" aria-hidden="true"></div>
+
+  <header class="pd-topbar" id="pd-topbar">
+    <a class="pd-brand" href="/">
+      <img src="/static/icons/logo-mark.png" alt="" width="36" height="36">
+      <span class="pd-brand-text"><b>NIMA</b><small data-i18n="pd.brand">Product studio</small></span>
+    </a>
+    <div class="pd-top-actions">
+      <a class="pd-back" id="pd-back" href="/">← All work</a>
+      <button class="pd-lang" id="lang-switch" type="button" aria-label="Switch language — EN / فا">
+        <span class="lang-opt" data-lang="en">EN</span><span class="pd-lang-sep">/</span><span class="lang-opt" data-lang="fa">فا</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="pd-wrap">
+    <section class="pd-hero">
+      <div class="pd-media-col">
+        <figure class="pd-media" id="pd-media">
+          <div class="pd-media-bar">
+            <span class="pd-dots"><i></i><i></i><i></i></span>
+            <span class="pd-media-url" id="pd-media-url">nima.dev</span>
+            <span class="pd-media-live"><i></i><span data-i18n="pd.preview">Preview</span></span>
+          </div>
+          <div class="pd-media-screen" id="pd-media-screen">
+            <img src="/static/projects/instagram-dm-automation.svg" alt="Instagram DM Order Automation" width="1200" height="675">
+          </div>
+          <figcaption class="pd-media-foot">
+            <span id="pd-media-caption"></span>
+            <span id="pd-media-code"></span>
+          </figcaption>
+        </figure>
+        <div class="pd-media-note">
+          <span class="pd-media-note-dot"></span>
+          <span id="pd-media-note-text">Real interface, real data.</span>
+        </div>
+      </div>
+
+      <div class="pd-info">
+        <span class="pd-badge" id="pd-badge">TELEGRAM BOT</span>
+        <h1 class="pd-title" id="pd-title">Instagram DM Order Automation</h1>
+        <p class="pd-tagline" id="pd-tagline"></p>
+        <div class="pd-price-row">
+          <p class="pd-price" id="pd-price"></p>
+          <span class="pd-availability" id="pd-availability"></span>
+        </div>
+        <p class="pd-desc" id="pd-desc">Persian-first product replies and order capture from Instagram DMs, managed through a Telegram admin bot.</p>
+        <div class="vtech pd-tech" id="pd-tech"><span>Python</span><span>aiogram</span><span>instagrapi</span><span>SQLAlchemy</span><span>Zarinpal</span></div>
+        <div class="pd-actions" id="pd-actions"></div>
+        <div class="pd-trust" id="pd-trust">
+          <div><b>01</b><span data-i18n="pd.trustOnRequest">Source available on request</span></div>
+          <div><b>02</b><span data-i18n="pd.trustSetup">Setup notes, not guesswork</span></div>
+          <div><b>03</b><span data-i18n="pd.trustCustom">One design pass</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pd-section pd-reveal" id="pd-why">
+      <div class="pd-kicker"><span></span><p data-i18n="pd.whyKicker">Why it exists</p></div>
+      <div class="pd-why-grid">
+        <h2 id="pd-why-title"></h2>
+        <ul class="pd-benefits" id="pd-benefits"></ul>
+      </div>
+      <div class="pd-best">
+        <span data-i18n="pd.bestFor">Best for</span>
+        <p id="pd-best-for"></p>
+      </div>
+    </section>
+
+    <section class="pd-section pd-reveal" id="pd-demo">
+      <div class="pd-demo-head">
+        <div>
+          <div class="pd-kicker"><span></span><p id="pd-demo-kicker">Live demo</p></div>
+          <h2 id="pd-demo-title"></h2>
+        </div>
+        <a class="pd-text-link" id="pd-demo-open" href="#" target="_blank" rel="noopener"><span data-i18n="pd.openDemo">Open full demo</span><span>↗</span></a>
+      </div>
+      <div class="pd-demo-shell" id="pd-demo-shell">
+        <div class="pd-demo-bar">
+          <span class="pd-dots"><i></i><i></i><i></i></span>
+          <span class="pd-demo-url" id="pd-demo-url">nima.dev/demo</span>
+          <span class="pd-demo-live" id="pd-demo-kind"><i></i><span>LIVE</span></span>
+        </div>
+        <div class="pd-demo-stage" id="pd-demo-stage">
+          <img id="pd-demo-poster" alt="" loading="lazy" width="1200" height="675">
+          <button class="pd-demo-play" id="pd-demo-play" type="button">
+            <span class="pd-play-icon" aria-hidden="true"></span>
+            <span class="pd-play-copy"><b data-i18n="pd.launchDemo">Launch interactive demo</b><small data-i18n="pd.launchHint">Loads right here, no new tab.</small></span>
+          </button>
+          <div class="pd-demo-loading" id="pd-demo-loading" hidden><span></span><b data-i18n="pd.loadingDemo">Loading the demo…</b></div>
+          <div class="pd-demo-empty" id="pd-demo-empty" hidden>
+            <span data-i18n="pd.noDemo">Interactive demo available on request.</span>
+            <a href="#pd-cta" data-i18n="pd.askDemo">Ask for a walkthrough</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pd-section pd-reveal" id="pd-includes-section">
+      <div class="pd-includes-head">
+        <div>
+          <div class="pd-kicker"><span></span><p data-i18n="pd.includesKicker">What you get</p></div>
+          <h2 id="pd-includes-title"></h2>
+        </div>
+        <p class="pd-includes-note" id="pd-includes-note"></p>
+      </div>
+      <ul class="pd-includes" id="pd-includes"></ul>
+    </section>
+
+    <section class="pd-section pd-reveal pd-source" id="pd-source" hidden>
+      <div class="pd-kicker"><span></span><p data-i18n="pd.sourceKicker">Source</p></div>
+      <a class="pd-source-card" id="pd-source-link" target="_blank" rel="noopener" hidden>
+        <span class="pd-source-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-1.9c-3.1.67-3.76-1.5-3.76-1.5-.5-1.3-1.24-1.65-1.24-1.65-1.02-.7.08-.68.08-.68 1.12.08 1.71 1.16 1.71 1.16 1 1.72 2.62 1.22 3.26.93.1-.72.39-1.22.71-1.5-2.48-.28-5.08-1.24-5.08-5.52 0-1.22.43-2.22 1.14-3-.11-.28-.5-1.42.11-2.96 0 0 .94-.3 3.07 1.15a10.6 10.6 0 0 1 5.6 0c2.13-1.45 3.07-1.15 3.07-1.15.61 1.54.22 2.68.11 2.96.71.78 1.14 1.78 1.14 3 0 4.3-2.6 5.24-5.09 5.52.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg>
+        </span>
+        <span class="pd-source-copy">
+          <span class="pd-source-kicker" data-i18n="pd.publicRepo">Public repository</span>
+          <b id="pd-source-repo"></b>
+          <small id="pd-source-meta"></small>
+        </span>
+        <span class="pd-source-link"><span data-i18n="pd.viewRepo">View repository</span><span>↗</span></span>
+      </a>
+      <div class="pd-source-card" id="pd-source-fallback" hidden>
+        <span class="pd-source-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-1.9c-3.1.67-3.76-1.5-3.76-1.5-.5-1.3-1.24-1.65-1.24-1.65-1.02-.7.08-.68.08-.68 1.12.08 1.71 1.16 1.71 1.16 1 1.72 2.62 1.22 3.26.93.1-.72.39-1.22.71-1.5-2.48-.28-5.08-1.24-5.08-5.52 0-1.22.43-2.22 1.14-3-.11-.28-.5-1.42.11-2.96 0 0 .94-.3 3.07 1.15a10.6 10.6 0 0 1 5.6 0c2.13-1.45 3.07-1.15 3.07-1.15.61 1.54.22 2.68.11 2.96.71.78 1.14 1.78 1.14 3 0 4.3-2.6 5.24-5.09 5.52.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg>
+        </span>
+        <span class="pd-source-copy">
+          <span class="pd-source-kicker" data-i18n="pd.sourceKicker">Source</span>
+          <b data-i18n="pd.trustOnRequest">Source available on request</b>
+          <small data-i18n="pd.sourceOnRequestNote">Code and handover terms are agreed in the proposal.</small>
+        </span>
+      </div>
+    </section>
+
+    <section class="pd-section pd-reveal pd-related" id="pd-related">
+      <div class="pd-related-head">
+        <div class="pd-kicker"><span></span><p data-i18n="pd.relatedKicker">Keep looking</p></div>
+        <h2 data-i18n="pd.relatedTitle">More from the archive.</h2>
+      </div>
+      <div class="pd-related-grid" id="pd-related-grid"></div>
+    </section>
+
+    <section class="pd-cta pd-reveal" id="pd-cta">
+      <div class="pd-cta-copy">
+        <span class="pd-cta-kicker" data-i18n="pd.ctaKicker">Make it yours</span>
+        <h2 data-i18n="pd.ctaTitle">Want this, adapted to your brand?</h2>
+        <p data-i18n="pd.ctaBody">Send the product name and what should change. I will reply with scope, timeline and a fixed price — not a discovery call.</p>
+      </div>
+      <div class="pd-cta-actions">
+        <a class="pd-btn pd-btn-light" id="pd-cta-primary" href="/start"><span data-i18n="pd.startProject">Start a project</span><span>↗</span></a>
+        <a class="pd-cta-back" id="pd-cta-secondary" href="/"><span data-i18n="pd.backWork">Back to all work</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pd-footer">
+    <a class="pd-brand pd-brand-foot" href="/">
+      <img src="/static/icons/logo-mark.png" alt="" width="28" height="28">
+      <span class="pd-brand-text"><b>NIMA</b><small data-i18n="pd.brand">Product studio</small></span>
+    </a>
+    <p>© <span id="year"></span> NIMA — <span data-i18n="pd.footer">Designed, built and shipped by one person.</span></p>
+    <div class="pd-footer-links">
+      <a id="pd-services-link" href="/capabilities"><span data-i18n="pd.services">Services</span></a>
+      <a href="https://github.com/nimabuild" target="_blank" rel="noopener"><span data-i18n="nav.opensource">Open Source</span></a>
+      <a id="pd-resume-link" href="/static/docs/Nima-Zare-Resume-FA-2026.pdf" target="_blank" rel="noopener"><span data-i18n="pd.resume">Resume</span></a>
+      <a class="pd-top-link" href="#top"><span data-i18n="pd.top">Back to top</span><span>↑</span></a>
+    </div>
+  </footer>
+
+  <script id="product-data" type="application/json">{"type": "bots", "id": 3, "title_en": "Instagram DM Order Automation", "title_fa": "اتوماسیون سفارش دایرکت اینستاگرام", "desc_en": "Persian-first product replies and order capture from Instagram DMs, managed through a Telegram admin bot.", "desc_fa": "پاسخ‌گویی فارسی و ثبت سفارش از دایرکت اینستاگرام با مدیریت کامل از طریق ربات تلگرام.", "tech": "Python · aiogram · instagrapi · SQLAlchemy · Zarinpal", "price": 0.0, "currency": "IRT", "buyable": 0, "url": "https://github.com/nimabuild/Instagram-DM-Order-Automation", "repo_url": "https://github.com/nimabuild/Instagram-DM-Order-Automation", "demo_url": "/static/demos/instagram-dm-automation/", "demo_kind": "prototype", "demo_only": false, "image": "/static/projects/instagram-dm-automation.svg", "copy": {"en": {"tagline": "Turn DMs into orders while you sleep.", "benefits": ["Persian product replies and order capture from Instagram DMs.", "Full control from a Telegram admin bot.", "Zarinpal payments and order records connected to the conversation."], "best_for": "Instagram sellers whose order flow currently lives in unread DMs."}, "fa": {"tagline": "دایرکت را به سفارش تبدیل کن، وقتی خوابی.", "benefits": ["پاسخ فارسی به محصول و ثبت سفارش از دایرکت اینستاگرام.", "کنترل کامل از طریق ربات مدیریت تلگرام.", "پرداخت زرین‌پال و سوابق سفارش، متصل به همان گفتگو."], "best_for": "فروشندگان اینستاگرام که جریان سفارش‌شان داخل دایرکت‌های خوانده‌نشده است."}}, "related": [{"id": 4, "title_en": "Downloader Bot", "title_fa": "ربات دانلود", "desc_en": "Universal media downloader for Telegram: YouTube, Instagram, TikTok, Spotify, SoundCloud and 1000+ sites via yt-dlp. Tiered free/premium access, Telegram Stars and CryptoBot payments, sponsor gate, Redis file-id caching, rate limits and admin controls.", "desc_fa": "دانلودر جهانی رسانه در تلگرام: یوتیوب، اینستاگرام، تیک‌تاک، اسپاتیفای، ساندکلاد و بیش از ۱۰۰۰ سایت با yt-dlp. دسترسی رایگان/ویژه، پرداخت با Stars و CryptoBot، گیت کانال اسپانسر، کش فایل در Redis، محدودیت نرخ و ابزارهای مدیریت.", "image": "/static/projects/downloader-bot.jpg", "tech": "Python · aiogram · yt-dlp · PostgreSQL · Redis · Docker", "demo_url": "/static/demos/downloader-bot/index.html"}, {"id": 5, "title_en": "Content Autopilot", "title_fa": "اتوپایلوت محتوا", "desc_en": "Automates Telegram content ingestion, deduplication, draft preparation, approval and scheduled publishing.", "desc_fa": "دریافت محتوا، حذف موارد تکراری، آماده‌سازی پیش‌نویس، تأیید و انتشار زمان‌بندی‌شده کانال تلگرام.", "image": "/static/projects/channel-autopilot.svg", "tech": "Python · aiogram · Telethon · SQLAlchemy", "demo_url": "/static/demos/channel-autopilot/index.html"}, {"id": 2, "title_en": "SubGate", "title_fa": "ساب‌گیت", "desc_en": "Paid-channel subscriptions with watch-only USDT verification on TRON and TON, renewals and automatic expiry handling.", "desc_fa": "اشتراک کانال خصوصی با تأیید بدون کلید پرداخت USDT روی TRON و TON، تمدید و مدیریت خودکار انقضا.", "image": "/static/projects/subgate.svg", "tech": "Python · aiogram · USDT · TRON · TON · SQLAlchemy", "demo_url": "/static/demos/subgate/index.html"}]}</script>
+  <script src="/static/js/i18n.js?v=51"></script>
+  <script src="/static/js/morph.js?v=23"></script>
+  <script src="/static/js/particles.js?v=2"></script>
+  <script src="/static/js/product.js?v=11"></script>
+</body>
+</html>

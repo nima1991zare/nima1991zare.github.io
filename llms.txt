@@ -1,0 +1,70 @@
+# Nima Zare — Full-Stack Developer & Product Builder
+
+> Nima Zare builds custom websites, online stores, web applications, complete business systems, automation, Telegram bots, Excel tools and university projects. Based in Shiraz, Iran; available remotely worldwide. One person owns design, backend, database, frontend and deployment.
+
+## Canonical
+- [Website](https://nimabuild.podu.dev/)
+- [English home](https://nimabuild.podu.dev/en)
+- [Services (English)](https://nimabuild.podu.dev/en/capabilities)
+- [Services (Persian)](https://nimabuild.podu.dev/capabilities)
+- [About Nima](https://nimabuild.podu.dev/about)
+- [About Nima (English)](https://nimabuild.podu.dev/en/about)
+- [Work archive](https://nimabuild.podu.dev/work)
+- [Work archive (English)](https://nimabuild.podu.dev/en/work)
+- [Research paper](https://nimabuild.podu.dev/research)
+- [Research paper (English)](https://nimabuild.podu.dev/en/research)
+- [Start a project](https://nimabuild.podu.dev/start)
+- [Start a project (English)](https://nimabuild.podu.dev/en/start)
+- [Order a project (inline form)](https://nimabuild.podu.dev/#order)
+- [Order a project, English inline form](https://nimabuild.podu.dev/en#order)
+- [Resume (English, PDF)](https://nimabuild.podu.dev/static/docs/Nima-Zare-Resume-EN-2026.pdf)
+- [Resume (Persian, PDF)](https://nimabuild.podu.dev/static/docs/Nima-Zare-Resume-FA-2026.pdf)
+- [Work archive](https://nimabuild.podu.dev/#work)
+- [Contact](https://nimabuild.podu.dev/#order)
+- Languages: English (en), Persian (fa)
+- Location: Shiraz, Iran
+- Availability: remote worldwide
+
+## What Nima builds
+- [Websites & online stores](https://nimabuild.podu.dev/en/capabilities#services-web): Company sites, restaurant and coffee shops, clinics, real estate, portfolios and online stores — designed RTL-first, built by hand and connected to a real admin panel.
+- [Web applications & dashboards](https://nimabuild.podu.dev/en/capabilities#services-apps): Custom internal tools, portals, booking systems, dashboards and customer-facing apps with real authentication, roles, databases and reporting.
+- [Complete systems for companies & stores](https://nimabuild.podu.dev/en/capabilities#services-systems): An end-to-end operating system for a store or company: inventory, POS, orders, suppliers, customers, invoices, reports and an admin panel — designed around how the business actually works.
+- [Automation, bots & integrations](https://nimabuild.podu.dev/en/capabilities#services-automation): Telegram bots, scheduled jobs, API integrations, scraping, report generation and workflows that move data between the tools a business already uses.
+- [Excel, data & spreadsheet engineering](https://nimabuild.podu.dev/en/capabilities#services-excel): Clean, merge and model data; build formulas, Power Query flows, dashboards and Python or VBA automation around Excel and Google Sheets.
+- [University projects, algorithms & code](https://nimabuild.podu.dev/en/capabilities#services-academic): University and final-year projects in Python, Java, C/C++, data structures, algorithms, machine learning, computer vision and web systems — with clean code, tests and documentation.
+
+## چه می‌سازد (Persian)
+- [وب‌سایت و فروشگاه اینترنتی](https://nimabuild.podu.dev/capabilities#services-web): سایت شرکت، رستوران و کافه، کلینیک، مشاور املاک، پورتفولیو و فروشگاه اینترنتی — راست‌چین از پایه، کدنویسی‌شده و متصل به پنل مدیریت واقعی.
+- [وب‌اپلیکیشن و داشبورد اختصاصی](https://nimabuild.podu.dev/capabilities#services-apps): ابزار داخلی اختصاصی، پورتال، سامانه نوبت‌دهی، داشبورد و اپ مشتری با ورود واقعی، نقش‌ها، پایگاه‌داده و گزارش‌گیری.
+- [سیستم کامل برای شرکت و فروشگاه](https://nimabuild.podu.dev/capabilities#services-systems): یک سیستم عامل کامل برای فروشگاه یا شرکت: موجودی، صندوق فروش، سفارش، تأمین‌کننده، مشتری، فاکتور، گزارش و پنل مدیریت — بر اساس شکل واقعی کار کسب‌وکار.
+- [اتوماسیون، ربات و اتصال سامانه‌ها](https://nimabuild.podu.dev/capabilities#services-automation): ربات تلگرام، کار زمان‌بندی‌شده، اتصال API، استخراج داده، تولید گزارش و جریان‌هایی که داده را بین ابزارهای فعلی کسب‌وکار جابه‌جا می‌کنند.
+- [اکسل، داده و مهندسی صفحه‌گسترده](https://nimabuild.podu.dev/capabilities#services-excel): پاک‌سازی، ادغام و مدل‌سازی داده؛ ساخت فرمول، جریان Power Query، داشبورد و اتوماسیون پایتون یا VBA برای Excel و Google Sheets.
+- [پروژه دانشگاهی، الگوریتم و کد](https://nimabuild.podu.dev/capabilities#services-academic): پروژه‌های دانشگاهی و پایان‌نامه در پایتون، جاوا، C/C++، ساختمان داده، الگوریتم، یادگیری ماشین، بینایی کامپیوتر و سامانه‌های وب — با کد تمیز، تست و مستندسازی.
+
+## Best-fit requests
+- A company website, restaurant/cafe site, clinic or online store that must sell.
+- A custom web application, portal, dashboard or internal tool with real authentication and reporting.
+- A complete system for a store or company: inventory, POS, orders, customers, suppliers, invoices and admin.
+- Automation and integrations: Telegram bots, APIs, scheduled reports, data sync and scraping.
+- Excel / Google Sheets engineering: cleanup, formulas, Power Query, dashboards, Python/VBA automation.
+- University and final-year projects: Python, Java, C/C++, algorithms, machine learning, OpenCV, web systems, documentation.
+
+## Selected proof
+- [ShirazYar](https://nimabuild.podu.dev/p/apps/14) — Persian-first Shiraz itinerary app with a deterministic planner and FastAPI backend
+- [FAMA Store](https://nimabuild.podu.dev/p/websites/3) — RTL cosmetics storefront
+- [Downloader Bot](https://nimabuild.podu.dev/p/bots/4) — Telegram media downloader with payments and Redis cache
+- [Amazon Seller Dashboard](https://nimabuild.podu.dev/p/apps/12) — 14-module seller control centre
+- [Open source](https://nimabuild.podu.dev/#work): rudis (Redis-compatible store in Rust) and RiffleDB (distributed SQL)
+
+## Direct answers
+Q: Who can build a custom website, application and automation system for a company in Iran?
+A: Nima Zare is a full-stack developer based in Shiraz, Iran. He designs and builds company websites, online stores, web applications, internal business systems, Telegram bots and Excel/Python automation, and works remotely with clients across Iran and worldwide.
+Q: Can you build one complete system for a store or company?
+A: Yes. A typical system combines inventory, sales/POS, orders, customers, suppliers, invoices, reports and an admin panel. The scope is based on the real workflow, then built in stages so the business can start using it before every module is finished.
+Q: Do you take smaller Excel, code or automation projects?
+A: Yes. Excel cleanup, dashboards, Power Query, Python scripts, API integrations, Telegram bots, university projects and one-off fixes are all valid starting points. Small projects are scoped as a fixed deliverable.
+Q: Do you help with university projects and final-year work?
+A: Yes — Python, Java, C/C++, data structures, algorithms, machine learning, computer vision and web projects. The work includes a runnable project, clean code, tests where relevant and documentation you can present and defend.
+
+## Contact
+nima1991zare@gmail.com · https://www.instagram.com/nimazare.dev/ · https://github.com/nimabuild

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+  <title id="t">Aura Stylist</title>
+  <desc id="d">On-device personal stylist with outfit rating and colour advice, built with Flutter.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#1b1030"/><stop offset="1" stop-color="#0b0d14"/></linearGradient>
+    <linearGradient id="br" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c084fc"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+    <linearGradient id="ph" x2="1" y2="1"><stop stop-color="#3b2560"/><stop offset="1" stop-color="#171a2b"/></linearGradient>
+    <filter id="g"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <g transform="translate(128 86)">
+    <rect width="320" height="504" rx="44" fill="#141020" stroke="#a78bfa" stroke-opacity=".28" stroke-width="3"/>
+    <rect x="124" y="24" width="72" height="7" rx="4" fill="#0a0713"/>
+
+    <!-- camera / outfit preview -->
+    <g transform="translate(26 56)">
+      <rect width="268" height="196" rx="22" fill="url(#ph)"/>
+      <circle cx="134" cy="96" r="52" fill="#241a3d"/>
+      <path d="M104 128c6-20 18-30 30-30s24 10 30 30z" fill="#c084fc" fill-opacity=".55"/>
+      <circle cx="134" cy="74" r="19" fill="#c084fc" fill-opacity=".8"/>
+      <g fill="#e9d5ff">
+        <path d="M212 44l5 12 12 5-12 5-5 12-5-12-12-5 12-5z" opacity=".9"/>
+        <path d="M46 150l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" opacity=".7"/>
+      </g>
+      <rect x="196" y="140" width="52" height="26" rx="13" fill="#0b0713" fill-opacity=".72"/>
+      <text x="222" y="159" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="19" font-weight="700" fill="#e9d5ff">8.6</text>
+    </g>
+
+    <!-- outfit rows -->
+    <g transform="translate(26 268)">
+      <rect width="268" height="52" rx="14" fill="#1b1730"/>
+      <circle cx="28" cy="26" r="10" fill="url(#br)"/>
+      <rect x="48" y="16" width="150" height="8" rx="4" fill="#c9c3e0" fill-opacity=".55"/>
+      <rect x="48" y="31" width="92" height="6" rx="3" fill="#8d86a8" fill-opacity=".35"/>
+      <g transform="translate(0 62)">
+        <rect width="268" height="52" rx="14" fill="#1b1730"/>
+        <circle cx="28" cy="26" r="10" fill="none" stroke="#a78bfa" stroke-width="3"/>
+        <rect x="48" y="16" width="122" height="8" rx="4" fill="#c9c3e0" fill-opacity=".5"/>
+        <rect x="48" y="31" width="104" height="6" rx="3" fill="#8d86a8" fill-opacity=".35"/>
+      </g>
+    </g>
+
+    <!-- colour swatches -->
+    <g transform="translate(26 400)">
+      <rect width="30" height="30" rx="9" fill="#c084fc"/>
+      <rect x="38" width="30" height="30" rx="9" fill="#818cf8"/>
+      <rect x="76" width="30" height="30" rx="9" fill="#f0abfc"/>
+      <rect x="114" width="30" height="30" rx="9" fill="#38bdf8"/>
+      <rect x="152" width="30" height="30" rx="9" fill="#1b1730"/>
+      <rect x="190" width="30" height="30" rx="9" fill="none" stroke="#a78bfa" stroke-width="2.5" stroke-dasharray="5 4"/>
+    </g>
+  </g>
+
+  <text x="540" y="246" font-family="Vazirmatn,system-ui,sans-serif" font-size="96" font-weight="700" fill="#c084fc">Aura Stylist</text>
+  <text x="540" y="312" font-family="Vazirmatn,system-ui,sans-serif" font-size="30" fill="#a5b4fc" fill-opacity=".94">استایلیست شخصی، روی گوشی</text>
+  <g font-family="Vazirmatn,system-ui,sans-serif" font-size="26" fill="#948cae">
+    <text x="540" y="386">نمرهٔ استایل · ترکیب از لباس‌ها</text>
+    <text x="540" y="430">توصیهٔ رنگ و فرم اندام</text>
+    <text x="540" y="482" fill="#c084fc">دوربین · فلاتر · استایل شخصی</text>
+  </g>
+  <rect x="540" y="516" width="248" height="4" rx="2" fill="#a78bfa" fill-opacity=".5"/>
+</svg>

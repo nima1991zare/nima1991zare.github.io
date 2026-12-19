@@ -1,0 +1,654 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="dark">
+<head>
+  <meta name="nima-mode" content="static">
+  <meta name="nima-api-base" content="https://nimabuilds.pythonanywhere.com">
+  <meta name="nima-static-whatsapp" content="https://wa.me/989176057349">
+  <meta name="nima-static-email" content="nima1991zare@gmail.com">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>نیما زارع — سایت، اپلیکیشن، اتوماسیون و سیستم</title>
+  <meta name="description" content="نیما زارع سایت اختصاصی، فروشگاه اینترنتی، وب‌اپ، سیستم کسب‌وکار، اتوماسیون و اکسل می‌سازد. شیراز، ایران · دورکاری در سراسر جهان.">
+  <meta name="keywords" content="نیما زارع, طراح سایت شیراز, برنامه‌نویس فول‌استک, ساخت اپلیکیشن, فروشگاه اینترنتی, سیستم شرکت, اتوماسیون اکسل, ربات تلگرام, پروژه دانشگاهی, طراحی سایت فارسی, پشتیبانی سایت, بازطراحی سایت, بهبود سایت, تعمیر سایت, نگهداری اپلیکیشن, توسعه اپلیکیشن, بهبود اپلیکیشن, اتوماسیون کسب و کار, سئو, طراحی سایت فارسی, سایت راست به چپ">
+  <meta name="author" content="Nima Zare">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#050810">
+  <meta name="color-scheme" content="dark">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nima — Full-Stack Developer">
+  <meta property="og:title" content="نیما زارع — سایت، اپلیکیشن، اتوماسیون و سیستم">
+  <meta property="og:description" content="سایت، اپلیکیشن، سیستم کامل کسب‌وکار، اتوماسیون، اکسل و پروژه دانشگاهی — طراحی و ساخت توسط یک نفر.">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://nimabuild.podu.dev/">
+  <meta property="og:image" content="https://nimabuild.podu.dev/static/icons/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="نیما زارع — توسعه‌دهنده فول‌استک">
+  <meta name="twitter:description" content="سایت، اپلیکیشن، اتوماسیون و سیستم کامل برای کسب‌وکار واقعی.">
+  <meta name="twitter:image" content="https://nimabuild.podu.dev/static/icons/og-image.png">
+  <link rel="canonical" href="https://nimabuild.podu.dev/">
+  <link rel="alternate" hreflang="fa" href="https://nimabuild.podu.dev/">
+  <link rel="alternate" hreflang="en" href="https://nimabuild.podu.dev/en">
+  <link rel="alternate" hreflang="x-default" href="https://nimabuild.podu.dev/">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://nimabuild.podu.dev/#person", "name": "Nima Zare", "alternateName": ["نیما زارع", "Nima"], "jobTitle": "Full-Stack Developer & Product Builder", "description": "I'm Nima — a full-stack developer with internationally certified expertise in Python and Java. I hold a Bachelor's degree in Computer Engineering and I'm currently pursuing my Master's in the same field. I build complete products from zero to launch: clean architecture, robust backends, SQL & MongoDB databases, and pixel-perfect frontends with HTML, CSS and JavaScript. I'm also proficient in Photoshop, so every visual asset — from UI graphics to full image editing — is crafted in-house. One person, the whole stack.", "url": "https://nimabuild.podu.dev/", "image": "https://nimabuild.podu.dev/static/icons/og-image.png", "knowsLanguage": ["en", "fa"], "address": {"@type": "PostalAddress", "addressLocality": "Shiraz", "addressCountry": "IR"}, "knowsAbout": ["Full-stack development", "Website development", "Web applications", "Online stores", "E-commerce", "Business management systems", "Inventory and POS systems", "CRM", "Admin panels", "REST APIs", "FastAPI", "Python", "Java", "JavaScript", "TypeScript", "SQL", "MongoDB", "Flutter", "Dart", "Telegram bots", "Automation", "Excel automation", "Power Query", "Data analysis", "Dashboards", "University projects", "Algorithms", "Data structures", "Machine learning", "OpenCV", "UI design", "UX design", "SEO"], "hasOccupation": {"@type": "Occupation", "name": "Full-Stack Developer", "occupationLocation": {"@type": "City", "name": "Shiraz"}, "skills": "Websites, web applications, business systems, automation, Excel, Python, Java, Flutter, Telegram bots"}, "email": "mailto:nima1991zare@gmail.com", "sameAs": ["https://github.com/nimabuild", "https://linkedin.com/in/nima-zare-dev", "https://www.instagram.com/nimazare.dev/"]}, {"@type": "WebSite", "@id": "https://nimabuild.podu.dev/#website", "url": "https://nimabuild.podu.dev/", "name": "Nima — Full-Stack Developer", "alternateName": "نیما — توسعه‌دهنده فول‌استک", "inLanguage": ["en", "fa"], "publisher": {"@id": "https://nimabuild.podu.dev/#person"}, "about": {"@id": "https://nimabuild.podu.dev/#professional-service"}}, {"@type": "ProfessionalService", "@id": "https://nimabuild.podu.dev/#professional-service", "name": "Nima Zare — Product Studio", "url": "https://nimabuild.podu.dev/capabilities", "description": "Websites, web applications, complete business systems, automation, Telegram bots, Excel engineering and university projects, built by Nima Zare in Shiraz, Iran and delivered remotely worldwide.", "founder": {"@id": "https://nimabuild.podu.dev/#person"}, "areaServed": [{"@type": "Country", "name": "Iran"}, {"@type": "Place", "name": "Worldwide"}], "address": {"@type": "PostalAddress", "addressLocality": "Shiraz", "addressCountry": "IR"}, "priceRange": "$$", "knowsAbout": ["Websites & online stores", "Web applications & dashboards", "Complete systems for companies & stores", "Automation, bots & integrations", "Excel, data & spreadsheet engineering", "University projects, algorithms & code"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Development, automation and systems services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Websites & online stores", "description": "Company sites, restaurant and coffee shops, clinics, real estate, portfolios and online stores — designed RTL-first, built by hand and connected to a real admin panel.", "url": "https://nimabuild.podu.dev/capabilities#services-web", "provider": {"@id": "https://nimabuild.podu.dev/#person"}}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Web applications & dashboards", "description": "Custom internal tools, portals, booking systems, dashboards and customer-facing apps with real authentication, roles, databases and reporting.", "url": "https://nimabuild.podu.dev/capabilities#services-apps", "provider": {"@id": "https://nimabuild.podu.dev/#person"}}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Complete systems for companies & stores", "description": "An end-to-end operating system for a store or company: inventory, POS, orders, suppliers, customers, invoices, reports and an admin panel — designed around how the business actually works.", "url": "https://nimabuild.podu.dev/capabilities#services-systems", "provider": {"@id": "https://nimabuild.podu.dev/#person"}}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Automation, bots & integrations", "description": "Telegram bots, scheduled jobs, API integrations, scraping, report generation and workflows that move data between the tools a business already uses.", "url": "https://nimabuild.podu.dev/capabilities#services-automation", "provider": {"@id": "https://nimabuild.podu.dev/#person"}}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Excel, data & spreadsheet engineering", "description": "Clean, merge and model data; build formulas, Power Query flows, dashboards and Python or VBA automation around Excel and Google Sheets.", "url": "https://nimabuild.podu.dev/capabilities#services-excel", "provider": {"@id": "https://nimabuild.podu.dev/#person"}}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "University projects, algorithms & code", "description": "University and final-year projects in Python, Java, C/C++, data structures, algorithms, machine learning, computer vision and web systems — with clean code, tests and documentation.", "url": "https://nimabuild.podu.dev/capabilities#services-academic", "provider": {"@id": "https://nimabuild.podu.dev/#person"}}}]}}, {"@type": "ItemList", "name": "Digital products for sale", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Product", "name": "CalCounter", "description": "Complete calorie & nutrition tracker. Food diary with 35+ tracked micronutrients, barcode scanner, recipes, exercise, water and biometrics — everything stored offline in SQLite. Cross-platform Flutter app for Android, iOS and Windows.", "url": "https://nimabuild.podu.dev/p/apps/6", "offers": {"@type": "Offer", "price": "45000000", "priceCurrency": "IRR", "availability": "https://schema.org/InStock", "url": "https://nimabuild.podu.dev/p/apps/6"}, "image": "https://nimabuild.podu.dev/static/projects/calcounter.png"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Product", "name": "Trade Man", "description": "A self-hosted trading panel for the Nobitex exchange. Every five minutes its agent scans eight pairs on hourly candles and trades one setup — an uptrend above the 200 and 1200 EMAs, entry when RSI(14) falls under 33, take-profit and stop sized from ATR. Paper and live margin modes run identical rules, and a logistic-regression model trained on three years of replayed history, and on every trade it closes, picks the exit profile. Backtester and Telegram alerts included.", "url": "https://nimabuild.podu.dev/p/apps/10", "offers": {"@type": "Offer", "price": "200000000", "priceCurrency": "IRR", "availability": "https://schema.org/InStock", "url": "https://nimabuild.podu.dev/p/apps/10"}, "image": "https://nimabuild.podu.dev/static/icons/og-image.png"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Product", "name": "Aura Stylist", "description": "Your on-device personal stylist. Rates your outfits with the camera, gives colour and body-type advice, and builds outfit combinations from your own wardrobe. 100% private — no cloud, everything runs and stays on the phone.", "url": "https://nimabuild.podu.dev/p/apps/7", "offers": {"@type": "Offer", "price": "40000000", "priceCurrency": "IRR", "availability": "https://schema.org/InStock", "url": "https://nimabuild.podu.dev/p/apps/7"}, "image": "https://nimabuild.podu.dev/static/projects/aura-stylist.png"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Product", "name": "Ravaal", "description": "A Persian-first Android productivity app built with Flutter. Tasks, planning on the Jalali calendar, routines, habits, focus sessions and weekly reviews in one calm, fully right-to-left experience. Local-first storage so it works with no connection, background sync when there is one, reminders that actually fire, and a premium subscription billed through Myket.", "url": "https://nimabuild.podu.dev/p/apps/11", "offers": {"@type": "Offer", "price": "120000000", "priceCurrency": "IRR", "availability": "https://schema.org/InStock", "url": "https://nimabuild.podu.dev/p/apps/11"}, "image": "https://nimabuild.podu.dev/static/icons/og-image.png"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "Product", "name": "TODO_List", "description": "Feature-rich Android to-do list app written in Java. Create tasks with date, time and event labels, stored locally with Room (SQLite). Exact alarms and notifications remind you at the due time — plus an early reminder 10 minutes before — and survive device reboots. Includes a calendar view that highlights every day with a task.", "url": "https://nimabuild.podu.dev/p/apps/9", "offers": {"@type": "Offer", "price": "30000000", "priceCurrency": "IRR", "availability": "https://schema.org/InStock", "url": "https://nimabuild.podu.dev/p/apps/9"}, "image": "https://nimabuild.podu.dev/static/projects/todo-list.png"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Product", "name": "Terrain Painter", "description": "Draw the ground under a rolling ball to keep it alive. Ink is limited, strokes crumble after seconds, and the physics run at a fixed 120 Hz. A complete HTML5 arcade game in a single file — touch and mouse ready, zero dependencies.", "url": "https://nimabuild.podu.dev/p/games/1", "offers": {"@type": "Offer", "price": "15000000", "priceCurrency": "IRR", "availability": "https://schema.org/InStock", "url": "https://nimabuild.podu.dev/p/games/1"}, "image": "https://nimabuild.podu.dev/static/projects/terrain-painter.png"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "Product", "name": "Sound Dash", "description": "A 3D lane-runner driven by YOUR music. Pick any song on your device — the game analyses beats, BPM and energy offline, then builds an obstacle course perfectly synced to the track. Endless content, fully offline. Built in Godot 4.", "url": "https://nimabuild.podu.dev/p/games/2", "offers": {"@type": "Offer", "price": "30000000", "priceCurrency": "IRR", "availability": "https://schema.org/InStock", "url": "https://nimabuild.podu.dev/p/games/2"}, "image": "https://nimabuild.podu.dev/static/projects/sound-dash.png"}}]}]}</script>
+
+  <link rel="manifest" href="/manifest.json">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-readable summary">
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="/static/icons/apple-touch-icon.png">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="/static/fonts/spacegrotesk_v22_V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="/static/fonts/dmsans_v17_rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="/static/fonts/vazirmatn_v16_Dxxo8j6PP2D_kU2muijlGMWWMmk.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="/static/fonts/vazirmatn_v16_Dxxo8j6PP2D_kU2muijlE8WWMmk.woff2">
+  <link rel="stylesheet" href="/static/css/fonts.css">
+  <link rel="stylesheet" href="/static/css/home.css?v=63">
+  <link rel="stylesheet" href="/static/css/dark.css?v=14">
+  <link rel="stylesheet" href="/static/css/particles.css?v=3">
+  <script src="/static/js/theme.js?v=3"></script>
+</head>
+<body>
+  <canvas id="morph-canvas" aria-hidden="true"></canvas>
+  <div class="particle-vignette" aria-hidden="true"></div>
+  <div class="particle-noise" aria-hidden="true"></div>
+  <div class="spotlight" id="spotlight" aria-hidden="true"></div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#top">
+      <img class="brand-mark" src="/static/icons/logo-mark.png" alt="" width="40" height="40">
+      <span class="brand-text">
+        <span class="brand-name">NIMA</span>
+        <span class="brand-caption" data-i18n="brand.caption">Full-stack developer</span>
+      </span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a href="/work" data-page-link="work" data-i18n="nav.work">Work</a>
+      <a href="/capabilities" data-capabilities-link data-i18n="nav.services">Services</a>
+      <a href="#process" data-i18n="nav.process">Process</a>
+      <a href="/about" data-page-link="about" data-i18n="nav.about">About</a>
+      <a href="/research" data-page-link="research" data-i18n="nav.research">Research</a>
+      <a href="#order" data-i18n="nav.contact">Contact</a>
+      <a href="/static/docs/Nima-Zare-Resume-FA-2026.pdf" data-resume-link target="_blank" rel="noopener" data-i18n="nav.resume">Resume</a>
+      <a href="https://github.com/nimabuild" target="_blank" rel="noopener" data-i18n="nav.opensource">Open Source</a>
+    </nav>
+
+    <div class="topbar-actions">
+      <button class="lang-switch" id="lang-switch" type="button" aria-label="Switch language — EN / فا">
+        <span class="lang-opt" data-lang="en">EN</span>
+        <span class="lang-sep">/</span>
+        <span class="lang-opt" data-lang="fa">فا</span>
+      </button>
+      <a class="btn btn-outline topbar-cta" href="/start" data-page-link="start">
+        <span data-i18n="hero.start">Start a project</span>
+        <svg class="ico arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M6 3h7v7"/></svg>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="section-rail" id="section-rail" aria-label="Sections">
+    <a href="#top" data-rail="top"><span class="rail-dot"></span><span class="rail-label" data-i18n="rail.intro">Intro</span></a>
+    <a href="#process" data-rail="process"><span class="rail-dot"></span><span class="rail-label" data-i18n="nav.process">Process</span></a>
+    <a href="#work" data-rail="work"><span class="rail-dot"></span><span class="rail-label" data-i18n="nav.work">Work</span></a>
+    <a href="#about" data-rail="about"><span class="rail-dot"></span><span class="rail-label" data-i18n="nav.about">About</span></a>
+    <a href="#brands" data-rail="brands"><span class="rail-dot"></span><span class="rail-label" data-i18n="rail.brands">Brands</span></a>
+    <a href="#order" data-rail="order"><span class="rail-dot"></span><span class="rail-label" data-i18n="nav.contact">Contact</span></a>
+  </nav>
+
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+    <div class="mobile-menu-top">
+      <a class="brand" href="#top" data-menu-close>
+        <img class="brand-mark" src="/static/icons/logo-mark.png" alt="" width="40" height="40">
+        <span class="brand-name">NIMA</span>
+      </a>
+      <button class="mobile-close" id="mobile-close" type="button" aria-label="Close menu">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6 18 18M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <a href="/work" data-page-link="work" data-menu-close><span>01</span><b data-i18n="nav.work">Work</b></a>
+      <a href="/capabilities" data-capabilities-link data-menu-close><span>02</span><b data-i18n="nav.services">Services</b></a>
+      <a href="#process" data-menu-close><span>03</span><b data-i18n="nav.process">Process</b></a>
+      <a href="/about" data-page-link="about" data-menu-close><span>04</span><b data-i18n="nav.about">About</b></a>
+      <a href="/research" data-page-link="research" data-menu-close><span>05</span><b data-i18n="nav.research">Research</b></a>
+      <a href="#order" data-menu-close><span>06</span><b data-i18n="nav.contact">Contact</b></a>
+      <a href="/static/docs/Nima-Zare-Resume-FA-2026.pdf" data-resume-link target="_blank" rel="noopener"><span>07</span><b data-i18n="nav.resume">Resume</b></a>
+      <a href="https://github.com/nimabuild" target="_blank" rel="noopener" data-menu-close><span>08</span><b data-i18n="nav.opensource">Open Source</b></a>
+    </nav>
+    <div class="mobile-menu-foot">
+      <a href="#order" class="btn btn-primary" data-menu-close>
+        <span data-i18n="hero.start">Start a project</span>
+        <svg class="ico arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M6 3h7v7"/></svg>
+      </a>
+      <p data-i18n="brand.caption">Full-stack developer</p>
+    </div>
+  </div>
+
+  <main id="top">
+    <section class="hero" data-phase="0">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">
+            <span class="status-dot"></span>
+            <span data-i18n="hero.available">Available for select projects</span>
+            <span class="eyebrow-line"></span>
+            <span class="eyebrow-muted" data-i18n="hero.location">Shiraz, Iran · Working worldwide</span>
+          </p>
+          <h1 class="reveal">
+            <span class="hero-line" data-i18n="hero.line1">Hi, I'm Nima.</span>
+            <span class="hero-line" data-i18n="hero.line2">I build digital products</span>
+            <span class="hero-line accent" data-i18n="hero.line3">that ship.</span>
+          </h1>
+          <p class="hero-lede reveal" data-i18n="hero.lede">
+            Full-stack developer for the web, mobile, Telegram and games. I take products from the first sketch to a live, usable release — design, database, backend and deployment included.
+          </p>
+          <div class="hero-actions reveal">
+            <a class="btn btn-primary" href="/work" data-page-link="work">
+              <span data-i18n="hero.explore">Explore work</span>
+              <svg class="ico arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M6 3h7v7"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="/start" data-page-link="start">
+              <span data-i18n="hero.start">Start a project</span>
+            </a>
+          </div>
+          <div class="hero-facts reveal">
+            <div id="fact-years-block" hidden><strong id="fact-years"></strong><span data-i18n="hero.factYears">years building</span></div>
+            <div><strong id="fact-projects"></strong><span data-i18n="hero.factProjects">projects in the archive</span></div>
+            <div><strong id="fact-apps"></strong><span data-i18n="hero.factApps">apps for sale</span></div>
+          </div>
+        </div>
+
+        <aside class="hero-orbit reveal" aria-hidden="true">
+          <div class="orbit-scene" id="orbit-scene">
+            <span class="orbit-halo"></span>
+            <span class="orbit-ring orbit-ring-a"></span>
+            <span class="orbit-ring orbit-ring-b"></span>
+            <span class="orbit-ring orbit-ring-c"></span>
+            <span class="orbit-arc"></span>
+
+            <span class="orbit-node orbit-node-a"></span>
+            <span class="orbit-node orbit-node-b"></span>
+            <span class="orbit-node orbit-node-c"></span>
+
+            <span class="orbit-chip orbit-chip-a"><b>01</b><span data-i18n="seal.design">Design</span></span>
+            <span class="orbit-chip orbit-chip-b"><b>02</b><span data-i18n="seal.build">Build</span></span>
+            <span class="orbit-chip orbit-chip-c"><b>03</b><span data-i18n="seal.ship">Ship</span></span>
+
+            <span class="orbit-core">
+              <span class="orbit-core-pulse"></span>
+              <img src="/static/icons/logo-mark.png" alt="" width="104" height="104">
+            </span>
+
+            <span class="orbit-live"><i></i><span data-i18n="seal.live">Live in production</span></span>
+          </div>
+          <div class="orbit-caption">
+            <span>NIMA ZARE</span>
+            <b>PRODUCT ENGINEER · 2026</b>
+          </div>
+        </aside>
+      </div>
+
+      <p class="scroll-hint" aria-hidden="true">
+        <span data-i18n="scroll.hint">SCROLL</span>
+        <span class="hint-line"></span>
+      </p>
+
+      <div class="bento" aria-label="Portfolio overview">
+        <article class="bento-card bento-about reveal">
+          <div class="card-label"><span class="label-dot"></span><span data-i18n="bento.background">Background</span></div>
+          <div class="code-window" aria-hidden="true">
+            <div class="code-head"><i></i><i></i><i></i><span>nima.ts</span></div>
+            <pre><code><span class="tok-muted">// one person, the whole stack</span>
+<span class="tok-key">const</span> nima = {
+  role: <span class="tok-string">"full-stack developer"</span>,
+  stack: [<span class="tok-string">"Python"</span>, <span class="tok-string">"TypeScript"</span>, <span class="tok-string">"Flutter"</span>],
+  shipping: <span class="tok-key">true</span>,
+  location: <span class="tok-string">"Shiraz, IR"</span>
+};</code></pre>
+          </div>
+          <div class="timeline">
+            <div><span class="timeline-date" data-i18n="timeline.now">Now</span><div><b data-i18n="timeline.nowTitle">Independent studio</b><small data-i18n="timeline.nowSub">Full-stack &amp; product</small></div></div>
+            <div><span class="timeline-date" data-i18n="timeline.ms">2024</span><div><b data-i18n="timeline.msTitle">M.Sc. Computer Engineering</b><small data-i18n="timeline.msSub">In progress</small></div></div>
+            <div><span class="timeline-date" data-i18n="timeline.bs">2019</span><div><b data-i18n="timeline.bsTitle">B.Sc. Computer Engineering</b><small data-i18n="timeline.bsSub">Shiraz, Iran</small></div></div>
+          </div>
+        </article>
+
+        <article class="bento-card bento-services reveal">
+          <div class="card-label"><span class="label-dot"></span><span data-i18n="bento.services">What I do</span></div>
+          <div class="service-list">
+            <a href="/capabilities#services-web" data-capabilities-link><span>01</span><b data-i18n="services.web">Websites &amp; stores</b><i>↗</i></a>
+            <a href="/capabilities#services-apps" data-capabilities-link><span>02</span><b data-i18n="services.apps">Web apps &amp; dashboards</b><i>↗</i></a>
+            <a href="/capabilities#services-systems" data-capabilities-link><span>03</span><b data-i18n="services.systems">Company systems</b><i>↗</i></a>
+            <a href="/capabilities#services-automation" data-capabilities-link><span>04</span><b data-i18n="services.automation">Automation &amp; Excel</b><i>↗</i></a>
+            <a href="/capabilities#services-academic" data-capabilities-link><span>05</span><b data-i18n="services.academic">University &amp; code</b><i>↗</i></a>
+          </div>
+          <a class="text-link" href="/capabilities" data-capabilities-link><span data-i18n="services.all">All capabilities</span><span>↗</span></a>
+        </article>
+
+        <article class="bento-card bento-stat reveal">
+          <div class="card-label"><span class="label-dot"></span><span data-i18n="bento.stat">At a glance</span></div>
+          <div class="stat-value" id="stat-total"></div>
+          <p class="stat-label" data-i18n="bento.statLabel">projects, products and experiments in the archive.</p>
+          <div class="stat-chart" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="stat-counts" id="stat-counts"></div>
+        </article>
+
+        <article class="bento-card bento-featured reveal" id="featured-card" hidden>
+          <a class="featured-link" id="featured-link">
+            <img id="featured-image" alt="" loading="lazy" width="1200" height="675">
+            <span class="featured-shade"></span>
+            <span class="featured-top">
+              <span class="card-label"><span class="label-dot"></span><span data-i18n="bento.featured">Latest build</span></span>
+              <span class="featured-type" id="featured-type"></span>
+            </span>
+            <span class="featured-bottom">
+              <h2 id="featured-title"></h2>
+              <span id="featured-desc"></span>
+              <span class="featured-cta"><span data-i18n="work.view">View project</span><span>↗</span></span>
+            </span>
+          </a>
+        </article>
+
+        <div class="bento-card bento-contact reveal">
+          <div class="bento-contact-head">
+            <div class="card-label"><span class="label-dot"></span><span data-i18n="bento.reach">Reach me</span></div>
+            <h2><span data-i18n="bento.contactTitle1">Have a project in mind?</span> <em data-i18n="bento.contactTitle2">Let's build it.</em></h2>
+            <p class="contact-sub" data-i18n="bento.contactSub">Available for select projects · replies within 24–48 hours.</p>
+          </div>
+          <div class="bento-contact-actions">
+            <a class="contact-email" id="strip-email" href="#order">nima1991zare@gmail.com</a>
+            <div class="strip-socials" id="strip-socials"></div>
+            <div class="contact-meta">
+              <div><span data-i18n="bento.statusLabel">Status</span><b data-i18n="bento.statusValue">Open for new work</b></div>
+              <div><span data-i18n="bento.replyLabel">Reply</span><b data-i18n="bento.replyValue">24–48 hours</b></div>
+              <div><span data-i18n="bento.baseLabel">Base</span><b data-i18n="bento.baseValue">Shiraz / Remote</b></div>
+            </div>
+            <a class="btn btn-primary" href="#order">
+              <span data-i18n="bento.contactLink">Start a conversation</span>
+              <svg class="ico arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M6 3h7v7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process-section" id="process" data-phase="2">
+      <div class="section-head reveal">
+        <div>
+          <p class="kicker" data-i18n="process.kicker">How I build</p>
+          <h2 data-i18n="process.title">From brief to launch.</h2>
+        </div>
+        <p class="section-lede" data-i18n="process.lede">A complete website is a sequence of decisions, not a single afternoon. Scroll through the five stages I use on every product.</p>
+      </div>
+
+      <div class="process-story" id="process-story" aria-label="How a website gets built">
+        <div class="process-sticky" id="process-sticky">
+          <div class="process-topline">
+            <span data-i18n="process.topline">THE MAKING OF A WEBSITE</span>
+            <b><span id="process-current">01</span> / 05</b>
+          </div>
+          <span class="process-watermark" id="process-watermark" aria-hidden="true">01</span>
+          <div class="process-copy">
+            <div class="process-copy-scene on" data-pcopy="0">
+              <span class="process-step" data-i18n="process.step1">01 / DISCOVER</span>
+              <h3 data-i18n="process.s1t">Before the code, decide what we are building.</h3>
+              <p data-i18n="process.s1d">Goals, audience, message and constraints become a short brief with decisions we can actually execute.</p>
+              <div class="process-tags"><span>brief</span><span>audience</span><span>scope</span></div>
+            </div>
+            <div class="process-copy-scene" data-pcopy="1">
+              <span class="process-step" data-i18n="process.step2">02 / DESIGN</span>
+              <h3 data-i18n="process.s2t">Structure, rhythm and a visual language.</h3>
+              <p data-i18n="process.s2d">Wireframes first; then type, colour and reusable components. It has to work on a phone, a tablet and a desktop.</p>
+              <div class="process-tags"><span>wireframe</span><span>design system</span><span>RTL</span></div>
+            </div>
+            <div class="process-copy-scene" data-pcopy="2">
+              <span class="process-step" data-i18n="process.step3">03 / BUILD</span>
+              <h3 data-i18n="process.s3t">Clean code, fast pages, no hidden magic.</h3>
+              <p data-i18n="process.s3d">Front-end components, a real backend and an admin panel you can actually use after handoff.</p>
+              <div class="process-tags"><span>FastAPI</span><span>JavaScript</span><span>admin</span></div>
+            </div>
+            <div class="process-copy-scene" data-pcopy="3">
+              <span class="process-step" data-i18n="process.step4">04 / TEST</span>
+              <h3 data-i18n="process.s4t">Real devices, real data, real failure cases.</h3>
+              <p data-i18n="process.s4d">Links, forms, errors, speed, accessibility and mobile. Nothing ships until it works outside the design file.</p>
+              <div class="process-tags"><span>cross-browser</span><span>a11y</span><span>SEO</span></div>
+            </div>
+            <div class="process-copy-scene" data-pcopy="4">
+              <span class="process-step" data-i18n="process.step5">05 / LAUNCH</span>
+              <h3 data-i18n="process.s5t">Live, measurable, ready to grow.</h3>
+              <p data-i18n="process.s5d">Deploy, domain, security, sitemap and measurement. The launch is the start of the next iteration, not the end.</p>
+              <div class="process-tags"><span>deploy</span><span>analytics</span><span>growth</span></div>
+            </div>
+          </div>
+
+          <div class="process-visual">
+            <div class="process-frame">
+              <div class="process-frame-top">
+                <i></i><i></i><i></i>
+                <span class="process-url">
+                  <svg viewBox="0 0 12 12" aria-hidden="true"><rect x="1.6" y="5" width="8.8" height="6" rx="1.4"/><path d="M3.7 5V3.6a2.3 2.3 0 0 1 4.6 0V5"/></svg>
+                  <b id="process-url">brief.nima.dev</b>
+                </span>
+                <span class="process-env" id="process-env">BRIEF</span>
+              </div>
+              <div class="process-frame-body">
+                <div class="process-scene on" data-pscene="0">
+                  <div class="p-discovery">
+                    <div class="p-doc">
+                      <div class="p-doc-head"><span>PROJECT BRIEF</span><b>v1.0</b></div>
+                      <h4>A store that makes buying easy.</h4>
+                      <p class="p-doc-sub">What the customer must see, choose and trust before they pay — written down before the first screen is designed.</p>
+                      <div class="p-doc-quote">“If the product page does not answer the last question, checkout never starts.”</div>
+                      <div class="p-doc-rows">
+                        <div><span>CLIENT</span><b>Your store</b></div>
+                        <div><span>AUDIENCE</span><b>Ready-to-buy customers</b></div>
+                        <div><span>BUILD</span><b>Store · payments · admin</b></div>
+                        <div><span>LANGUAGES</span><b>فارسی / English</b></div>
+                        <div><span>SUCCESS</span><b>A paid order, not just a visit</b></div>
+                      </div>
+                      <div class="p-doc-check"><span>✓ measurable goal</span><span>✓ one clear path</span><span>✓ signed off</span></div>
+                    </div>
+                    <div class="p-map">
+                      <div class="p-map-head"><span>SITEMAP</span><b>06 ROUTES</b></div>
+                      <div class="p-map-tree">
+                        <span class="p-map-root">/</span>
+                        <span>├─ products <b>24</b></span>
+                        <span>├─ product</span>
+                        <span>├─ cart</span>
+                        <span>├─ checkout</span>
+                        <span class="p-map-sub">├─ account</span>
+                        <span class="p-map-sub">└─ /en <b>mirror</b></span>
+                      </div>
+                      <div class="p-map-meta">
+                        <div><span>LANGUAGES</span><b>فارسی + English</b></div>
+                        <div><span>SEO</span><b>product schema · sitemap</b></div>
+                      </div>
+                      <div class="p-map-note"><i></i> one route per step, one language mirror</div>
+                    </div>
+                    <div class="p-decisions">
+                      <span><b>01 / TONE</b>Clear prices, no noise.</span>
+                      <span><b>02 / PROOF</b>Reviews and real product photos.</span>
+                      <span><b>03 / MOTION</b>Only where it helps the next step.</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="process-scene" data-pscene="1">
+                  <div class="p-design">
+                    <div class="p-artboard p-artboard-mobile">
+                      <div class="p-art-top"><span>390</span><b>Mobile</b></div>
+                      <div class="p-mini">
+                        <div class="p-mini-nav"></div>
+                        <div class="p-mini-hero"><i></i><i></i><i></i></div>
+                        <div class="p-mini-grid"><span></span><span></span><span></span><span></span></div>
+                      </div>
+                    </div>
+                    <div class="p-artboard p-artboard-desktop">
+                      <div class="p-art-top"><span>1440</span><b>Desktop</b></div>
+                      <div class="p-mini p-mini-wide">
+                        <div class="p-mini-nav"></div>
+                        <div class="p-mini-split">
+                          <div class="p-mini-hero"><i></i><i></i><i></i><i class="short"></i></div>
+                          <div class="p-mini-seal"></div>
+                        </div>
+                        <div class="p-mini-grid"><span></span><span></span><span></span><span></span></div>
+                      </div>
+                    </div>
+                    <div class="p-tokens">
+                      <div class="p-token-head"><span>DESIGN TOKENS</span><b>LOCKED</b></div>
+                      <div class="p-token-row"><span>Palette</span><div class="p-swatches"><i></i><i></i><i></i><i></i></div></div>
+                      <div class="p-token-row"><span>Type</span><b class="p-type">Aa <small>Space / Vazir</small></b></div>
+                      <div class="p-token-row"><span>Grid</span><b>12 col · 24px</b></div>
+                      <div class="p-token-row"><span>Radius</span><b>22 / 999</b></div>
+                      <div class="p-token-row"><span>Scale</span><b>8 pt</b></div>
+                      <div class="p-token-row"><span>Motion</span><b>240–600 ms</b></div>
+                      <div class="p-token-row"><span>A11y</span><b>AA contrast</b></div>
+                      <div class="p-tokens-foot"><span>Components</span><b>Button · Card · Nav · Field</b></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="process-scene" data-pscene="2">
+                  <div class="p-build">
+                    <div class="p-editor">
+                      <div class="p-editor-tabs"><span class="on">index.html</span><span>theme.css</span><span>main.py</span></div>
+                      <pre><span class="p-ln">01</span>  <span class="p-t">&lt;section</span> <span class="p-a">class</span>=<span class="p-s">"hero"</span><span class="p-t">&gt;</span>
+<span class="p-ln">02</span>    <span class="p-t">&lt;h1&gt;</span>Hi, I'm Nima.<span class="p-t">&lt;/h1&gt;</span>
+<span class="p-ln">03</span>    <span class="p-t">&lt;p&gt;</span>I build products that ship.<span class="p-t">&lt;/p&gt;</span>
+<span class="p-ln">04</span>    <span class="p-t">&lt;div</span> <span class="p-a">class</span>=<span class="p-s">"bento"</span><span class="p-t">&gt;</span>
+<span class="p-ln">05</span>      <span class="p-t">&lt;article&gt;</span>Latest build<span class="p-t">&lt;/article&gt;</span>
+<span class="p-ln">06</span>    <span class="p-t">&lt;/div&gt;</span>
+<span class="p-ln">07</span>  <span class="p-t">&lt;/section&gt;</span>
+<span class="p-ln">08</span>
+<span class="p-ln">09</span>  <span class="p-c">/* typed content, one source of truth */</span>
+<span class="p-ln">10</span>  <span class="p-k">const</span> data = <span class="p-k">await</span> fetch(<span class="p-s">"/api/content"</span>);
+<span class="p-ln">11</span>  render(data);
+<span class="p-ln">12</span>
+<span class="p-ln">13</span>  <span class="p-c">/* bilingual from the first screen */</span>
+<span class="p-ln">14</span>  setLang(<span class="p-s">"fa"</span>);
+<span class="p-cursor"></span></pre>
+                      <div class="p-terminal"><span>$</span> uvicorn app.main:app <b>200 OK</b></div>
+                    </div>
+                    <div class="p-preview">
+                      <div class="p-preview-bar"><i></i> localhost:8000 <b>1.2s</b></div>
+                      <div class="p-preview-shot"><img src="/static/projects/build-preview.jpg" alt="The portfolio being built" width="1200" height="900"></div>
+                      <div class="p-preview-caption">The real page, already loading live data.</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="process-scene" data-pscene="3">
+                  <div class="p-qa">
+                    <div class="p-qa-stage">
+                      <div class="p-qa-top"><span>390</span><span class="on">768</span><span>1440</span><b>LIVE PREVIEW</b></div>
+                      <div class="p-qa-desktop"><img src="/static/projects/build-preview.jpg" alt="Desktop layout in test" width="1200" height="900"></div>
+                      <div class="p-qa-phone"><img src="/static/projects/build-preview.jpg" alt="Mobile layout in test" width="1200" height="900"></div>
+                      <span class="p-qa-badge">0 console errors</span>
+                    </div>
+                    <div class="p-qa-panel">
+                      <div class="p-qa-head"><span>RELEASE CHECK</span><b>14 / 14</b></div>
+                      <div class="p-checks">
+                        <span>Responsive 390 / 768 / 1440 <b>✓</b></span>
+                        <span>Links + product routes <b>✓</b></span>
+                        <span>Contact form → API <b>✓</b></span>
+                        <span>Keyboard + focus states <b>✓</b></span>
+                        <span>SEO / hreflang / sitemap <b>✓</b></span>
+                      </div>
+                      <div class="p-scores">
+                        <span><b>100</b>Performance</span>
+                        <span><b>100</b>Accessibility</span>
+                        <span><b>100</b>Best practice</span>
+                      </div>
+                      <div class="p-device-row">
+                        <span>Chrome</span><span>Safari</span><span>Firefox</span><span>Android</span><span>iOS</span>
+                      </div>
+                      <div class="p-terminal small"><span>$</span> playwright test <b>22 passed</b></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="process-scene" data-pscene="4">
+                  <div class="p-launch">
+                    <div class="p-launch-shot">
+                      <img src="/static/projects/build-preview.jpg" alt="The live portfolio" width="1200" height="900">
+                      <span class="p-live-pill"><i></i> LIVE</span>
+                      <span class="p-live-toast">First visitor · Shiraz</span>
+                    </div>
+                    <div class="p-launch-side">
+                      <span class="p-launch-kicker">DEPLOYED · 12s AGO</span>
+                      <strong>nima.dev</strong>
+                      <p>SSL, sitemap and analytics are live. The next iteration can start from real data.</p>
+                      <div class="p-launch-stats">
+                        <div><b>1.2s</b><span>LCP</span></div>
+                        <div><b>99.9%</b><span>UPTIME</span></div>
+                        <div><b>100</b><span>SEO</span></div>
+                      </div>
+                      <div class="p-launch-details">
+                        <div><span>DOMAIN</span><b>nima.dev</b></div>
+                        <div><span>SSL</span><b>Let's Encrypt</b></div>
+                        <div><span>HOST</span><b>PythonAnywhere</b></div>
+                        <div><span>BACKUP</span><b>nightly · SQLite</b></div>
+                      </div>
+                      <div class="p-launch-log"><span>✓ build 1.8s</span><span>✓ deploy 4.2s</span><span>✓ monitored</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="process-rail" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section work-section" id="work" data-phase="3">
+      <div class="section-head reveal">
+        <div>
+          <p class="kicker" data-i18n="work.kicker">Selected work</p>
+          <h2 data-i18n="work.title">From code to product.</h2>
+        </div>
+        <p class="section-lede" data-i18n="work.lede">Apps ready to buy, websites, games, bots and open-source infrastructure — each one built to actually work.</p>
+      </div>
+      <div class="work-filters" id="work-filters" aria-label="Filter work"></div>
+      <div class="work-grid" id="work-grid"></div>
+      <div class="work-more" id="work-more"></div>
+    </section>
+
+    <section class="section about-section" id="about" data-phase="5">
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <p class="kicker" data-i18n="about.kicker">About / studio</p>
+          <h2 data-i18n="about.title">One person.<br>The whole stack.</h2>
+          <p class="about-body" id="about-body"></p>
+          <div class="about-actions">
+            <a class="btn btn-primary" href="#order"><span data-i18n="about.cta">Let's talk</span><svg class="ico arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M6 3h7v7"/></svg></a>
+            <a class="btn btn-ghost" href="#work"><span data-i18n="hero.explore">Explore work</span></a>
+          </div>
+        </div>
+        <div class="about-side">
+          <div class="cred-grid reveal">
+            <div class="cred"><span>01</span><b data-i18n="cred.bs">B.Sc. Computer Engineering</b><small data-i18n="cred.bsSub">Academic foundation</small></div>
+            <div class="cred"><span>02</span><b data-i18n="cred.ms">M.Sc. Computer Engineering</b><small data-i18n="cred.msSub">In progress</small></div>
+            <div class="cred"><span>03</span><b data-i18n="cred.cert">2× international certificates</b><small data-i18n="cred.certSub">Python &amp; Java</small></div>
+            <div class="cred"><span>04</span><b data-i18n="cred.years">Years of product work</b><small data-i18n="cred.yearsSub">From idea to launch</small></div>
+          </div>
+          <div class="toolkit reveal">
+            <p class="card-label"><span class="label-dot"></span><span data-i18n="toolkit.kicker">Tools &amp; technology</span></p>
+            <div class="chip-list">
+              <span>Python</span><span>TypeScript</span><span>React</span><span>FastAPI</span><span>Flutter</span><span>Dart</span><span>Rust</span><span>PostgreSQL</span><span>MongoDB</span><span>Docker</span><span>TensorFlow</span><span>OpenCV</span><span>Godot</span><span>Linux</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="brands-section" id="brands" data-phase="6" aria-label="Brands worked with">
+      <div class="brands-inner">
+        <p class="kicker reveal" data-i18n="brands.kicker">Brands I've worked with</p>
+        <div class="brand-row" id="brands-row"></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="order" data-phase="8">
+      <span id="contact" aria-hidden="true"></span>
+      <div class="contact-layout">
+        <div class="contact-copy reveal">
+          <p class="kicker" data-i18n="contact.kicker">Contact / 2026</p>
+          <h2 data-i18n="contact.title">Have something in mind? Tell me what is stuck.</h2>
+          <p class="section-lede" data-i18n="contact.lede">Send a message and I will reply with the next step, a realistic scope and a fixed price. No discovery-call theatre.</p>
+
+          <div class="contact-direct" id="contact-direct">
+            <a class="contact-direct-row" id="contact-whatsapp" href="https://wa.me/989176057349" target="_blank" rel="noopener">
+              <span class="ch-label" data-i18n="contact.whatsapp">WhatsApp</span>
+              <b class="ch-value" dir="ltr">+98 917 978 5457</b>
+              <i aria-hidden="true">↗</i>
+            </a>
+            <a class="contact-direct-row" id="contact-email" href="mailto:nima1991zare@gmail.com">
+              <span class="ch-label" data-i18n="contact.email">Email</span>
+              <b class="ch-value">nima1991zare@gmail.com</b>
+              <i aria-hidden="true">↗</i>
+            </a>
+            <a class="contact-direct-row" id="contact-telegram" href="https://t.me/nima1991_bot" target="_blank" rel="noopener" hidden>
+              <span class="ch-label" data-i18n="contact.telegram">Telegram</span>
+              <b class="ch-value">@nima1991_bot</b>
+              <i aria-hidden="true">↗</i>
+            </a>
+            <a class="contact-direct-row" href="/static/docs/Nima-Zare-Resume-FA-2026.pdf" data-resume-link target="_blank" rel="noopener">
+              <span class="ch-label" data-i18n="contact.resumeLabel">Resume</span>
+              <b class="ch-value" data-i18n="contact.resumeValue">Download the two-page PDF</b>
+              <i aria-hidden="true">↗</i>
+            </a>
+          </div>
+
+          <div class="contact-order-card">
+            <span class="contact-order-kicker"><span class="label-dot"></span><span data-i18n="contact.orderKicker">Ready to order?</span></span>
+            <h3 data-i18n="contact.orderTitle">Use the guided four-step brief.</h3>
+            <p data-i18n="contact.orderBody">Pick the service, describe the outcome and leave one way to reply. The brief lands in the same inbox, with more detail than a chat message.</p>
+            <a class="btn btn-primary" href="/start" data-start-link>
+              <span data-i18n="contact.orderButton">Start a project</span>
+              <svg class="ico arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M6 3h7v7"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-panel reveal">
+          <div class="contact-panel-head">
+            <span class="card-label"><span class="label-dot"></span><span data-i18n="contact.formTitle">Send a message</span></span>
+            <span data-i18n="contact.formNote">Goes to the studio inbox</span>
+          </div>
+
+          <form id="contact-form" novalidate>
+            <label class="field"><span data-i18n="form.name">Name *</span><input id="f-name" name="name" type="text" required maxlength="120" autocomplete="name"></label>
+            <div class="form-row">
+              <label class="field"><span data-i18n="form.email">Email</span><input id="f-email" name="email" type="email" maxlength="200" dir="ltr" autocomplete="email"></label>
+              <label class="field"><span data-i18n="order.phone">Phone / WhatsApp</span><input id="f-phone" name="phone" type="tel" maxlength="40" dir="ltr" autocomplete="tel"></label>
+            </div>
+            <label class="field"><span data-i18n="contact.message">Message *</span><textarea id="f-message" name="message" rows="5" required maxlength="5000" placeholder="What are you building, and what should it do?" data-i18n-ph="contact.messagePh"></textarea></label>
+            <div class="contact-form-actions">
+              <button class="btn btn-primary btn-wide" id="form-submit" type="submit">
+                <span data-i18n="contact.send">Send message</span>
+                <svg class="ico arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M6 3h7v7"/></svg>
+              </button>
+              <a class="btn btn-ghost order-guided" href="/start" data-start-link>
+                <span data-i18n="contact.guidedShort">Guided brief</span><span>↗</span>
+              </a>
+            </div>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            <p class="order-fine" data-i18n="contact.fine">No payment now. Messages are saved in the studio inbox and I reply within 24–48 hours.</p>
+            <div class="order-success" id="order-success" role="status" aria-live="polite" hidden>
+              <span>✓</span>
+              <div><b data-i18n="contact.successTitle">Message received.</b><p data-i18n="contact.successText">It is in the studio inbox. I will reply within 24–48 hours.</p></div>
+            </div>
+          </form>
+
+          <div class="contact-panel-foot">
+            <span data-i18n="contact.prefer">Prefer a structured brief?</span>
+            <a href="/start" data-start-link data-i18n="contact.guidedLink">Open the guided 4-step brief ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand"><img class="brand-mark" src="/static/icons/logo-mark.png" alt="" width="26" height="26"><span>NIMA</span></div>
+    <p>© <span id="year"></span> NIMA — <span data-i18n="footer.rights">All rights reserved.</span></p>
+    <div class="footer-contact" id="footer-contact" hidden>
+      <a id="footer-whatsapp" href="#" target="_blank" rel="noopener"><span data-i18n="v2.chWhatsapp">WhatsApp</span></a>
+      <a id="footer-phone" href="#" dir="ltr"></a>
+    </div>
+    <a class="footer-oss" href="https://github.com/nimabuild" target="_blank" rel="noopener" data-i18n="nav.opensource">Open Source</a>
+    <a class="back-top" href="#top"><span data-i18n="footer.top">Back to top</span><span>↑</span></a>
+  </footer>
+
+  <noscript><main><h2>About Nima</h2><p>I&#x27;m Nima — a full-stack developer with internationally certified expertise in Python and Java. I hold a Bachelor&#x27;s degree in Computer Engineering and I&#x27;m currently pursuing my Master&#x27;s in the same field. I build complete products from zero to launch: clean architecture, robust backends, SQL &amp; MongoDB databases, and pixel-perfect frontends with HTML, CSS and JavaScript. I&#x27;m also proficient in Photoshop, so every visual asset — from UI graphics to full image editing — is crafted in-house. One person, the whole stack.</p><p lang="fa" dir="rtl">من نیما هستم — توسعه‌دهنده فول‌استک با مدرک بین‌المللی پایتون و جاوا. مدرک کارشناسی مهندسی کامپیوتر دارم و در حال حاضر در مقطع کارشناسی ارشد همین رشته تحصیل می‌کنم. محصولات را از صفر تا صد می‌سازم: معماری تمیز، بک‌اند قدرتمند، پایگاه‌داده‌های SQL و MongoDB و فرانت‌اند دقیق با HTML، CSS و جاوااسکریپت. به فتوشاپ هم مسلط هستم؛ بنابراین تمام گرافیک‌ها و تصاویر پروژه را خودم طراحی و ویرایش می‌کنم. یک نفر، تمام مسیر توسعه.</p><h2>Applications for sale</h2><ul><li><strong>Smart Notebook</strong>: Offline-first student notebook PWA: handwriting, a four-corner board scanner that keeps circuits and formulas sharp, and on-device Persian speech-to-text. Notes and audio persist in IndexedDB, and the whole app installs on a phone and works without a connection.</li><li><strong>ShirazYar</strong>: Persian-first, offline-first Shiraz itinerary app: a Flutter Android client, a deterministic planner over 34 destinations, Jalali calendar, premium PDF export, and a FastAPI backend with Myket entitlement verification. Designed RTL from the first screen, not translated afterwards.</li><li><strong>CalCounter</strong>: Complete calorie &amp; nutrition tracker. Food diary with 35+ tracked micronutrients, barcode scanner, recipes, exercise, water and biometrics — everything stored offline in SQLite. Cross-platform Flutter app for Android, iOS and Windows. — 4,500,000 Toman</li><li><strong>Trade Man</strong>: A self-hosted trading panel for the Nobitex exchange. Every five minutes its agent scans eight pairs on hourly candles and trades one setup — an uptrend above the 200 and 1200 EMAs, entry when RSI(14) falls under 33, take-profit and stop sized from ATR. Paper and live margin modes run identical rules, and a logistic-regression model trained on three years of replayed history, and on every trade it closes, picks the exit profile. Backtester and Telegram alerts included. — 20,000,000 Toman</li><li><strong>Aura Stylist</strong>: Your on-device personal stylist. Rates your outfits with the camera, gives colour and body-type advice, and builds outfit combinations from your own wardrobe. 100% private — no cloud, everything runs and stays on the phone. — 4,000,000 Toman</li><li><strong>Ravaal</strong>: A Persian-first Android productivity app built with Flutter. Tasks, planning on the Jalali calendar, routines, habits, focus sessions and weekly reviews in one calm, fully right-to-left experience. Local-first storage so it works with no connection, background sync when there is one, reminders that actually fire, and a premium subscription billed through Myket. — 12,000,000 Toman</li><li><strong>Amazon Seller Dashboard</strong>: A fourteen-module control centre for running an Amazon.ae seller account end to end: intake, stock, FBA, pricing with full history, orders and profit, advertising, deals, events, market analysis, hazmat and inactive listings, and optimisation. Configuration, tasks, price history and catalogue state persist in SQLite. It runs today on mock data and local file uploads, and switches to the live SP-API and Ads API behind a single flag.</li><li><strong>TODO_List</strong>: Feature-rich Android to-do list app written in Java. Create tasks with date, time and event labels, stored locally with Room (SQLite). Exact alarms and notifications remind you at the due time — plus an early reminder 10 minutes before — and survive device reboots. Includes a calendar view that highlights every day with a task. — 3,000,000 Toman</li></ul><h2>Games</h2><ul><li><strong>Kelimeh</strong>: A Persian word-game suite built in Unity: Wordle, Spelling Bee, Connections, Letter Boxed and Mini Crossword share one deterministic solver engine and a frequency-tiered corpus. The architecture is ready; the corpus is the current release gate.</li><li><strong>Terrain Painter</strong>: Draw the ground under a rolling ball to keep it alive. Ink is limited, strokes crumble after seconds, and the physics run at a fixed 120 Hz. A complete HTML5 arcade game in a single file — touch and mouse ready, zero dependencies. — 1,500,000 Toman</li><li><strong>Sound Dash</strong>: A 3D lane-runner driven by YOUR music. Pick any song on your device — the game analyses beats, BPM and energy offline, then builds an obstacle course perfectly synced to the track. Endless content, fully offline. Built in Godot 4. — 3,000,000 Toman</li><li><strong>Shadow Runner</strong>: A cross-platform 3D stealth runner set in a city where safety moves with the sun. Survive exposure, dash between shadows, collect relics and master 1,000 deterministic levels across 50 districts. Includes six characters, two camera views, touch controls and offline PWA support.</li></ul><h2>Telegram bots</h2><ul><li><strong>Downloader Bot</strong>: Universal media downloader for Telegram: YouTube, Instagram, TikTok, Spotify, SoundCloud and 1000+ sites via yt-dlp. Tiered free/premium access, Telegram Stars and CryptoBot payments, sponsor gate, Redis file-id caching, rate limits and admin controls.</li><li><strong>Content Autopilot</strong>: Automates Telegram content ingestion, deduplication, draft preparation, approval and scheduled publishing.</li><li><strong>SubGate</strong>: Paid-channel subscriptions with watch-only USDT verification on TRON and TON, renewals and automatic expiry handling.</li><li><strong>Instagram DM Order Automation</strong>: Persian-first product replies and order capture from Instagram DMs, managed through a Telegram admin bot.</li></ul><h2>Websites built</h2><ul><li><strong>FAMA Store</strong>: Persian RTL e-commerce storefront for original cosmetics: category browsing, product search, product pages, shopping cart and special offers. Hand-coded HTML/CSS/JavaScript — fast, framework-free and fully responsive.</li><li><strong>KAVA Market</strong>: A streamlined hospitality marketplace for sourcing beans, ingredients, packaging and cafe equipment. Fast category browsing, smart search, delivery planning and order tracking keep daily purchasing simple.</li><li><strong>Motive Studio</strong>: An expressive portfolio for a multidisciplinary creative studio. A playful modular layout brings together brand strategy, campaigns, digital design, selected work and a clear collaboration process.</li><li><strong>Serein Coffee</strong>: An editorial storefront for a small-batch coffee roaster, pairing origin stories and tasting notes with a calm shopping flow. The warm, tactile interface stays focused from discovery to checkout.</li><li><strong>ROVA Coffee</strong>: A modern coffee shop with guided product discovery for beans, brewers and accessories. Useful filters, brew recommendations, account tools and a persistent offline-ready cart support confident purchases.</li></ul><h2>Brands worked with</h2><ul><li>Depoti</li><li>Weenk.ir</li><li>ORO Coffee</li><li>Deposmart.ir</li><li>Coffite</li></ul><h2>Contact</h2><p>nima1991zare@gmail.com</p></main></noscript>
+  <script id="content-data" type="application/json">{"settings": {"site_title_en": "Nima — Full-Stack Developer", "site_title_fa": "نیما — توسعه‌دهنده فول‌استک", "about_en": "I'm Nima — a full-stack developer with internationally certified expertise in Python and Java. I hold a Bachelor's degree in Computer Engineering and I'm currently pursuing my Master's in the same field. I build complete products from zero to launch: clean architecture, robust backends, SQL & MongoDB databases, and pixel-perfect frontends with HTML, CSS and JavaScript. I'm also proficient in Photoshop, so every visual asset — from UI graphics to full image editing — is crafted in-house. One person, the whole stack.", "about_fa": "من نیما هستم — توسعه‌دهنده فول‌استک با مدرک بین‌المللی پایتون و جاوا. مدرک کارشناسی مهندسی کامپیوتر دارم و در حال حاضر در مقطع کارشناسی ارشد همین رشته تحصیل می‌کنم. محصولات را از صفر تا صد می‌سازم: معماری تمیز، بک‌اند قدرتمند، پایگاه‌داده‌های SQL و MongoDB و فرانت‌اند دقیق با HTML، CSS و جاوااسکریپت. به فتوشاپ هم مسلط هستم؛ بنابراین تمام گرافیک‌ها و تصاویر پروژه را خودم طراحی و ویرایش می‌کنم. یک نفر، تمام مسیر توسعه.", "phone": "", "email": "nima1991zare@gmail.com", "telegram": "", "github": "https://github.com/nimabuild", "linkedin": "https://linkedin.com/in/nima-zare-dev", "whatsapp": "https://wa.me/989176057349", "instagram": "https://www.instagram.com/nimazare.dev/", "site_url": "https://nimabuild.podu.dev"}, "apps": [{"id": 13, "title_en": "Smart Notebook", "title_fa": "دفتر هوشمند", "desc_en": "Offline-first student notebook PWA: handwriting, a four-corner board scanner that keeps circuits and formulas sharp, and on-device Persian speech-to-text. Notes and audio persist in IndexedDB, and the whole app installs on a phone and works without a connection.", "desc_fa": "دفتر هوشمند دانشجویی آفلاین: یادداشت دست‌نویس، اسکنر تخته با اصلاح چهار گوشه که مدارها و فرمول‌ها را شارپ نگه می‌دارد، و تبدیل گفتار فارسی به متن روی دستگاه. یادداشت‌ها و صدا در IndexedDB می‌مانند و اپ روی گوشی نصب می‌شود و بدون اینترنت کار می‌کند.", "image": "/static/projects/smart-notebook.jpg", "url": "https://github.com/nimabuild/smart-notebook", "tech": "PWA · Vanilla JS · IndexedDB · Whisper · Canvas", "demo_url": "/static/demos/smart-notebook/", "price": 0.0, "currency": "IRT", "buyable": 0, "featured": 1}, {"id": 14, "title_en": "ShirazYar", "title_fa": "شیرازیار", "desc_en": "Persian-first, offline-first Shiraz itinerary app: a Flutter Android client, a deterministic planner over 34 destinations, Jalali calendar, premium PDF export, and a FastAPI backend with Myket entitlement verification. Designed RTL from the first screen, not translated afterwards.", "desc_fa": "اپلیکیشن سفر شیراز، فارسی و آفلاین‌محور: کلاینت اندروید Flutter، برنامه‌ریز قطعی روی ۳۴ مکان دیدنی، تقویم جلالی، خروجی PDF ویژه و بک‌اند FastAPI با تأیید خرید مایکت. از اولین صفحه راست‌به‌چپ طراحی شده، نه ترجمهٔ بعدی.", "image": "/static/projects/shirazyar.jpg", "url": "https://github.com/nimabuild/shirazyar", "tech": "Flutter · Dart · FastAPI · SQLite · Myket Billing", "demo_url": "/static/demos/shirazyar/", "price": 0.0, "currency": "IRT", "buyable": 0, "featured": 0}, {"id": 6, "title_en": "CalCounter", "title_fa": "کال‌کانتر", "desc_en": "Complete calorie & nutrition tracker. Food diary with 35+ tracked micronutrients, barcode scanner, recipes, exercise, water and biometrics — everything stored offline in SQLite. Cross-platform Flutter app for Android, iOS and Windows.", "desc_fa": "ردیاب کامل کالری و تغذیه. دفترچه غذایی با بیش از ۳۵ ریزمغذی، اسکنر بارکد، دستور پخت، ورزش، آب و شاخص‌های بدنی — همه به‌صورت آفلاین در SQLite. اپ فلاتر چندسکویی برای اندروید، iOS و ویندوز.", "image": "/static/projects/calcounter.png", "url": "", "tech": "Flutter · Dart · SQLite", "demo_url": "/static/demos/calcounter/", "price": 4500000.0, "currency": "IRT", "buyable": 1, "featured": 0}, {"id": 10, "title_en": "Trade Man", "title_fa": "تریدمن", "desc_en": "A self-hosted trading panel for the Nobitex exchange. Every five minutes its agent scans eight pairs on hourly candles and trades one setup — an uptrend above the 200 and 1200 EMAs, entry when RSI(14) falls under 33, take-profit and stop sized from ATR. Paper and live margin modes run identical rules, and a logistic-regression model trained on three years of replayed history, and on every trade it closes, picks the exit profile. Backtester and Telegram alerts included.", "desc_fa": "پنل معاملاتی خودمیزبان برای صرافی نوبیتکس. عامل معاملاتی هر پنج دقیقه هشت جفت‌ارز را روی کندل‌های یک‌ساعته بررسی می‌کند و یک ستاپ مشخص را معامله می‌کند: روند صعودی بالای میانگین‌های ۲۰۰ و ۱۲۰۰، ورود وقتی RSI زیر ۳۳ برود، و حد سود و حد ضرر بر پایه ATR. حالت آزمایشی و حالت واقعی با قوانین کاملاً یکسان اجرا می‌شوند و یک مدل رگرسیون لجستیک — آموزش‌دیده روی سه سال داده تاریخی و روی تک‌تک معاملات بسته‌شده خودش — نوع خروج هر معامله را انتخاب می‌کند. همراه با بک‌تست و هشدارهای تلگرام.", "image": "/static/projects/trade-man.svg", "url": "", "tech": "Node.js · JavaScript · Python · scikit-learn · SQLite · Nobitex API", "demo_url": "/static/demos/trade-man/", "price": 20000000.0, "currency": "IRT", "buyable": 1, "featured": 0}, {"id": 7, "title_en": "Aura Stylist", "title_fa": "آئورا استایلیست", "desc_en": "Your on-device personal stylist. Rates your outfits with the camera, gives colour and body-type advice, and builds outfit combinations from your own wardrobe. 100% private — no cloud, everything runs and stays on the phone.", "desc_fa": "استایلیست شخصی روی گوشی شما. با دوربین به استایل شما امتیاز می‌دهد، توصیه رنگ و فرم بدن ارائه می‌کند و از کمد لباس خودتان ترکیب پیشنهاد می‌دهد. کاملاً خصوصی — بدون کلاود، همه‌چیز روی گوشی.", "image": "/static/projects/aura-stylist.png", "url": "", "tech": "Flutter · Dart · SQLite · Camera", "demo_url": "/static/demos/aura-stylist/", "price": 4000000.0, "currency": "IRT", "buyable": 1, "featured": 0}, {"id": 11, "title_en": "Ravaal", "title_fa": "روال", "desc_en": "A Persian-first Android productivity app built with Flutter. Tasks, planning on the Jalali calendar, routines, habits, focus sessions and weekly reviews in one calm, fully right-to-left experience. Local-first storage so it works with no connection, background sync when there is one, reminders that actually fire, and a premium subscription billed through Myket.", "desc_fa": "اپلیکیشن اندرویدی بهره‌وری، ساخته‌شده با فلاتر و کاملاً فارسی و راست‌چین. کارها، برنامه‌ریزی روی تقویم شمسی، روال‌ها، عادت‌ها، جلسات تمرکز و مرور هفتگی، همه در یک تجربه آرام و بدون شلوغی. داده‌ها اول روی خود دستگاه ذخیره می‌شوند تا بدون اینترنت هم کار کند، در پس‌زمینه همگام‌سازی می‌شود، یادآورها واقعاً به‌موقع اجرا می‌شوند و اشتراک ویژه از طریق مایکت پرداخت می‌شود.", "image": "/static/projects/ravaal.svg", "url": "", "tech": "Flutter · Dart · Jalali Calendar · Offline-first · Myket Billing", "demo_url": "/static/demos/ravaal/", "price": 12000000.0, "currency": "IRT", "buyable": 1, "featured": 0}, {"id": 12, "title_en": "Amazon Seller Dashboard", "title_fa": "داشبورد فروشندگی آمازون", "desc_en": "A fourteen-module control centre for running an Amazon.ae seller account end to end: intake, stock, FBA, pricing with full history, orders and profit, advertising, deals, events, market analysis, hazmat and inactive listings, and optimisation. Configuration, tasks, price history and catalogue state persist in SQLite. It runs today on mock data and local file uploads, and switches to the live SP-API and Ads API behind a single flag.", "desc_fa": "مرکز کنترل چهارده‌ماژولی برای اداره کامل یک حساب فروشندگی در آمازون امارات: ورود کالا، موجودی، FBA، قیمت‌گذاری با تاریخچه کامل، سفارش‌ها و سود، تبلیغات، کمپین‌ها، رویدادها، تحلیل بازار، کالاهای خطرناک و غیرفعال، و بهینه‌سازی. تنظیمات، وظایف، تاریخچه قیمت و وضعیت کاتالوگ در SQLite ذخیره می‌شوند. امروز با داده آزمایشی و بارگذاری فایل کار می‌کند و با یک کلید به SP-API و Ads API واقعی سوییچ می‌شود.", "image": "/static/projects/amazon-dashboard.svg", "url": "https://github.com/nimabuild/Amazon_Dashboard", "tech": "Python · Streamlit · SQLite · Pandas · Amazon SP-API", "demo_url": "/static/demos/amazon-dashboard/", "price": 0.0, "currency": "IRT", "buyable": 0, "featured": 0}, {"id": 9, "title_en": "TODO_List", "title_fa": "تودو لیات", "desc_en": "Feature-rich Android to-do list app written in Java. Create tasks with date, time and event labels, stored locally with Room (SQLite). Exact alarms and notifications remind you at the due time — plus an early reminder 10 minutes before — and survive device reboots. Includes a calendar view that highlights every day with a task.", "desc_fa": "اپ لیست کارهای اندرویدی کامل با جاوا. ساخت وظیفه با تاریخ، ساعت و برچسب رویداد، ذخیره‌سازی محلی با Room (SQLite). آلارم دقیق و نوتیفیکیشن در زمان سررسید — به‌علاوه یادآور ۱۰ دقیقه زودتر — حتی بعد از ری‌استارت گوشی. همراه نمای تقویم که روزهای دارای وظیفه را مشخص می‌کند.", "image": "/static/projects/todo-list.png", "url": "", "tech": "Java · Android · Room · AlarmManager", "demo_url": "/static/demos/todo-list/", "price": 3000000.0, "currency": "IRT", "buyable": 1, "featured": 0}], "bots": [{"id": 4, "title_en": "Downloader Bot", "title_fa": "ربات دانلود", "desc_en": "Universal media downloader for Telegram: YouTube, Instagram, TikTok, Spotify, SoundCloud and 1000+ sites via yt-dlp. Tiered free/premium access, Telegram Stars and CryptoBot payments, sponsor gate, Redis file-id caching, rate limits and admin controls.", "desc_fa": "دانلودر جهانی رسانه در تلگرام: یوتیوب، اینستاگرام، تیک‌تاک، اسپاتیفای، ساندکلاد و بیش از ۱۰۰۰ سایت با yt-dlp. دسترسی رایگان/ویژه، پرداخت با Stars و CryptoBot، گیت کانال اسپانسر، کش فایل در Redis، محدودیت نرخ و ابزارهای مدیریت.", "image": "/static/projects/downloader-bot.jpg", "url": "https://github.com/nimabuild/telegram-downloader-bot", "tech": "Python · aiogram · yt-dlp · PostgreSQL · Redis · Docker", "demo_url": "/static/demos/downloader-bot/", "price": 0.0, "currency": "IRT", "buyable": 0, "featured": 0}, {"id": 5, "title_en": "Content Autopilot", "title_fa": "اتوپایلوت محتوا", "desc_en": "Automates Telegram content ingestion, deduplication, draft preparation, approval and scheduled publishing.", "desc_fa": "دریافت محتوا، حذف موارد تکراری، آماده‌سازی پیش‌نویس، تأیید و انتشار زمان‌بندی‌شده کانال تلگرام.", "image": "/static/projects/channel-autopilot.svg", "url": "https://github.com/nimabuild/AI-Channel-Autopilot", "tech": "Python · aiogram · Telethon · SQLAlchemy", "demo_url": "/static/demos/channel-autopilot/", "price": 0.0, "currency": "IRT", "buyable": 0, "featured": 1}, {"id": 2, "title_en": "SubGate", "title_fa": "ساب‌گیت", "desc_en": "Paid-channel subscriptions with watch-only USDT verification on TRON and TON, renewals and automatic expiry handling.", "desc_fa": "اشتراک کانال خصوصی با تأیید بدون کلید پرداخت USDT روی TRON و TON، تمدید و مدیریت خودکار انقضا.", "image": "/static/projects/subgate.svg", "url": "https://github.com/nimabuild/Telegram-Paid-Channel-Subscription-Bot-with-USDT-Auto-Payment", "tech": "Python · aiogram · USDT · TRON · TON · SQLAlchemy", "demo_url": "/static/demos/subgate/", "price": 0.0, "currency": "IRT", "buyable": 0, "featured": 0}, {"id": 3, "title_en": "Instagram DM Order Automation", "title_fa": "اتوماسیون سفارش دایرکت اینستاگرام", "desc_en": "Persian-first product replies and order capture from Instagram DMs, managed through a Telegram admin bot.", "desc_fa": "پاسخ‌گویی فارسی و ثبت سفارش از دایرکت اینستاگرام با مدیریت کامل از طریق ربات تلگرام.", "image": "/static/projects/instagram-dm-automation.svg", "url": "https://github.com/nimabuild/Instagram-DM-Order-Automation", "tech": "Python · aiogram · instagrapi · SQLAlchemy · Zarinpal", "demo_url": "/static/demos/instagram-dm-automation/", "price": 0.0, "currency": "IRT", "buyable": 0, "featured": 0}], "games": [{"id": 5, "title_en": "Kelimeh", "title_fa": "کلمه", "desc_en": "A Persian word-game suite built in Unity: Wordle, Spelling Bee, Connections, Letter Boxed and Mini Crossword share one deterministic solver engine and a frequency-tiered corpus. The architecture is ready; the corpus is the current release gate.", "desc_fa": "مجموعه بازی‌های کلمهٔ فارسی با Unity: وردل، زنبور کلمات، اتصال‌ها، جعبهٔ حروف و جدول کوچک، همه روی یک موتور حل‌کنندهٔ قطعی و یک پیکرهٔ واژگان سطح‌بندی‌شده. معماری آماده است و پیکرهٔ واژگان، دروازهٔ انتشار فعلی است.", "image": "/static/projects/kelimeh.jpg", "url": "https://github.com/nimabuild/kelimeh", "tech": "Unity · C# · .NET · Word games", "demo_url": "/static/demos/kelimeh/", "price": 0.0, "currency": "IRT", "buyable": 0, "featured": 1}, {"id": 1, "title_en": "Terrain Painter", "title_fa": "نقاش زمین", "desc_en": "Draw the ground under a rolling ball to keep it alive. Ink is limited, strokes crumble after seconds, and the physics run at a fixed 120 Hz. A complete HTML5 arcade game in a single file — touch and mouse ready, zero dependencies.", "desc_fa": "زیر توپِ در حال حرکت زمین بکشید تا زنده بماند. جوهر محدود است، خط‌ها بعد از چند ثانیه فرو می‌ریزند و فیزیک بازی با نرخ ثابت ۱۲۰ هرتز اجرا می‌شود. یک بازی آرکید کامل HTML5 در یک فایل — سازگار با لمس و ماوس، بدون هیچ وابستگی.", "image": "/static/projects/terrain-painter.png", "url": "", "tech": "HTML5 Canvas · JavaScript · Web Audio", "demo_url": "/static/demos/terrain-painter/", "price": 1500000.0, "currency": "IRT", "buyable": 1, "featured": 0}, {"id": 2, "title_en": "Sound Dash", "title_fa": "ساند دَش", "desc_en": "A 3D lane-runner driven by YOUR music. Pick any song on your device — the game analyses beats, BPM and energy offline, then builds an obstacle course perfectly synced to the track. Endless content, fully offline. Built in Godot 4.", "desc_fa": "یک بازی سه‌بعدی لِین‌رانر که با موسیقیِ خودِ شما اجرا می‌شود. هر آهنگی را انتخاب کنید — بازی ضرب‌ها، BPM و انرژی را آفلاین تحلیل می‌کند و مسیر موانع را دقیقاً هماهنگ با آهنگ می‌سازد. محتوای بی‌پایان، کاملاً آفلاین. ساخته‌شده با Godot 4.", "image": "/static/projects/sound-dash.png", "url": "", "tech": "Godot 4 · GDScript · Audio DSP", "demo_url": "/static/demos/sound-dash/", "price": 3000000.0, "currency": "IRT", "buyable": 1, "featured": 0}, {"id": 4, "title_en": "Shadow Runner", "title_fa": "شدو رانر", "desc_en": "A cross-platform 3D stealth runner set in a city where safety moves with the sun. Survive exposure, dash between shadows, collect relics and master 1,000 deterministic levels across 50 districts. Includes six characters, two camera views, touch controls and offline PWA support.", "desc_fa": "یک رانر مخفی‌کاری سه‌بعدی چندسکویی در شهری که منطقه امن آن با خورشید جابه‌جا می‌شود. بین سایه‌ها حرکت کنید، از نور جان سالم به در ببرید و در ۱۰۰۰ مرحله قطعی در ۵۰ منطقه پیش بروید. دارای شش شخصیت، دو نمای دوربین، کنترل لمسی و اجرای آفلاین.", "image": "/static/projects/shadow-runner.svg", "url": "", "tech": "Three.js · JavaScript · Vite · Capacitor · PWA", "demo_url": "/static/demos/shadow-runner/", "price": 0.0, "currency": "IRT", "buyable": 0, "featured": 0}], "websites": [{"id": 9, "title_en": "Build Process", "title_fa": "فرایند ساخت", "desc_en": "A scroll-driven case film that shows how a website gets made: brief, wireframes, code, tests and launch. Built as a sticky five-stage story with no video, so it loads instantly and works on every device.", "desc_fa": "یک فیلم محصول اسکرول‌محور که نشان می‌دهد سایت چطور ساخته می‌شود: بریف، وایرفریم، کد، تست و انتشار. یک داستان چسبان پنج‌مرحله‌ای بدون ویدیو که فوری بارگذاری می‌شود و روی هر دستگاهی کار می‌کند.", "image": "/static/projects/build-process-v2.jpg", "url": "", "tech": "HTML · CSS · JavaScript", "demo_url": "/static/demos/build-process/", "demo_only": 1, "price": 0.0, "currency": "IRT", "featured": 0}, {"id": 3, "title_en": "FAMA Store", "title_fa": "فروشگاه فاما", "desc_en": "Persian RTL e-commerce storefront for original cosmetics: category browsing, product search, product pages, shopping cart and special offers. Hand-coded HTML/CSS/JavaScript — fast, framework-free and fully responsive.", "desc_fa": "فروشگاه اینترنتی لوازم آرایشی اورجینال با طراحی راست‌به‌چپ: دسته‌بندی محصولات، جستجو، صفحه محصول، سبد خرید و پیشنهادهای ویژه. کدنویسی دستی با HTML/CSS/JS — سریع، بدون فریم‌ورک و کاملاً واکنش‌گرا.", "image": "/static/projects/fama.png", "url": "", "tech": "HTML · CSS · JavaScript · RTL", "demo_url": "/static/demos/fama/", "demo_only": 0, "price": 4000000.0, "currency": "IRT", "featured": 1}, {"id": 4, "title_en": "KAVA Market", "title_fa": "کاوا مارکت", "desc_en": "A streamlined hospitality marketplace for sourcing beans, ingredients, packaging and cafe equipment. Fast category browsing, smart search, delivery planning and order tracking keep daily purchasing simple.", "desc_fa": "مارکت‌پلیس یکپارچه برای تأمین دانه قهوه، مواد اولیه، بسته‌بندی و تجهیزات کافه. دسته‌بندی سریع، جستجوی هوشمند، برنامه‌ریزی ارسال و پیگیری سفارش، خرید روزانه را ساده می‌کند.", "image": "/static/projects/kava-market.svg", "url": "", "tech": "HTML · CSS · JavaScript · RTL", "demo_url": "/static/demos/kava-market/", "demo_only": 0, "price": 0.0, "currency": "IRT", "featured": 0}, {"id": 5, "title_en": "Motive Studio", "title_fa": "استودیو موتیو", "desc_en": "An expressive portfolio for a multidisciplinary creative studio. A playful modular layout brings together brand strategy, campaigns, digital design, selected work and a clear collaboration process.", "desc_fa": "پورتفولیوی پویا برای یک استودیوی خلاق چندتخصصی. چیدمان ماژولار و بازیگوش، استراتژی برند، کمپین‌ها، طراحی دیجیتال، پروژه‌های منتخب و فرایند همکاری را کنار هم قرار می‌دهد.", "image": "/static/projects/motive-studio.svg", "url": "", "tech": "HTML · CSS · JavaScript · RTL", "demo_url": "/static/demos/motive-studio/", "demo_only": 0, "price": 0.0, "currency": "IRT", "featured": 0}, {"id": 6, "title_en": "Serein Coffee", "title_fa": "قهوه سرین", "desc_en": "An editorial storefront for a small-batch coffee roaster, pairing origin stories and tasting notes with a calm shopping flow. The warm, tactile interface stays focused from discovery to checkout.", "desc_fa": "فروشگاهی با حال‌وهوای ادیتوریال برای قهوه‌های رست محدود که داستان خاستگاه و نت‌های طعمی را با خریدی آرام و روان ترکیب می‌کند. رابط گرم و ملموس از کشف محصول تا پرداخت متمرکز باقی می‌ماند.", "image": "/static/projects/serein-coffee.svg", "url": "", "tech": "HTML · CSS · JavaScript · RTL", "demo_url": "/static/demos/serein-coffee/", "demo_only": 0, "price": 0.0, "currency": "IRT", "featured": 0}, {"id": 7, "title_en": "ROVA Coffee", "title_fa": "قهوه رووا", "desc_en": "A modern coffee shop with guided product discovery for beans, brewers and accessories. Useful filters, brew recommendations, account tools and a persistent offline-ready cart support confident purchases.", "desc_fa": "فروشگاه مدرن قهوه با مسیر انتخاب راهنما برای دانه‌ها، ابزارهای دم‌آوری و لوازم جانبی. فیلترهای کاربردی، پیشنهاد دم‌آوری، ابزارهای حساب کاربری و سبد خرید آفلاین، انتخاب مطمئن‌تری می‌سازند.", "image": "/static/projects/rova-coffee.svg", "url": "", "tech": "HTML · CSS · JavaScript · PWA · RTL", "demo_url": "/static/demos/rova-coffee/", "demo_only": 0, "price": 0.0, "currency": "IRT", "featured": 0}], "brands": [{"id": 5, "name": "Depoti", "logo": "/static/projects/depoti-site.png", "url": "https://depoti.ir/"}, {"id": 6, "name": "Weenk.ir", "logo": "/static/projects/weenk-site.png", "url": "https://weenk.ir/"}, {"id": 7, "name": "ORO Coffee", "logo": "/static/projects/oro-site.png", "url": "https://orocoffee.ir/"}, {"id": 9, "name": "Deposmart.ir", "logo": "/static/projects/deposmart.png", "url": "https://deposmart.ir/"}, {"id": 8, "name": "Coffite", "logo": "/static/projects/coffete-site.png", "url": "https://coffite.ir/"}], "opensource": [{"id": 1, "title_en": "rudis", "title_fa": "رودیس", "desc_en": "A Redis-compatible in-memory key-value store written in Rust. It speaks RESP2 over TCP, so the official redis-cli and any Redis client library connect to it unchanged. Sixteen-shard storage engine, TTL expiry, pub/sub, and AOF plus snapshot persistence — built as a cargo workspace with a library crate and a server binary, covered by four integration suites and a criterion benchmark.", "desc_fa": "یک پایگاه‌داده کلید-مقدار درون‌حافظه‌ای سازگار با ردیس، نوشته‌شده با زبان Rust. پروتکل RESP2 را روی TCP پیاده‌سازی می‌کند؛ بنابراین redis-cli رسمی و هر کتابخانه کلاینت ردیس، بدون هیچ تغییری به آن وصل می‌شوند. موتور ذخیره‌سازی ۱۶ شارده، انقضای خودکار کلیدها، pub/sub و ماندگاری داده با AOF و اسنپ‌شات — به‌صورت یک cargo workspace با یک کتابخانه و یک سرور، همراه با چهار مجموعه تست یکپارچه و بنچمارک.", "image": "/static/projects/rudis.svg", "url": "https://github.com/nimabuild/rudis", "tech": "Rust · Tokio · RESP2 · Cargo Workspace", "demo_url": "/static/demos/rudis/", "featured": 0}, {"id": 2, "title_en": "RiffleDB", "title_fa": "ریفل‌دی‌بی", "desc_en": "A distributed SQL database engine in Rust. A complete query pipeline — parser, analyzer, planner, cost-based optimizer and executor — sits on MVCC storage with snapshot isolation, Raft consensus for replication, and a PostgreSQL wire-protocol gateway, so existing clients, drivers and ORMs connect without changes.", "desc_fa": "موتور پایگاه‌داده SQL توزیع‌شده با زبان Rust. یک خط لوله کامل پردازش کوئری — پارسر، تحلیل‌گر، برنامه‌ریز، بهینه‌ساز هزینه‌محور و اجراکننده — روی ذخیره‌سازی MVCC با جداسازی اسنپ‌شات، اجماع Raft برای تکثیر داده، و یک دروازه سازگار با پروتکل شبکه PostgreSQL؛ به این ترتیب کلاینت‌ها، درایورها و ORMهای موجود بدون تغییر به آن متصل می‌شوند.", "image": "/static/projects/riffledb.svg", "url": "https://github.com/nimabuild/riffledb", "tech": "Rust · Raft · MVCC · PostgreSQL Wire · SQL", "demo_url": "/static/demos/riffledb/", "featured": 1}]}</script>
+  <script src="/static/js/i18n.js?v=51"></script>
+  <script src="/static/js/morph.js?v=23"></script>
+  <script src="/static/js/particles.js?v=2"></script>
+  <script src="/static/js/app.js?v=64"></script>
+</body>
+</html>
