@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kelimeh — interactive demo</title>
+<style>
+  :root{
+    --bg:#070f28;--card:#0d1a3f;--card2:#101f49;--line:#23366d;--ink:#f5f7ff;--muted:#92a3cc;
+    --green:#43d7a0;--yellow:#f4c95d;--gray:#34456f;--accent:#ffd166;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;min-height:100vh;color:var(--ink);background:
+      radial-gradient(circle at 12% -10%,#203b8f 0,transparent 42%),
+      radial-gradient(circle at 96% 100%,#133568 0,transparent 38%),var(--bg);
+    font:15px/1.55 Tahoma,"Segoe UI",sans-serif;
+  }
+  .wrap{max-width:1080px;margin:auto;padding:28px}
+  .top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:22px}
+  .brand{font-weight:900;font-size:24px;letter-spacing:.14em}
+  .brand span{color:var(--accent)}
+  .tag{color:var(--muted);font-size:11px;letter-spacing:.12em}
+  .demo-pill{padding:6px 11px;border:1px solid #2b437e;border-radius:999px;color:#a9bbeb;font-size:10px;letter-spacing:.08em}
+  .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:16px}
+  .card{border:1px solid var(--line);border-radius:20px;background:linear-gradient(165deg,#0d1a3fdd,#091431ee);box-shadow:0 30px 70px #0005;padding:20px}
+  .game-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+  .game-head b{font-size:15px}
+  .game-head small{display:block;color:var(--muted);font-size:10px;margin-top:2px}
+  .streak{padding:4px 8px;border-radius:999px;background:#132758;color:var(--accent);font-size:10px}
+  .board{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;max-width:330px;margin:22px auto}
+  .cell{
+    aspect-ratio:1;display:grid;place-items:center;border:1px solid #2e447d;border-radius:9px;
+    background:#0b183c;font-size:clamp(19px,3.6vw,29px);font-weight:800;color:var(--ink);
+    transition:transform .2s ease,background .2s ease,border-color .2s ease;
+  }
+  .cell.filled{border-color:#5a79bd;transform:scale(1.025)}
+  .cell.green{background:var(--green);border-color:var(--green);color:#06251a}
+  .cell.yellow{background:var(--yellow);border-color:var(--yellow);color:#2a1e00}
+  .cell.gray{background:var(--gray);border-color:var(--gray);color:#c2cee9}
+  .status{text-align:center;min-height:26px;color:var(--muted);font-size:11px}
+  .status.good{color:var(--green);font-weight:700}
+  .keyboard{display:flex;flex-direction:column;gap:5px;margin-top:14px;direction:rtl}
+  .krow{display:flex;justify-content:center;gap:4px}
+  .key{
+    min-width:29px;height:34px;padding:0 4px;border:1px solid #2c4278;border-radius:6px;
+    background:#122453;color:#dce6ff;font:600 12px Tahoma,sans-serif;cursor:pointer;
+  }
+  .key:hover{background:#1a316b}
+  .key.wide{min-width:58px;font-size:10px;background:#1a3066}
+  .side-tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:15px}
+  .tab{border:1px solid var(--line);border-radius:999px;background:#0b183c;color:var(--muted);padding:6px 10px;font-size:10px}
+  .tab.on{border-color:var(--accent);color:var(--accent);background:#18254f}
+  .side h2{font-size:24px;line-height:1.25;margin:6px 0 8px;font-weight:800}
+  .side p{color:var(--muted);font-size:12px;line-height:1.8;margin:0 0 18px}
+  .facts{display:flex;flex-direction:column;gap:7px}
+  .fact{display:flex;align-items:center;gap:9px;padding:9px 10px;border:1px solid var(--line);border-radius:10px;background:#0a1638;color:#c0cdeb;font-size:11px}
+  .fact b{color:var(--accent);font-size:10px;min-width:20px}
+  .daily{margin-top:16px;padding:12px;border-radius:12px;background:linear-gradient(135deg,#17285e,#0d1a3f);border:1px solid #2c4278;color:#aebfe9;font-size:10.5px}
+  .daily b{display:block;color:#fff;font-size:12px;margin-bottom:2px}
+  @media(max-width:760px){
+    .wrap{padding:15px}.grid{grid-template-columns:1fr}.tag{display:none}
+    .side{order:-1}.side h2{font-size:20px}.board{max-width:290px}
+  }
+</style>
+<meta name="author" content="Nima Zare">
+  <link rel="author" href="https://nimabuild.podu.dev/about">
+</head>
+<body>
+<main class="wrap">
+  <header class="top">
+    <div><div class="brand">KELI<span>MEH</span></div><div class="tag">FIVE PERSIAN GAMES · ONE SOLVER ENGINE</div></div>
+    <span class="demo-pill">INTERACTIVE DEMO</span>
+  </header>
+  <div class="grid">
+    <section class="card">
+      <div class="game-head">
+        <div><b>چالش امروز</b><small>۵ حرف · تقویم شمسی</small></div>
+        <span class="streak">🔥 ۴ روز پیاپی</span>
+      </div>
+      <div class="board" id="board" aria-label="تخته حدس کلمه"></div>
+      <div class="status" id="status" role="status">یک کلمه پنج‌حرفی حدس بزنید.</div>
+      <div class="keyboard" id="keyboard" aria-label="صفحه‌کلید فارسی"></div>
+    </section>
+    <aside class="card side">
+      <div class="side-tabs"><span class="tab on">وردل</span><span class="tab">زنبور کلمات</span><span class="tab">اتصال‌ها</span><span class="tab">جدول</span></div>
+      <h2>پنج بازی.<br>یک زبان.</h2>
+      <p>وردل، زنبور کلمات، اتصال‌ها، جعبه حروف و جدول کوچک، همه روی یک موتور حل قطعی و یک پیکره واژگان سطح‌بندی‌شده.</p>
+      <div class="facts">
+        <span class="fact"><b>01</b>موتور قطعی، بدون پاسخ تصادفی</span>
+        <span class="fact"><b>02</b>پیکره فارسی بر اساس بسامد</span>
+        <span class="fact"><b>03</b>آماده انتشار روی موبایل</span>
+      </div>
+      <div class="daily"><b>نسخه نمایشی</b>این دمو فقط منطق حدس و بازخورد رنگی را نشان می‌دهد؛ بانک واژگان کامل در نسخه محصول است.</div>
+    </aside>
+  </div>
+</main>
+<script>
+  (function(){
+    var target = "کتابی".split("");
+    var board = document.getElementById("board");
+    var keyboard = document.getElementById("keyboard");
+    var status = document.getElementById("status");
+    var guesses = [];
+    var current = "";
+    var maxRows = 6;
+    var letters = "ضصثقفغعهخحجچشسیبلاتنمکگظطزرذدپو".split("");
+    var rows = [
+      "ضصثقفغعهخحجچ",
+      "شسیبلاتنمکگ",
+      "ظطزرذدپو"
+    ];
+
+    function draw(){
+      board.innerHTML = "";
+      for (var r = 0; r < maxRows; r++) {
+        var g = guesses[r];
+        for (var c = 0; c < 5; c++) {
+          var cell = document.createElement("div");
+          cell.className = "cell";
+          var ch = g ? g.word[c] : (r === guesses.length ? current[c] : "");
+          if (ch) { cell.textContent = ch; cell.classList.add("filled"); }
+          if (g) cell.classList.add(g.score[c]);
+          board.appendChild(cell);
+        }
+      }
+      status.textContent = guesses.length === 0
+        ? "یک کلمه پنج‌حرفی حدس بزنید."
+        : (guesses[guesses.length - 1].win ? "درست بود! 🎉" : "دوباره تلاش کنید.");
+      status.className = "status" + (guesses.length && guesses[guesses.length - 1].win ? " good" : "");
+      if (guesses.length && guesses[guesses.length - 1].win) {
+        status.textContent = "درست بود! دمو را با بقیه بازی‌ها ادامه دهید.";
+      }
+      if (guesses.length >= maxRows && !(guesses[guesses.length - 1] || {}).win) {
+        status.textContent = "فرصت امروز تمام شد. کلمه: " + target.join("");
+      }
+    }
+
+    function scoreGuess(word){
+      var result = [], left = target.slice();
+      for (var i = 0; i < 5; i++) {
+        if (word[i] === target[i]) { result[i] = "green"; left[i] = null; }
+      }
+      for (var j = 0; j < 5; j++) {
+        if (result[j]) continue;
+        var idx = left.indexOf(word[j]);
+        if (idx > -1) { result[j] = "yellow"; left[idx] = null; }
+        else result[j] = "gray";
+      }
+      return result;
+    }
+
+    function submit(){
+      if (current.length < 5 || guesses.length >= maxRows) {
+        status.textContent = "اول پنج حرف را کامل کنید.";
+        return;
+      }
+      var score = scoreGuess(current.split(""));
+      guesses.push({ word: current.split(""), score: score, win: current === target.join("") });
+      current = "";
+      draw();
+    }
+
+    function press(ch){
+      if (current.length >= 5 || guesses.length >= maxRows) return;
+      current += ch;
+      draw();
+    }
+
+    var kb = document.createElement("div");
+    rows.forEach(function(line){
+      var row = document.createElement("div");
+      row.className = "krow";
+      line.split("").forEach(function(ch){
+        var b = document.createElement("button");
+        b.className = "key"; b.type = "button"; b.textContent = ch;
+        b.onclick = function(){ press(ch); };
+        row.appendChild(b);
+      });
+      kb.appendChild(row);
+    });
+    var last = document.createElement("div");
+    last.className = "krow";
+    var del = document.createElement("button");
+    del.className = "key wide"; del.type = "button"; del.textContent = "حذف";
+    del.onclick = function(){ current = current.slice(0, -1); draw(); };
+    var enter = document.createElement("button");
+    enter.className = "key wide"; enter.type = "button"; enter.textContent = "بررسی";
+    enter.onclick = submit;
+    last.appendChild(del); last.appendChild(enter);
+    kb.appendChild(last);
+    keyboard.appendChild(kb);
+
+    // One played row so the demo opens with a real board state, then the
+    // visitor can finish the current puzzle themselves.
+    current = "";
+    guesses.push({ word: "شیراز".split(""), score: scoreGuess("شیراز".split("")), win: false });
+    draw();
+  })();
+</script>
+<!-- Nima Zare attribution -->
+<a href="https://nimabuild.podu.dev/" target="_blank" rel="noopener" data-nima-credit class="nima-demo-credit" aria-label="Demo built by Nima Zare - nimabuild.podu.dev" style="position:fixed;left:12px;bottom:12px;z-index:2147483000;display:inline-flex;align-items:center;gap:5px;padding:6px 10px;border-radius:999px;background:rgba(5,8,16,.88);color:#dbe7ff;border:1px solid rgba(138,167,255,.45);font:600 11px/1.2 Inter,system-ui,-apple-system,Segoe UI,Tahoma,sans-serif;text-decoration:none;letter-spacing:.01em;box-shadow:0 8px 22px rgba(0,0,0,.45);direction:ltr">Demo by <span style="color:#8aa7ff">Nima Zare</span> &#8599;</a>
+</body>
+</html>

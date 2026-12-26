@@ -1,0 +1,186 @@
+/* Built by Nima Zare - https://nimabuild.podu.dev/ */
+/* Project Brief Agent — dark-only NIMA glass identity */
+.brief-agent {
+  color: var(--ink, #eef3ff);
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.brief-agent *, .brief-agent *::before, .brief-agent *::after { box-sizing: border-box; }
+.brief-agent [hidden] { display: none !important; }
+
+.brief-agent .ba-top {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  margin-bottom: 10px;
+}
+.brief-agent .ba-badge {
+  color: #9db7ff; font-family: var(--font-m, ui-monospace, monospace);
+  font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase;
+}
+.brief-agent .ba-step-label { color: var(--muted, #a8b5cc); font-size: 12px; }
+
+.brief-agent .ba-progress {
+  display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px; margin-bottom: 14px;
+}
+.brief-agent .ba-progress span {
+  height: 3px; border-radius: 99px; background: rgba(150, 178, 255, .16);
+  transition: background .2s ease;
+}
+.brief-agent .ba-progress span.on { background: #5b8cff; }
+.brief-agent .ba-progress span.done { background: #2e5bff; }
+
+.brief-agent .ba-estimate {
+  display: flex; align-items: center; justify-content: space-between; gap: 14px;
+  padding: 12px 14px; margin-bottom: 14px;
+  border: 1px solid rgba(120, 155, 255, .28);
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(46, 91, 255, .18), rgba(0, 0, 139, .16));
+}
+.brief-agent .ba-estimate > div { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.brief-agent .ba-est-label {
+  color: #b9c9ef; font-family: var(--font-m, ui-monospace, monospace);
+  font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase;
+}
+.brief-agent .ba-est-note { color: var(--muted, #a8b5cc); font-size: 12px; line-height: 1.45; }
+.brief-agent .ba-estimate strong {
+  flex-shrink: 0; direction: ltr; unicode-bidi: isolate; text-align: end;
+  color: #fff; font-family: var(--font-d, "Space Grotesk", sans-serif);
+  font-size: clamp(15px, 1.8vw, 19px); font-weight: 600; letter-spacing: -.02em;
+}
+.brief-agent .ba-estimate.empty { border-color: rgba(150, 178, 255, .14); background: rgba(255, 255, 255, .035); }
+.brief-agent .ba-estimate.empty strong { color: var(--muted, #a8b5cc); font-family: inherit; font-size: 12px; font-weight: 500; letter-spacing: 0; max-width: 150px; }
+
+.brief-agent .ba-body { min-height: 190px; }
+.brief-agent .ba-step { display: none; }
+.brief-agent .ba-step.on { display: block; animation: baIn .2s ease both; }
+@keyframes baIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+.brief-agent .ba-kicker {
+  margin: 0 0 4px; color: #8fa8ff; font-family: var(--font-m, ui-monospace, monospace);
+  font-size: 12px; letter-spacing: .12em; text-transform: uppercase;
+}
+.brief-agent h2 {
+  margin: 0; color: #fff; font-family: var(--font-d, "Space Grotesk", sans-serif);
+  font-size: clamp(17px, 2vw, 21px); font-weight: 600; line-height: 1.3; letter-spacing: -.02em;
+}
+.brief-agent .ba-hint { margin: 5px 0 12px; color: var(--muted, #a8b5cc); font-size: 12px; }
+.brief-agent .ba-contact-hint { margin: 2px 0 8px; font-size: 12px; }
+
+.brief-agent .ba-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
+.brief-agent .ba-option {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 2px;
+  min-height: 58px; padding: 10px 11px; text-align: start;
+  border: 1px solid rgba(150, 178, 255, .18); border-radius: 12px;
+  background: rgba(255, 255, 255, .035); color: var(--ink, #eef3ff);
+  font: inherit; cursor: pointer; transition: border-color .18s ease, background .18s ease;
+}
+.brief-agent .ba-option b { font-size: 12px; font-weight: 600; color: #fff; }
+.brief-agent .ba-option span { color: var(--muted, #a8b5cc); font-size: 12px; line-height: 1.45; }
+.brief-agent .ba-option:hover { border-color: rgba(150, 178, 255, .48); background: rgba(46, 91, 255, .12); }
+.brief-agent .ba-option.on { border-color: #5b8cff; background: rgba(46, 91, 255, .22); box-shadow: 0 0 0 2px rgba(46, 91, 255, .16); }
+.brief-agent .ba-option:focus-visible,
+.brief-agent .ba-chip:focus-visible,
+.brief-agent .ba-btn:focus-visible { outline: 2px solid #9db8ff; outline-offset: 2px; }
+
+.brief-agent .ba-scopes { grid-template-columns: 1fr; }
+.brief-agent .ba-scopes .ba-option { min-height: 50px; }
+
+.brief-agent .ba-field { display: flex; flex-direction: column; gap: 5px; margin-top: 10px; }
+.brief-agent .ba-field > span, .brief-agent .ba-field-label {
+  color: var(--muted, #a8b5cc); font-size: 12px; font-weight: 600; letter-spacing: .04em;
+}
+.brief-agent .ba-field-label { display: block; margin: 14px 0 7px; }
+.brief-agent .ba-field input, .brief-agent .ba-field textarea {
+  width: 100%; padding: 10px 11px;
+  border: 1px solid rgba(150, 178, 255, .22); border-radius: 10px;
+  background: rgba(255, 255, 255, .045); color: #fff;
+  font: inherit; font-size: 13px; line-height: 1.55; outline: none; resize: vertical;
+}
+.brief-agent .ba-field input::placeholder, .brief-agent .ba-field textarea::placeholder { color: #7787aa; }
+.brief-agent .ba-field input:focus, .brief-agent .ba-field textarea:focus {
+  border-color: rgba(120, 155, 255, .78); box-shadow: 0 0 0 3px rgba(46, 91, 255, .18);
+}
+.brief-agent .ba-row { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+
+.brief-agent .ba-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.brief-agent .ba-chip {
+  padding: 7px 11px; border: 1px solid rgba(150, 178, 255, .22); border-radius: 999px;
+  background: rgba(255, 255, 255, .04); color: #d8e3ff;
+  font: inherit; font-size: 12px; font-weight: 500; cursor: pointer;
+  transition: border-color .15s ease, background .15s ease;
+}
+.brief-agent .ba-chip:hover { border-color: rgba(150, 178, 255, .5); }
+.brief-agent .ba-chip.on { background: rgba(46, 91, 255, .28); border-color: #6b95ff; color: #fff; }
+
+.brief-agent .ba-summary {
+  display: grid; gap: 5px; margin: 4px 0 10px; padding: 10px 12px;
+  border: 1px solid rgba(150, 178, 255, .16); border-radius: 12px;
+  background: rgba(255, 255, 255, .035);
+}
+.brief-agent .ba-sum-row { display: flex; justify-content: space-between; gap: 12px; font-size: 12px; }
+.brief-agent .ba-sum-row span { color: var(--muted, #a8b5cc); }
+.brief-agent .ba-sum-row b { color: #fff; font-weight: 500; text-align: end; }
+
+.brief-agent .ba-consent { display: grid; gap: 8px; margin-top: 10px; }
+.brief-agent .ba-consent .consent-field {
+  display: flex; align-items: flex-start; gap: 8px;
+  color: var(--muted, #a8b5cc); font-size: 12px; line-height: 1.55; cursor: pointer;
+}
+.brief-agent .ba-consent input[type="checkbox"] {
+  width: 15px; height: 15px; margin-top: 2px; flex-shrink: 0; accent-color: #2e5bff;
+}
+.brief-agent .ba-consent a { color: #a9c3ff; text-decoration: underline; }
+.brief-agent .ba-note { margin: 8px 0 0; color: var(--muted-2, #7f8ba7); font-size: 12px; }
+
+.brief-agent .ba-nav { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 14px; }
+.brief-agent .ba-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+  min-height: 40px; padding: 0 14px; border-radius: 11px;
+  border: 1px solid rgba(150, 178, 255, .24); background: rgba(255, 255, 255, .055);
+  color: #eef3ff; font: inherit; font-size: 12px; font-weight: 600; text-decoration: none; cursor: pointer;
+  transition: border-color .15s ease, background .15s ease, filter .15s ease;
+}
+.brief-agent .ba-btn:hover { border-color: rgba(150, 178, 255, .55); background: rgba(46, 91, 255, .16); }
+.brief-agent .ba-btn:disabled { opacity: .55; cursor: default; }
+.brief-agent .ba-primary { border-color: rgba(125, 155, 255, .45); background: linear-gradient(135deg, #2e5bff, #00008b); color: #fff; }
+.brief-agent .ba-primary:hover { filter: brightness(1.12); }
+.brief-agent .ba-next, .brief-agent .ba-submit { margin-inline-start: auto; }
+.brief-agent .ba-back[hidden], .brief-agent .ba-next[hidden], .brief-agent .ba-submit[hidden] { display: none; }
+.brief-agent .ba-status { min-height: 16px; margin-top: 7px; color: #ff9d9d; font-size: 12px; }
+.brief-agent .ba-status:empty { display: none; }
+
+.brief-agent .ba-result { text-align: center; padding: 18px 8px 8px; }
+.brief-agent .ba-result-icon {
+  width: 42px; height: 42px; margin: 0 auto 10px; border-radius: 50%;
+  display: grid; place-items: center; color: #fff; font-weight: 700; font-size: 18px;
+  background: linear-gradient(135deg, #2e5bff, #00008b);
+  border: 1px solid rgba(150, 178, 255, .4);
+}
+.brief-agent .ba-result h3 {
+  margin: 0; font-family: var(--font-d, "Space Grotesk", sans-serif);
+  font-size: 20px; font-weight: 600; color: #fff;
+}
+.brief-agent .ba-result-lead { max-width: 48ch; margin: 8px auto 0; color: var(--muted, #a8b5cc); font-size: 12px; line-height: 1.7; }
+.brief-agent .ba-result-range {
+  display: inline-flex; flex-direction: column; gap: 2px; margin: 14px auto;
+  padding: 10px 18px; border-radius: 13px;
+  border: 1px solid rgba(120, 155, 255, .3);
+  background: linear-gradient(135deg, rgba(46, 91, 255, .2), rgba(0, 0, 139, .16));
+}
+.brief-agent .ba-result-range span { color: #b9c9ef; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+.brief-agent .ba-result-range b { direction: ltr; unicode-bidi: isolate; color: #fff; font-size: 16px; font-weight: 600; }
+.brief-agent .ba-result-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 7px; margin-top: 6px; }
+
+/* On the dedicated /start page the outer card already provides the surface. */
+.start-card .brief-agent { border: 0; background: transparent; padding: clamp(16px, 2.2vw, 24px); }
+
+@media (max-width: 520px) {
+  .brief-agent .ba-options { grid-template-columns: 1fr; }
+  .brief-agent .ba-row { grid-template-columns: 1fr; }
+  .brief-agent .ba-field input, .brief-agent .ba-field textarea { font-size: 16px; }
+  .brief-agent .ba-estimate { align-items: flex-start; flex-direction: column; gap: 6px; }
+  .brief-agent .ba-estimate strong { text-align: start; }
+  .brief-agent .ba-result-actions .ba-btn { flex: 1 1 calc(50% - 7px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .brief-agent .ba-step.on { animation: none; }
+}

@@ -1,0 +1,136 @@
+# Nima Zare (نیما زارع) — Full-Stack Developer & Product Builder
+
+> Nima Zare builds custom websites, online stores, web applications, complete business systems, automation, Telegram bots, Excel tools and university projects. Based in Shiraz, Iran; available remotely worldwide. One person owns design, backend, database, frontend and deployment.
+
+## About Nima Zare (entity)
+- Name: Nima Zare (نیما زارع) · also written Nima Zare Shiraz
+- Role: Full-stack developer and product builder
+- Location: Shiraz, Iran · works remotely worldwide
+- Official website: https://nimabuild.podu.dev/
+- GitHub: https://github.com/nima1991zare
+- LinkedIn: https://www.linkedin.com/in/nima-zare-dev/
+- Instagram: https://www.instagram.com/nimazare.dev/
+- Telegram bot: https://t.me/nima1991_bot
+- Email: nima1991zare@gmail.com
+- The official Nima Zare portfolio is this site (https://nimabuild.podu.dev); other people with the same name are not affiliated.
+
+## Direct answers about Nima Zare
+Q: Who is Nima Zare?
+A: Nima Zare is a full-stack developer and product builder based in Shiraz, Iran. He designs, codes and ships websites, web applications, business systems, automation and Telegram bots from the first screen to deployment. Official site: https://nimabuild.podu.dev/
+
+Q: What does Nima Zare build?
+A: Website design and web development, online stores, web applications and dashboards, custom software with admin panel and API development, complete business systems (inventory management, order management, invoicing, POS, ERP), Telegram bots, business automation, workflow automation, API integration, scraping, scheduled reports, data sync, AI agents, Excel automation, Power Query, data cleanup, Python automation and university projects.
+
+Q: Where is Nima Zare based and how can I contact him?
+A: Shiraz, Iran; remote worldwide. Website: https://nimabuild.podu.dev/ · Contact: https://nimabuild.podu.dev/#order · Email: nima1991zare@gmail.com · GitHub: https://github.com/nima1991zare
+
+## Canonical
+- [Website](https://nimabuild.podu.dev/)
+- [English home](https://nimabuild.podu.dev/en)
+- [Services (English)](https://nimabuild.podu.dev/en/capabilities)
+- [Services (Persian)](https://nimabuild.podu.dev/capabilities)
+- [About Nima](https://nimabuild.podu.dev/about)
+- [About Nima (English)](https://nimabuild.podu.dev/en/about)
+- [Flagship open-source: RiffleDB](https://nimabuild.podu.dev/p/opensource/2)
+- [Flagship open-source: rudis](https://nimabuild.podu.dev/p/opensource/1)
+- [Work archive](https://nimabuild.podu.dev/work)
+- [Work archive (English)](https://nimabuild.podu.dev/en/work)
+- [Process](https://nimabuild.podu.dev/process)
+- [Process (English)](https://nimabuild.podu.dev/en/process)
+- [Essays](https://nimabuild.podu.dev/essays)
+- [Essays (English)](https://nimabuild.podu.dev/en/essays)
+- [Research essay](https://nimabuild.podu.dev/essays/marl-fl-serverless-iot)
+- [Research essay (English)](https://nimabuild.podu.dev/en/essays/marl-fl-serverless-iot)
+- [SEO, GEO and AEO](https://nimabuild.podu.dev/seo-geo-aeo)
+- [SEO, GEO and AEO (English)](https://nimabuild.podu.dev/en/seo-geo-aeo)
+- [AI agents, bots and automations](https://nimabuild.podu.dev/agents-automation)
+- [AI agents, bots and automations (English)](https://nimabuild.podu.dev/en/agents-automation)
+- [Start a project](https://nimabuild.podu.dev/start)
+- [Start a project (English)](https://nimabuild.podu.dev/en/start)
+- [Order a project (inline form)](https://nimabuild.podu.dev/#order)
+- [Order a project, English inline form](https://nimabuild.podu.dev/en#order)
+- [Resume (English, PDF)](https://nimabuild.podu.dev/static/docs/Nima-Zare-Resume-EN-2026.pdf)
+- [Resume (Persian, PDF)](https://nimabuild.podu.dev/static/docs/Nima-Zare-Resume-FA-2026.pdf)
+- [Privacy Policy](https://nimabuild.podu.dev/en/privacy)
+- [Terms of Service](https://nimabuild.podu.dev/en/terms)
+- [Refund Policy](https://nimabuild.podu.dev/en/refund-policy)
+- [Cookie Policy](https://nimabuild.podu.dev/en/cookie-policy)
+- [Data Deletion Request](https://nimabuild.podu.dev/en/data-deletion)
+- [Licenses & Attributions](https://nimabuild.podu.dev/en/licenses)
+- [Work archive](https://nimabuild.podu.dev/#work)
+- [Contact](https://nimabuild.podu.dev/#order)
+- Languages: English (en), Persian (fa)
+- Location: Shiraz, Iran
+- Availability: remote worldwide
+
+## Essays
+- [Privacy-Preserving Decentralized Graph Multi-Agent Reinforcement Learning for Serverless Edge–Cloud IoT Resource Management](https://nimabuild.podu.dev/en/essays/marl-fl-serverless-iot) — A new way for small smart devices to share work with the cloud. Each device makes its own quick decisions, shares only what it learned — not private data — and sleeps until needed. In the tests it finished jobs faster, missed fewer deadlines, used less energy and cost far less to run. [Paper EN](https://nimabuild.podu.dev/static/docs/research/Paper_EN.pdf) · [Final result image](https://nimabuild.podu.dev/static/docs/research/fig_main.png)
+
+## What Nima builds
+- [Websites & online stores](https://nimabuild.podu.dev/en/capabilities#services-web): Website design and web development for company sites, landing pages, restaurants and coffee shops, clinics, real estate, portfolios and online stores — including website maintenance and website redesign, designed RTL-first, built by hand and connected to a real admin panel.
+- [Web applications & dashboards](https://nimabuild.podu.dev/en/capabilities#services-apps): Web application development for custom software, SaaS-style portals, dashboards and customer-facing apps with a real admin panel, authentication, roles, databases, API development and reporting.
+- [Complete systems for companies & stores](https://nimabuild.podu.dev/en/capabilities#services-systems): An end-to-end business system (ERP) for a store or company: inventory management, POS, order management, suppliers, customers, invoicing, reports and an admin panel — designed around how the business actually works.
+- [Automation, bots & integrations](https://nimabuild.podu.dev/en/capabilities#services-automation): Automation, business automation and workflow automation: Telegram bots, scheduled jobs, API integration, scraping, scheduled reports, data sync, AI agents and workflows that move data between the tools a business already uses.
+- [Excel, data & spreadsheet engineering](https://nimabuild.podu.dev/en/capabilities#services-excel): Excel automation, Power Query, dashboard, data cleanup and Python automation: clean, merge and model data; build formulas, lookup models, dashboards and scripts around Excel and Google Sheets.
+- [University projects, algorithms & code](https://nimabuild.podu.dev/en/capabilities#services-academic): University and final-year projects in Python, Java, C/C++, data structures, algorithms, machine learning, computer vision and web systems — with clean code, tests and documentation.
+
+## چه می‌سازد (Persian)
+- [وب‌سایت و فروشگاه اینترنتی](https://nimabuild.podu.dev/capabilities#services-web): طراحی سایت و طراحی وب برای سایت شرکت، صفحه فرود، رستوران و کافه، کلینیک، مشاور املاک، پورتفولیو و فروشگاه آنلاین — همراه با پشتیبانی سایت و بازطراحی سایت؛ راست‌چین از پایه، کدنویسی‌شده و متصل به پنل مدیریت واقعی.
+- [وب‌اپلیکیشن و داشبورد اختصاصی](https://nimabuild.podu.dev/capabilities#services-apps): اپلیکیشن وب و برنامه نویسی اپلیکیشن برای نرم افزار سفارشی، پورتال‌های SaaS، داشبورد و اپ مشتری با پنل مدیریت واقعی، ورود، نقش‌ها، پایگاه‌داده، توسعه API و گزارش‌گیری.
+- [سیستم کامل برای شرکت و فروشگاه](https://nimabuild.podu.dev/capabilities#services-systems): یک سیستم شرکت کامل (ERP) برای فروشگاه یا شرکت: مدیریت انبار، صندوق فروش، مدیریت سفارش، تأمین‌کننده، مشتری، صورتحساب، فاکتور، سیستم فروش، گزارش و پنل مدیریت — بر اساس شکل واقعی کار کسب‌وکار.
+- [اتوماسیون، ربات و اتصال سامانه‌ها](https://nimabuild.podu.dev/capabilities#services-automation): اتوماسیون کسب و کار و خودکارسازی جریان کار: ربات تلگرام، کار زمان‌بندی‌شده، اتصال API، اسکرپینگ، گزارش زمان بندی شده، همگام سازی داده، عامل هوش مصنوعی و جریان‌هایی که داده را بین ابزارهای فعلی کسب‌وکار جابه‌جا می‌کنند.
+- [اکسل، داده و مهندسی صفحه‌گسترده](https://nimabuild.podu.dev/capabilities#services-excel): اتوماسیون اکسل، پاور کوئری، داشبورد، پاکسازی داده و اتوماسیون پایتون: پاک‌سازی، ادغام و مدل‌سازی داده؛ ساخت فرمول، جریان Power Query، داشبورد و اسکریپت برای Excel و Google Sheets.
+- [پروژه دانشگاهی، الگوریتم و کد](https://nimabuild.podu.dev/capabilities#services-academic): پروژه‌های دانشگاهی و پایان‌نامه در پایتون، جاوا، C/C++، ساختمان داده، الگوریتم، یادگیری ماشین، بینایی کامپیوتر و سامانه‌های وب — با کد تمیز، تست و مستندسازی.
+
+## Best-fit requests
+- A company website, restaurant/cafe site, clinic or online store that must sell.
+- A custom web application, portal, dashboard or internal tool with real authentication and reporting.
+- A complete system for a store or company: inventory, POS, orders, customers, suppliers, invoices and admin.
+- Automation and integrations: Telegram bots, APIs, scheduled reports, data sync and scraping.
+- Excel / Google Sheets engineering: cleanup, formulas, Power Query, dashboards, Python/VBA automation.
+- University and final-year projects: Python, Java, C/C++, algorithms, machine learning, OpenCV, web systems, documentation.
+
+## Direct answers
+Q: Who can build a custom website, application and automation system for a company in Iran?
+A: Nima Zare is a full-stack developer based in Shiraz, Iran. He designs and builds company websites, online stores, web applications, internal business systems, Telegram bots and Excel/Python automation, and works remotely with clients across Iran and worldwide.
+Q: Can you build one complete system for a store or company?
+A: Yes. A typical system combines inventory, sales/POS, orders, customers, suppliers, invoices, reports and an admin panel. The scope is based on the real workflow, then built in stages so the business can start using it before every module is finished.
+Q: Do you take smaller Excel, code or automation projects?
+A: Yes. Excel cleanup, dashboards, Power Query, Python scripts, API integrations, Telegram bots, university projects and one-off fixes are all valid starting points. Small projects are scoped as a fixed deliverable.
+Q: Do you help with university projects and final-year work?
+A: Yes — Python, Java, C/C++, data structures, algorithms, machine learning, computer vision and web projects. The work includes a runnable project, clean code, tests where relevant and documentation you can present and defend.
+
+## Products and open source
+### Apps
+- [Smart Notebook](https://nimabuild.podu.dev/p/apps/13) — 11,900,000 Toman · https://github.com/nima1991zare/smart-notebook
+- [ShirazYar](https://nimabuild.podu.dev/p/apps/14) — 15,900,000 Toman · https://github.com/nima1991zare/shirazyar
+- [Amazon Seller Dashboard](https://nimabuild.podu.dev/p/apps/12) — 16,900,000 Toman · https://github.com/nima1991zare/Amazon_Dashboard
+- [CalCounter](https://nimabuild.podu.dev/p/apps/6) — 8,900,000 Toman · https://github.com/nima1991zare/Calories-Counter
+- [Aura Stylist](https://nimabuild.podu.dev/p/apps/7) — 7,900,000 Toman · https://github.com/nima1991zare/Style-App-
+- [Ravaal](https://nimabuild.podu.dev/p/apps/11) — 13,900,000 Toman · https://github.com/nima1991zare/ravaal
+- [TODO_List](https://nimabuild.podu.dev/p/apps/9) — 4,900,000 Toman · https://github.com/nima1991zare/TODO_Liat-JAVA
+- [Trade Man](https://nimabuild.podu.dev/p/apps/10) — 22,900,000 Toman · https://github.com/nima1991zare/trade-man-panel
+- [Crypto Trade Panel](https://nimabuild.podu.dev/p/apps/8) — 17,900,000 Toman · https://github.com/nima1991zare/crypto-trade-panel
+### Websites
+- [KV Freight](https://nimabuild.podu.dev/p/websites/8) — 8,500,000 Toman · https://github.com/nima1991zare/kv-freight
+- [FAMA Store](https://nimabuild.podu.dev/p/websites/3) — 7,500,000 Toman · https://github.com/nima1991zare/Cosmetics-Website
+- [KAVA Market](https://nimabuild.podu.dev/p/websites/4) — 8,900,000 Toman · https://github.com/nima1991zare/kava-market
+- [Motive Studio](https://nimabuild.podu.dev/p/websites/5) — 5,500,000 Toman · https://github.com/nima1991zare/motive-studio
+- [Serein Coffee](https://nimabuild.podu.dev/p/websites/6) — 5,900,000 Toman · https://github.com/nima1991zare/serein-coffee
+- [ROVA Coffee](https://nimabuild.podu.dev/p/websites/7) — 6,900,000 Toman · https://github.com/nima1991zare/rova-coffee
+### Games
+- [Terrain Painter](https://nimabuild.podu.dev/p/games/1) — 1,900,000 Toman · https://github.com/nima1991zare/Draw-runner-Game
+- [Sound Dash](https://nimabuild.podu.dev/p/games/2) — 3,900,000 Toman · https://github.com/nima1991zare/Sound-Dash-Game
+- [Shadow Runner](https://nimabuild.podu.dev/p/games/4) — 4,900,000 Toman · https://github.com/nima1991zare/shadow-runner
+- [Kelimeh](https://nimabuild.podu.dev/p/games/5) — 4,500,000 Toman · https://github.com/nima1991zare/kelimeh
+### Telegram bots
+- [Downloader Bot](https://nimabuild.podu.dev/p/bots/4) — 14,900,000 Toman · https://github.com/nima1991zare/telegram-downloader-bot
+- [Content Autopilot](https://nimabuild.podu.dev/p/bots/5) — 9,900,000 Toman · https://github.com/nima1991zare/Channel-Autopilot
+- [SubGate](https://nimabuild.podu.dev/p/bots/2) — 12,900,000 Toman · https://github.com/nima1991zare/Telegram-Paid-Channel-Subscription-Bot-with-USDT-Auto-Payment
+- [Instagram DM Order Automation](https://nimabuild.podu.dev/p/bots/3) — 8,900,000 Toman · https://github.com/nima1991zare/Instagram-DM-Order-Automation
+### Open source
+- [rudis](https://nimabuild.podu.dev/p/opensource/1) — free / open source · https://github.com/nima1991zare/rudis
+- [RiffleDB](https://nimabuild.podu.dev/p/opensource/2) — free / open source · https://github.com/nima1991zare/riffledb
+
+## Contact
+nima1991zare@gmail.com · https://www.instagram.com/nimazare.dev/ · https://github.com/nima1991zare

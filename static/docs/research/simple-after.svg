@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 300" role="img" aria-hidden="true">
+  <defs>
+    <radialGradient id="newGlow" cx="50%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="#3b7cff" stop-opacity=".24"/>
+      <stop offset="100%" stop-color="#050810" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="newDevice" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17376f"/>
+      <stop offset="100%" stop-color="#091226"/>
+    </linearGradient>
+    <linearGradient id="newCloud" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4d7cff"/>
+      <stop offset="100%" stop-color="#00008b"/>
+    </linearGradient>
+    <linearGradient id="peerLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5b8cff" stop-opacity=".1"/>
+      <stop offset="50%" stop-color="#8dffcf" stop-opacity=".7"/>
+      <stop offset="100%" stop-color="#5b8cff" stop-opacity=".1"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="270" cy="120" rx="230" ry="125" fill="url(#newGlow)"/>
+
+  <!-- light peer links -->
+  <g fill="none" stroke="url(#peerLine)" stroke-width="2" stroke-linecap="round">
+    <path d="M86 210 C140 184 194 180 240 188" stroke-dasharray="4 7"/>
+    <path d="M240 188 C288 178 338 186 392 206" stroke-dasharray="4 7"/>
+    <path d="M78 178 C150 118 204 96 252 98"/>
+    <path d="M430 172 C382 120 334 100 290 98"/>
+    <path d="M240 188 C248 232 266 250 300 258"/>
+  </g>
+
+  <!-- lighter cloud learning only small lessons -->
+  <g>
+    <path d="M222 108c-22 0-38-15-38-34 0-17 13-31 31-34 9-23 31-37 57-37 32 0 57 21 61 51 20 4 34 20 34 39 0 23-19 41-43 41H222z" fill="#0a1636" stroke="#9db8ff" stroke-opacity=".5" stroke-width="2"/>
+    <path d="M240 104c-15 0-27-11-27-24 0-12 9-22 22-24 6-16 21-26 39-26 22 0 40 15 42 36 14 3 24 14 24 27 0 16-13 29-30 29h-70z" fill="url(#newCloud)" opacity=".9"/>
+    <path d="M266 86a7 7 0 10-5 12c.8.6 1.2 1.3 1.2 2.2h7.6c0-.9.4-1.6 1.2-2.2a7 7 0 00-5-12z" fill="#fff" opacity=".9"/>
+    <rect x="262" y="102" width="12" height="3" rx="1.5" fill="#fff" opacity=".7"/>
+  </g>
+
+  <!-- floating little lessons (lightbulbs) moving to cloud -->
+  <g fill="#0b1b3a" stroke="#ffd166" stroke-opacity=".7" stroke-width="1.5">
+    <circle cx="198" cy="74" r="11"/>
+    <circle cx="346" cy="70" r="11"/>
+  </g>
+  <g fill="#ffd166" opacity=".85">
+    <path d="M198 68a6 6 0 00-3.4 10.9c.7.5 1 1.1 1 1.9h4.8c0-.8.3-1.4 1-1.9A6 6 0 00198 68z"/>
+    <rect x="195.5" y="81.5" width="5" height="1.8" rx=".9"/>
+    <path d="M346 64a6 6 0 00-3.4 10.9c.7.5 1 1.1 1 1.9h4.8c0-.8.3-1.4 1-1.9A6 6 0 00346 64z"/>
+    <rect x="343.5" y="77.5" width="5" height="1.8" rx=".9"/>
+  </g>
+
+  <!-- devices with own local brains -->
+  <g transform="translate(38 188)">
+    <rect x="0" y="0" width="54" height="76" rx="13" fill="url(#newDevice)" stroke="#9db8ff" stroke-opacity=".55" stroke-width="2"/>
+    <rect x="8" y="12" width="38" height="46" rx="6" fill="#17346c"/>
+    <circle cx="27" cy="35" r="12" fill="none" stroke="#8dffcf" stroke-width="1.8" stroke-dasharray="3 4"/>
+    <path d="M27 28l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z" fill="#8dffcf" opacity=".85"/>
+    <rect x="15" y="66" width="24" height="4" rx="2" fill="#fff" opacity=".25"/>
+  </g>
+  <g transform="translate(136 222)">
+    <rect x="0" y="8" width="64" height="42" rx="14" fill="url(#newDevice)" stroke="#9db8ff" stroke-opacity=".55" stroke-width="2"/>
+    <circle cx="32" cy="29" r="12" fill="#102857" stroke="#9db8ff" stroke-width="2"/>
+    <circle cx="32" cy="29" r="5" fill="#8dffcf" opacity=".9"/>
+    <rect x="22" y="0" width="20" height="10" rx="4" fill="#2c57c8" opacity=".7"/>
+  </g>
+  <g transform="translate(252 244)">
+    <rect x="12" y="0" width="26" height="14" rx="4" fill="#274a91"/>
+    <rect x="12" y="58" width="26" height="14" rx="4" fill="#274a91"/>
+    <rect x="0" y="10" width="50" height="54" rx="15" fill="url(#newDevice)" stroke="#9db8ff" stroke-opacity=".55" stroke-width="2"/>
+    <rect x="8" y="18" width="34" height="38" rx="9" fill="#143064"/>
+    <path d="M17 38l6 6 11-13" fill="none" stroke="#8dffcf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(356 224)">
+    <rect x="12" y="0" width="70" height="44" rx="8" fill="url(#newDevice)" stroke="#9db8ff" stroke-opacity=".55" stroke-width="2"/>
+    <rect x="19" y="7" width="56" height="30" rx="4" fill="#17346c"/>
+    <rect x="25" y="14" width="24" height="5" rx="2.5" fill="#9db8ff" opacity=".7"/>
+    <rect x="25" y="23" width="36" height="5" rx="2.5" fill="#8dffcf" opacity=".5"/>
+    <path d="M2 47h90l-7 9H9z" fill="#142a56"/>
+  </g>
+  <g transform="translate(460 184)">
+    <rect x="0" y="0" width="50" height="78" rx="19" fill="url(#newDevice)" stroke="#9db8ff" stroke-opacity=".55" stroke-width="2"/>
+    <circle cx="25" cy="31" r="13" fill="#143064" stroke="#7fa2ff" stroke-opacity=".6" stroke-width="2"/>
+    <path d="M25 24l2.5 6 6 1-4.5 4.3.9 5.9L25 38.4 20.1 41l.9-5.9L16.5 31l6-1z" fill="#8dffcf" opacity=".85"/>
+    <rect x="14" y="58" width="22" height="4" rx="2" fill="#fff" opacity=".25"/>
+  </g>
+
+  <!-- private data stays home: small locks on two devices -->
+  <g transform="translate(26 158)">
+    <circle cx="16" cy="16" r="15" fill="#0b1835" stroke="#8dffcf" stroke-opacity=".55" stroke-width="1.6"/>
+    <rect x="10" y="15" width="12" height="10" rx="2.5" fill="none" stroke="#8dffcf" stroke-width="1.8"/>
+    <path d="M13 15v-3a3 3 0 016 0v3" fill="none" stroke="#8dffcf" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(442 148)">
+    <circle cx="16" cy="16" r="15" fill="#0b1835" stroke="#8dffcf" stroke-opacity=".55" stroke-width="1.6"/>
+    <rect x="10" y="15" width="12" height="10" rx="2.5" fill="none" stroke="#8dffcf" stroke-width="1.8"/>
+    <path d="M13 15v-3a3 3 0 016 0v3" fill="none" stroke="#8dffcf" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- sleepy mini cloud / low power -->
+  <g transform="translate(414 78)">
+    <path d="M416 0h-4v14h4zm8 4h-4v10h4zm-16 3h-4v7h4z" fill="#8dffcf" opacity=".65"/>
+  </g>
+</svg>

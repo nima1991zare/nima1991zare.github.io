@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Downloader Bot — interactive demo</title>
+<style>
+  :root{
+    --bg:#08111d;--panel:#0e1a2a;--panel2:#111f33;--line:#203551;--ink:#f2f7ff;--muted:#8297b3;
+    --blue:#2aabee;--blue2:#229ed9;--green:#56d99a;--gold:#f4c95d;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;color:var(--ink);background:
+    radial-gradient(circle at 10% -12%,#163d5d 0,transparent 40%),
+    radial-gradient(circle at 100% 10%,#17284d 0,transparent 38%),var(--bg);
+    font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;}
+  .wrap{max-width:1080px;margin:auto;padding:26px}
+  .top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:20px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:.02em}
+  .brand .logo{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--blue),#1263a8);font-size:17px;box-shadow:0 8px 20px #2aabee33}
+  .brand span{color:var(--blue)}
+  .pill{padding:6px 11px;border:1px solid #2a4a6c;border-radius:999px;color:#9bb4d4;font-size:10px;letter-spacing:.09em}
+  .grid{display:grid;grid-template-columns:1.25fr .75fr;gap:16px}
+  .card{background:linear-gradient(170deg,#0e1a2ae8,#09121ee8);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:0 30px 70px #0007}
+  .phone{max-width:520px;margin:auto;border:1px solid #24405f;border-radius:22px;overflow:hidden;background:#0a1524}
+  .chatbar{display:flex;align-items:center;gap:10px;padding:12px 15px;background:#102033;border-bottom:1px solid #223957}
+  .avatar{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#2aabee,#1263a8);font-size:15px}
+  .chatbar b{display:block;font-size:13px;line-height:1.2}
+  .chatbar small{display:flex;align-items:center;gap:4px;color:var(--green);font-size:9px}
+  .chatbar small:before{content:"";width:5px;height:5px;border-radius:50%;background:var(--green)}
+  .chatbar .more{margin-inline-start:auto;color:#6f89a8;letter-spacing:.2em}
+  .chat{padding:14px;display:flex;flex-direction:column;gap:10px;min-height:360px}
+  .bubble{max-width:82%;padding:10px 12px;border-radius:12px;font-size:11.5px;line-height:1.55;background:#12243a;color:#c6d5e8}
+  .bubble.user{align-self:flex-end;background:#1c4d72;color:#eaf7ff;border-bottom-right-radius:3px}
+  .bubble.bot{border-bottom-left-radius:3px}
+  .bubble small{display:block;color:#7590ad;font-size:9px;margin-top:4px;text-align:right}
+  .preview{display:flex;gap:9px;align-items:center;margin:9px 0;padding:8px;border:1px solid #294865;border-radius:9px;background:#0c1b2d}
+  .thumb{position:relative;display:grid;place-items:center;flex:0 0 auto;width:78px;height:46px;border-radius:6px;background:linear-gradient(135deg,#c0392b,#e74c3c);font-size:15px}
+  .thumb:after{content:"";width:0;height:0;border-top:7px solid transparent;border-bottom:7px solid transparent;border-left:11px solid #fff;margin-inline-start:3px}
+  .preview b{display:block;font-size:10px;line-height:1.35}
+  .preview small{color:#7d98b7;font-size:8px;text-align:left}
+  .quality{display:flex;gap:5px;flex-wrap:wrap;margin-top:8px}
+  .qbtn{border:1px solid #2b4d70;border-radius:7px;background:#10243b;color:#bfe2ff;padding:6px 8px;font:600 9px -apple-system,sans-serif;cursor:pointer}
+  .qbtn:hover,.qbtn.on{border-color:var(--blue);background:#154469;color:#fff}
+  .progress{margin-top:8px;height:5px;border-radius:999px;background:#1a3048;overflow:hidden;display:none}
+  .progress i{display:block;width:0;height:100%;border-radius:inherit;background:linear-gradient(90deg,var(--blue),var(--green));transition:width 1.2s ease}
+  .progress.on{display:block}
+  .file{display:none;margin-top:8px;padding:9px;border:1px solid #2a574b;border-radius:8px;background:#0e2a27;color:#c8f6e4;font-size:10px;line-height:1.4}
+  .file.on{display:block}
+  .file b{color:var(--green)}
+  .composer{display:flex;gap:6px;padding:9px 12px;background:#0d1c2e;border-top:1px solid #223957}
+  .composer input{flex:1;min-width:0;border:1px solid #294866;border-radius:8px;background:#0a1828;color:#dbeeff;padding:8px 10px;font:10px -apple-system,sans-serif}
+  .composer button{width:34px;border:0;border-radius:8px;background:var(--blue);color:#fff;font-size:14px;cursor:pointer}
+  .side h2{font-size:24px;line-height:1.2;margin:4px 0 8px}
+  .side p{color:var(--muted);font-size:11px;line-height:1.8;margin:0 0 16px}
+  .feature{display:flex;gap:9px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line);font-size:10.5px;color:#b9cbe2}
+  .feature b{display:grid;place-items:center;flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:#132a48;color:var(--blue);font-size:8px}
+  .gate{margin-top:14px;padding:10px 11px;border:1px dashed #315070;border-radius:9px;background:#0c1d31;color:#95adc9;font-size:9.5px;line-height:1.6}
+  .gate b{color:var(--gold)}
+  @media(max-width:760px){
+    .wrap{padding:14px}.grid{grid-template-columns:1fr}.side{order:-1}.side h2{font-size:20px}
+    .phone{max-width:none}.brand{font-size:16px}.pill{display:none}
+  }
+</style>
+<meta name="author" content="Nima Zare">
+  <link rel="author" href="https://nimabuild.podu.dev/about">
+</head>
+<body>
+<main class="wrap">
+  <header class="top">
+    <div class="brand"><span class="logo">↓</span>Downloader<span>Bot</span></div>
+    <span class="pill">INTERACTIVE DEMO · NO FILE IS DOWNLOADED</span>
+  </header>
+  <div class="grid">
+    <section class="card">
+      <div class="phone">
+        <div class="chatbar">
+          <span class="avatar">↓</span>
+          <div><b>Downloader Bot</b><small>online · 12k users</small></div>
+          <span class="more">⋮</span>
+        </div>
+        <div class="chat" id="chat">
+          <div class="bubble user">https://youtube.com/watch?v=nima-builds<br><small>9:41</small></div>
+          <div class="bubble bot" id="reply">
+            <div class="preview"><span class="thumb"></span><div><b>Inside the build: a portfolio that ships</b><small>YouTube · 18:42</small></div></div>
+            <div>Choose a format. Free tier gets 720p; premium unlocks 1080p, audio and batch downloads.</div>
+            <div class="quality" id="quality">
+              <button class="qbtn" data-q="720p · MP4">720p</button>
+              <button class="qbtn" data-q="1080p · MP4">1080p <span style="color:#f4c95d">★</span></button>
+              <button class="qbtn" data-q="MP3 · audio">Audio</button>
+            </div>
+            <div class="progress" id="progress"><i></i></div>
+            <div class="file" id="file"><b>✓ ready</b> <span id="file-meta">portfolio-build.mp4 · 42.8 MB</span><br><span style="color:#7590ad">File ID cached in Redis for instant re-sends.</span></div>
+          </div>
+        </div>
+        <div class="composer"><input aria-label="Media URL" value="https://youtube.com/watch?v=nima-builds"><button type="button" aria-label="Send">➤</button></div>
+      </div>
+    </section>
+    <aside class="card side">
+      <h2>One bot.<br>A thousand sources.</h2>
+      <p>YouTube, Instagram, TikTok, Spotify, SoundCloud and 1000+ more through yt-dlp, wrapped in a Telegram experience people already understand.</p>
+      <div class="feature"><b>01</b>Free / premium tiers with Stars and CryptoBot payments built in.</div>
+      <div class="feature"><b>02</b>Redis file-id cache makes a re-send instant.</div>
+      <div class="feature"><b>03</b>Sponsor gate, rate limits and admin controls for scale.</div>
+      <div class="gate">Demo note: <b>no real download starts.</b> The production bot runs on a worker with yt-dlp, PostgreSQL and Redis.</div>
+    </aside>
+  </div>
+</main>
+<script>
+  (function(){
+    var quality = document.getElementById("quality");
+    var progress = document.getElementById("progress");
+    var bar = progress.querySelector("i");
+    var file = document.getElementById("file");
+    var meta = document.getElementById("file-meta");
+    quality.addEventListener("click", function(e){
+      var btn = e.target.closest(".qbtn");
+      if (!btn) return;
+      Array.prototype.forEach.call(quality.querySelectorAll(".qbtn"), function(x){ x.classList.remove("on"); });
+      btn.classList.add("on");
+      file.classList.remove("on");
+      progress.classList.add("on");
+      bar.style.width = "0%";
+      requestAnimationFrame(function(){ bar.style.width = "100%"; });
+      setTimeout(function(){
+        var q = btn.getAttribute("data-q") || "720p · MP4";
+        var name = q.indexOf("MP3") > -1 ? "portfolio-build.mp3" : "portfolio-build.mp4";
+        var size = q.indexOf("MP3") > -1 ? "9.6 MB" : (q.indexOf("1080p") > -1 ? "86.2 MB" : "42.8 MB");
+        meta.textContent = name + " · " + size;
+        file.classList.add("on");
+      }, 1250);
+    });
+  })();
+</script>
+<!-- Nima Zare attribution -->
+<a href="https://nimabuild.podu.dev/" target="_blank" rel="noopener" data-nima-credit class="nima-demo-credit" aria-label="Demo built by Nima Zare - nimabuild.podu.dev" style="position:fixed;left:12px;bottom:12px;z-index:2147483000;display:inline-flex;align-items:center;gap:5px;padding:6px 10px;border-radius:999px;background:rgba(5,8,16,.88);color:#dbe7ff;border:1px solid rgba(138,167,255,.45);font:600 11px/1.2 Inter,system-ui,-apple-system,Segoe UI,Tahoma,sans-serif;text-decoration:none;letter-spacing:.01em;box-shadow:0 8px 22px rgba(0,0,0,.45);direction:ltr">Demo by <span style="color:#8aa7ff">Nima Zare</span> &#8599;</a>
+</body>
+</html>

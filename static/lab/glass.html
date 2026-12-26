@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>NIMA / Glass concept</title>
+<meta name="description" content="A glassmorphism hero concept for Nima Zare — full-stack product builder.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#070b0a">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" sizes="32x32" href="/static/icons/favicon-32.png">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/static/fonts/glass-inter.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/static/fonts/glass-instrument-serif-400-italic.woff2">
+<link rel="stylesheet" href="/static/css/glass-fonts.css">
+<link rel="stylesheet" href="/static/css/glass.css?v=3">
+</head>
+<body class="glass-page">
+  <div class="video-shell" aria-hidden="true">
+    <video id="glass-video" autoplay muted loop playsinline></video>
+    <div class="video-fallback"></div>
+    <div class="video-left-shade"></div>
+    <div class="video-bottom-shade"></div>
+  </div>
+  <div class="glass-grid" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="glass-glow" aria-hidden="true">
+    <svg viewBox="0 0 1000 500" preserveAspectRatio="none">
+      <defs><filter id="blur"><feGaussianBlur stdDeviation="25"/></filter></defs>
+      <ellipse cx="500" cy="190" rx="390" ry="135" fill="#0d3b35" filter="url(#blur)" opacity=".9"/>
+      <ellipse cx="500" cy="190" rx="250" ry="80" fill="#14554c" filter="url(#blur)" opacity=".6"/>
+    </svg>
+  </div>
+
+  <header class="glass-header">
+    <a class="glass-logo" href="/en" aria-label="Nima home">NIMA<span>/</span></a>
+    <nav class="glass-nav" aria-label="Primary">
+      <a href="/en#work">PROJECTS</a>
+      <a href="/en/capabilities">SERVICES</a>
+      <a href="/en#about">ABOUT</a>
+      <a href="/static/docs/Nima-Zare-Resume-EN-2026.pdf" target="_blank" rel="noopener">RESUME</a>
+    </nav>
+    <div class="glass-header-actions">
+      <a class="glass-back" href="/en">← MAIN SITE</a>
+      <button class="glass-menu-btn" id="glass-menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="glass-mobile-menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="glass-main">
+    <div class="liquid-card" aria-label="About this studio">
+      <span class="liquid-tag">[ 2026 ]</span>
+      <h2>Built by a<br><em>full-stack</em><br>engineer.</h2>
+      <p>One person. The whole stack.<br>Shiraz / remote worldwide.</p>
+    </div>
+
+    <p class="glass-eyebrow"><span></span>FULL-STACK PRODUCT STUDIO</p>
+    <h1>BUILD PRODUCTS<br>THAT SHIP<span>.</span></h1>
+    <p class="glass-lede">Websites, applications, automation and complete systems for companies and stores. Strategy, design, code and launch — without handing you off between five people.</p>
+    <div class="glass-actions">
+      <a class="glass-cta" href="/en/start">GET STARTED <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4l6 6-6 6"/></svg></a>
+      <a class="glass-ghost" href="/en#work">SEE PROJECTS <span>↗</span></a>
+    </div>
+  </main>
+
+  <div class="glass-foot">
+    <span>01 / PRODUCT ENGINEERING</span>
+    <span>VISUAL CONCEPT / 2026</span>
+    <span>SHIRAZ · IRAN · 29.6°N</span>
+  </div>
+
+  <div class="glass-mobile-menu" id="glass-mobile-menu" aria-hidden="true">
+    <div class="glass-mobile-top">
+      <span class="glass-logo">NIMA<span>/</span></span>
+      <button class="glass-mobile-close" id="glass-mobile-close" type="button" aria-label="Close menu">×</button>
+    </div>
+    <nav>
+      <a href="/en#work"><span>01</span>PROJECTS</a>
+      <a href="/en/capabilities"><span>02</span>SERVICES</a>
+      <a href="/en#about"><span>03</span>ABOUT</a>
+      <a href="/static/docs/Nima-Zare-Resume-EN-2026.pdf" target="_blank" rel="noopener"><span>04</span>RESUME</a>
+      <a href="/en/start"><span>05</span>START A PROJECT</a>
+    </nav>
+    <a class="glass-cta" href="/en/start">GET STARTED <span>↗</span></a>
+  </div>
+
+  <script src="/static/js/hls.min.js"></script>
+  <script src="/static/js/glass.js?v=1"></script>
+</body>
+</html>

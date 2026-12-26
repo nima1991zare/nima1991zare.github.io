@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta name="nima-mode" content="static">
+  <meta name="nima-api-base" content="https://nimabuilds.pythonanywhere.com">
+  <meta name="nima-static-whatsapp" content="https://wa.me/989176057349">
+  <meta name="nima-static-email" content="nima1991zare@gmail.com">
+<!-- Built by Nima Zare - https://nimabuild.podu.dev/ -->
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>TODO_List — Nima Zare</title>
+  <meta name="description" content="Feature-rich Android to-do list app written in Java. Create tasks with date, time and event labels, stored locally with Room (SQLite). Exact alarms and notifi">
+  <meta name="author" content="Nima Zare">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#050810">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="product">
+  <meta property="og:site_name" content="Nima — Full-Stack Developer">
+  <meta property="og:title" content="TODO_List">
+  <meta property="og:description" content="Feature-rich Android to-do list app written in Java. Create tasks with date, time and event labels, stored locally with Room (SQLite). Exact alarms and notifi">
+  <meta property="og:url" content="https://nimabuild.podu.dev/en/p/apps/9">
+  <meta property="og:image" content="https://nimabuild.podu.dev/static/projects/todo-list.webp">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="fa_IR">
+  <meta name="twitter:image" content="https://nimabuild.podu.dev/static/projects/todo-list.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TODO_List">
+  <meta name="twitter:description" content="Feature-rich Android to-do list app written in Java. Create tasks with date, time and event labels, stored locally with Room (SQLite). Exact alarms and notifi">
+  <link rel="canonical" href="https://nimabuild.podu.dev/en/p/apps/9">
+  <link rel="alternate" hreflang="fa" href="https://nimabuild.podu.dev/p/apps/9">
+  <link rel="alternate" hreflang="en" href="https://nimabuild.podu.dev/en/p/apps/9">
+  <link rel="alternate" hreflang="x-default" href="https://nimabuild.podu.dev/p/apps/9">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "TODO_List", "description": "Feature-rich Android to-do list app written in Java. Create tasks with date, time and event labels, stored locally with Room (SQLite). Exact alarms and notifications remind you at the due time — plus an early reminder 10 minutes before — and survive device reboots. Includes a calendar view that highlights every day with a task.", "image": "https://nimabuild.podu.dev/static/projects/todo-list.webp", "url": "https://nimabuild.podu.dev/en/p/apps/9", "inLanguage": "en-US", "creator": {"@type": "Person", "name": "Nima Zare", "url": "https://nimabuild.podu.dev/", "sameAs": ["https://github.com/nima1991zare", "https://www.linkedin.com/in/nima-zare-dev/", "https://www.instagram.com/nimazare.dev/", "https://t.me/nima1991_bot"], "jobTitle": "Full-Stack Developer & Product Builder"}, "alternateName": "تودو لیات", "offers": {"@type": "Offer", "price": "49000000", "priceCurrency": "IRR", "availability": "https://schema.org/InStock", "url": "https://nimabuild.podu.dev/en/p/apps/9"}}</script>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-readable summary">
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/icons/favicon-32.png?v=2">
+  <link rel="apple-touch-icon" href="/static/icons/apple-touch-icon.png?v=2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="/static/fonts/spacegrotesk_v22_V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="/static/fonts/dmsans_v17_rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="/static/fonts/vazirmatn_v16_Dxxo8j6PP2D_kU2muijlGMWWMmk.woff2">
+  <link rel="stylesheet" href="/static/css/fonts.css">
+  <link rel="stylesheet" href="/static/css/product.css?v=9">
+  <link rel="stylesheet" href="/static/css/site-nav.css?v=2">
+  <link rel="stylesheet" href="/static/css/dark.css?v=16">
+  <link rel="stylesheet" href="/static/css/particles.css?v=4">
+  <link rel="stylesheet" href="/static/css/legal.css?v=4">
+  <script src="/static/js/theme.js?v=4"></script>
+  <link rel="stylesheet" href="/static/css/chat.css?v=4">
+  <script src="/static/js/site-nav.js?v=3" defer></script>
+</head>
+<body class="product-page" id="top" data-particle-phase="2">
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Skip to content</a>
+  <canvas id="morph-canvas" aria-hidden="true"></canvas>
+  <div class="particle-vignette" aria-hidden="true"></div>
+  <div class="particle-noise" aria-hidden="true"></div>
+  <div class="pd-progress" id="pd-progress" aria-hidden="true"></div>
+  <div class="pd-cursor-glow" id="pd-cursor-glow" aria-hidden="true"></div>
+
+  <header class="cap-topbar" id="cap-topbar"><a class="cap-brand" href="/en/" data-route="home"><img src="/static/icons/logo-mark.webp?v=2" alt="" width="36" height="36"><span><b>NIMA</b><small data-en="Product studio" data-fa="استودیوی محصول">Product studio</small></span></a><nav class="cap-nav" aria-label="Primary"><a href="/en/work" data-route="work" class="on" aria-current="page" data-en="Work" data-fa="نمونه‌کارها">Work</a><a href="/en/about" data-route="about" data-en="About" data-fa="درباره">About</a><a href="/en/capabilities" data-route="services" data-en="Services" data-fa="خدمات">Services</a><a href="/en/process" data-route="process" data-en="Process" data-fa="فرایند">Process</a><a href="/en/essays" data-route="essays" data-en="Essays" data-fa="مقاله‌ها">Essays</a><a href="/en/#order" data-route="contact" data-en="Contact" data-fa="تماس">Contact</a><a href="/static/docs/Nima-Zare-Resume-EN-2026.pdf" data-route="resume" data-resume-link target="_blank" rel="noopener" data-en="Resume" data-fa="رزومه">Resume</a><a class="mnav-cta" href="/en/start" data-route="start"><span>Start a project</span></a></nav><div class="cap-actions"><a class="cap-start" href="/en/start" data-route="start"><span data-en="Start a project" data-fa="شروع پروژه">Start a project</span><span aria-hidden="true">↗</span></a><a class="cap-lang" href="/p/apps/9" hreflang="fa">EN / فا</a></div></header>
+
+  <main class="pd-wrap" id="main-content" tabindex="-1">
+    <section class="pd-hero">
+      <div class="pd-media-col">
+        <figure class="pd-media" id="pd-media">
+          <div class="pd-media-bar">
+            <span class="pd-dots"><i></i><i></i><i></i></span>
+            <span class="pd-media-url" id="pd-media-url">preview</span>
+            <span class="pd-media-live"><i></i><span data-i18n="pd.preview">Preview</span></span>
+          </div>
+          <div class="pd-media-screen" id="pd-media-screen">
+            <img src="/static/projects/todo-list.webp" alt="TODO_List" width="1200" height="675">
+          </div>
+          <figcaption class="pd-media-foot">
+            <span id="pd-media-caption"></span>
+            <span id="pd-media-code"></span>
+          </figcaption>
+        </figure>
+        <div class="pd-media-note">
+          <span class="pd-media-note-dot"></span>
+          <span id="pd-media-note-text">Real interface, real data.</span>
+        </div>
+      </div>
+
+      <div class="pd-info">
+        <span class="pd-badge" id="pd-badge">APPLICATION</span>
+        <h1 class="pd-title" id="pd-title">TODO_List</h1>
+        <p class="pd-tagline" id="pd-tagline"></p>
+        <a class="pd-developer pd-dev-link" id="pd-developer" href="/en/about">
+          <span data-i18n="pd.developer">Built by Nima Zare — Full-Stack Developer</span><span aria-hidden="true">↗</span>
+        </a>
+        <div class="pd-price-row">
+          <p class="pd-price" id="pd-price"></p>
+          <span class="pd-availability" id="pd-availability"></span>
+        </div>
+        <p class="pd-price-note" data-i18n="pd.priceNote">Price covers the scope listed on this page. The final quote is confirmed in writing before payment; no payment is taken on this site.</p>
+        <p class="pd-desc" id="pd-desc">Feature-rich Android to-do list app written in Java. Create tasks with date, time and event labels, stored locally with Room (SQLite). Exact alarms and notifications remind you at the due time — plus an early reminder 10 minutes before — and survive device reboots. Includes a calendar view that highlights every day with a task.</p>
+        <div class="vtech pd-tech" id="pd-tech"><span>Java</span><span>Android</span><span>Room</span><span>AlarmManager</span></div>
+        <div class="pd-actions" id="pd-actions"></div>
+        <div class="pd-trust" id="pd-trust">
+          <div><b>01</b><span data-i18n="pd.trustOnRequest">Source available on request</span></div>
+          <div><b>02</b><span data-i18n="pd.trustSetup">Setup notes, not guesswork</span></div>
+          <div><b>03</b><span data-i18n="pd.trustCustom">One design pass</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pd-section pd-reveal" id="pd-why">
+      <div class="pd-kicker"><span></span><p data-i18n="pd.whyKicker">Why it exists</p></div>
+      <div class="pd-why-grid">
+        <h2 id="pd-why-title"></h2>
+        <ul class="pd-benefits" id="pd-benefits"></ul>
+      </div>
+      <div class="pd-best">
+        <span data-i18n="pd.bestFor">Best for</span>
+        <p id="pd-best-for"></p>
+      </div>
+    </section>
+
+    <section class="pd-section pd-reveal" id="pd-demo">
+      <div class="pd-demo-head">
+        <div>
+          <div class="pd-kicker"><span></span><p id="pd-demo-kicker">Live demo</p></div>
+          <h2 id="pd-demo-title"></h2>
+        </div>
+        <a class="pd-text-link" id="pd-demo-open" href="#" target="_blank" rel="noopener"><span data-i18n="pd.openDemo">Open full demo</span><span>↗</span></a>
+      </div>
+      <div class="pd-demo-shell" id="pd-demo-shell">
+        <div class="pd-demo-bar">
+          <span class="pd-dots"><i></i><i></i><i></i></span>
+          <span class="pd-demo-url" id="pd-demo-url">demo-preview</span>
+          <span class="pd-demo-live" id="pd-demo-kind"><i></i><span>LIVE</span></span>
+        </div>
+        <div class="pd-demo-stage" id="pd-demo-stage">
+          <img id="pd-demo-poster" alt="" loading="lazy" width="1200" height="675" decoding="async">
+          <button class="pd-demo-play" id="pd-demo-play" type="button">
+            <span class="pd-play-icon" aria-hidden="true"></span>
+            <span class="pd-play-copy"><b data-i18n="pd.launchDemo">Launch interactive demo</b><small data-i18n="pd.launchHint">Loads right here, no new tab.</small></span>
+          </button>
+          <div class="pd-demo-loading" id="pd-demo-loading" hidden><span></span><b data-i18n="pd.loadingDemo">Loading the demo…</b></div>
+          <div class="pd-demo-empty" id="pd-demo-empty" hidden>
+            <span data-i18n="pd.noDemo">Interactive demo available on request.</span>
+            <a href="#pd-cta" data-i18n="pd.askDemo">Ask for a walkthrough</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pd-section pd-reveal" id="pd-includes-section">
+      <div class="pd-includes-head">
+        <div>
+          <div class="pd-kicker"><span></span><p data-i18n="pd.includesKicker">What you get</p></div>
+          <h2 id="pd-includes-title"></h2>
+        </div>
+        <p class="pd-includes-note" id="pd-includes-note"></p>
+      </div>
+      <ul class="pd-includes" id="pd-includes"></ul>
+    </section>
+
+    <section class="pd-section pd-reveal pd-source" id="pd-source" hidden>
+      <div class="pd-kicker"><span></span><p data-i18n="pd.sourceKicker">Source</p></div>
+      <a class="pd-source-card" id="pd-source-link" target="_blank" rel="noopener" hidden>
+        <span class="pd-source-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-1.9c-3.1.67-3.76-1.5-3.76-1.5-.5-1.3-1.24-1.65-1.24-1.65-1.02-.7.08-.68.08-.68 1.12.08 1.71 1.16 1.71 1.16 1 1.72 2.62 1.22 3.26.93.1-.72.39-1.22.71-1.5-2.48-.28-5.08-1.24-5.08-5.52 0-1.22.43-2.22 1.14-3-.11-.28-.5-1.42.11-2.96 0 0 .94-.3 3.07 1.15a10.6 10.6 0 0 1 5.6 0c2.13-1.45 3.07-1.15 3.07-1.15.61 1.54.22 2.68.11 2.96.71.78 1.14 1.78 1.14 3 0 4.3-2.6 5.24-5.09 5.52.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg>
+        </span>
+        <span class="pd-source-copy">
+          <span class="pd-source-kicker" data-i18n="pd.publicRepo">Public repository</span>
+          <b id="pd-source-repo"></b>
+          <small id="pd-source-meta"></small>
+        </span>
+        <span class="pd-source-link"><span data-i18n="pd.viewRepo">View repository</span><span>↗</span></span>
+      </a>
+      <div class="pd-source-card" id="pd-source-fallback" hidden>
+        <span class="pd-source-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-1.9c-3.1.67-3.76-1.5-3.76-1.5-.5-1.3-1.24-1.65-1.24-1.65-1.02-.7.08-.68.08-.68 1.12.08 1.71 1.16 1.71 1.16 1 1.72 2.62 1.22 3.26.93.1-.72.39-1.22.71-1.5-2.48-.28-5.08-1.24-5.08-5.52 0-1.22.43-2.22 1.14-3-.11-.28-.5-1.42.11-2.96 0 0 .94-.3 3.07 1.15a10.6 10.6 0 0 1 5.6 0c2.13-1.45 3.07-1.15 3.07-1.15.61 1.54.22 2.68.11 2.96.71.78 1.14 1.78 1.14 3 0 4.3-2.6 5.24-5.09 5.52.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg>
+        </span>
+        <span class="pd-source-copy">
+          <span class="pd-source-kicker" data-i18n="pd.sourceKicker">Source</span>
+          <b data-i18n="pd.trustOnRequest">Source available on request</b>
+          <small data-i18n="pd.sourceOnRequestNote">Code and handover terms are agreed in the proposal.</small>
+        </span>
+      </div>
+    </section>
+
+    <section class="pd-section pd-reveal pd-related" id="pd-related">
+      <div class="pd-related-head">
+        <div class="pd-kicker"><span></span><p data-i18n="pd.relatedKicker">Keep looking</p></div>
+        <h2 data-i18n="pd.relatedTitle">More from the archive.</h2>
+      </div>
+      <div class="pd-related-grid" id="pd-related-grid"></div>
+    </section>
+
+    <section class="pd-cta pd-reveal" id="pd-cta">
+      <div class="pd-cta-copy">
+        <span class="pd-cta-kicker" data-i18n="pd.ctaKicker">Make it yours</span>
+        <h2 data-i18n="pd.ctaTitle">Want this, adapted to your brand?</h2>
+        <p data-i18n="pd.ctaBody">Send the product name and what should change. I will reply with scope, timeline and a fixed price — not a discovery call.</p>
+      </div>
+      <div class="pd-cta-actions">
+        <a class="pd-btn pd-btn-light" id="pd-cta-primary" href="/start"><span data-i18n="pd.startProject">Start a project</span><span>↗</span></a>
+        <a class="pd-cta-back" id="pd-cta-secondary" href="/"><span data-i18n="pd.backWork">Back to all work</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pd-footer">
+    <a class="pd-brand pd-brand-foot" href="/">
+      <img src="/static/icons/logo-mark.webp?v=2" alt="" width="28" height="28">
+      <span class="pd-brand-text"><b>NIMA</b><small data-i18n="pd.brand">Product studio</small></span>
+    </a>
+    <p>© <span id="year"></span> <a class="pd-dev-link" href="/en/about">Nima Zare</a> — <span data-i18n="pd.footer">Designed, built and shipped by one person.</span></p>
+    <div class="pd-footer-links">
+      <a id="pd-services-link" href="/capabilities"><span data-i18n="pd.services">Services</span></a>
+      <a href="https://github.com/nima1991zare" target="_blank" rel="noopener"><span data-i18n="nav.opensource">Open Source</span></a>
+      <a id="pd-resume-link" href="/static/docs/Nima-Zare-Resume-FA-2026.pdf" target="_blank" rel="noopener"><span data-i18n="pd.resume">Resume</span></a>
+      <a class="pd-top-link" href="#top"><span data-i18n="pd.top">Back to top</span><span>↑</span></a>
+    </div>
+    <nav class="legal-links" aria-label="Legal and privacy">
+      <a href="/en/privacy" data-legal-route="/privacy" data-i18n="legal.privacy">Privacy Policy</a>
+      <a href="/en/terms" data-legal-route="/terms" data-i18n="legal.terms">Terms of Service</a>
+      <a href="/en/refund-policy" data-legal-route="/refund-policy" data-i18n="legal.refunds">Refund Policy</a>
+      <a href="/en/cookie-policy" data-legal-route="/cookie-policy" data-i18n="legal.cookies">Cookie Policy</a>
+      <a href="/en/data-deletion" data-legal-route="/data-deletion" data-i18n="legal.dataDeletion">Data Deletion Request</a>
+      <a href="/en/licenses" data-legal-route="/licenses" data-i18n="legal.licenses">Licenses &amp; Attributions</a>
+      <button type="button" data-consent-open data-i18n="legal.cookieSettings">Cookie settings</button>
+    </nav>
+    <p class="legal-business"><span data-i18n="legal.businessName">NIMA Product Studio — operated by Nima Zare</span> · <span data-i18n="legal.businessLocation">Shiraz, Iran</span> · <a href="mailto:nima1991zare@gmail.com">nima1991zare@gmail.com</a></p>
+  </footer>
+
+  <script id="product-data" type="application/json">{"type": "apps", "id": 9, "title_en": "TODO_List", "title_fa": "تودو لیات", "desc_en": "Feature-rich Android to-do list app written in Java. Create tasks with date, time and event labels, stored locally with Room (SQLite). Exact alarms and notifications remind you at the due time — plus an early reminder 10 minutes before — and survive device reboots. Includes a calendar view that highlights every day with a task.", "desc_fa": "اپ لیست کارهای اندرویدی کامل با جاوا. ساخت وظیفه با تاریخ، ساعت و برچسب رویداد، ذخیره‌سازی محلی با Room (SQLite). آلارم دقیق و نوتیفیکیشن در زمان سررسید — به‌علاوه یادآور ۱۰ دقیقه زودتر — حتی بعد از ری‌استارت گوشی. همراه نمای تقویم که روزهای دارای وظیفه را مشخص می‌کند.", "tech": "Java · Android · Room · AlarmManager", "price": 4900000.0, "currency": "IRT", "buyable": 1, "url": "https://github.com/nima1991zare/TODO_Liat-JAVA", "repo_url": "https://github.com/nima1991zare/TODO_Liat-JAVA", "demo_url": "/static/demos/todo-list/", "demo_kind": "prototype", "demo_only": false, "flagship": false, "image": "/static/projects/todo-list.webp", "copy": {"en": {"tagline": "Reminders that survive a reboot.", "benefits": ["Exact alarms plus an early warning ten minutes before.", "Room storage keeps every task and label on the device.", "A calendar view that marks every day with work due."], "best_for": "Android users who need dependable reminders, not another cloud sync."}, "fa": {"tagline": "یادآورهایی که بعد از ری‌استارت هم می‌مانند.", "benefits": ["آلارم دقیق، به‌علاوه یادآور ۱۰ دقیقه زودتر.", "ذخیره‌سازی Room همه کارها و برچسب‌ها را روی دستگاه نگه می‌دارد.", "نمای تقویم، روزهایی که کاری دارند را مشخص می‌کند."], "best_for": "کاربران اندروید که به یادآور قابل اعتماد نیاز دارند، نه یک همگام‌سازی ابری دیگر."}}, "related": [{"id": 13, "title_en": "Smart Notebook", "title_fa": "دفتر هوشمند", "desc_en": "Offline-first student notebook PWA: handwriting, a four-corner board scanner that keeps circuits and formulas sharp, and on-device Persian speech-to-text. Notes and audio persist in IndexedDB, and the whole app installs on a phone and works without a connection.", "desc_fa": "دفتر هوشمند دانشجویی آفلاین: یادداشت دست‌نویس، اسکنر تخته با اصلاح چهار گوشه که مدارها و فرمول‌ها را شارپ نگه می‌دارد، و تبدیل گفتار فارسی به متن روی دستگاه. یادداشت‌ها و صدا در IndexedDB می‌مانند و اپ روی گوشی نصب می‌شود و بدون اینترنت کار می‌کند.", "image": "/static/projects/smart-notebook.webp", "tech": "PWA · Vanilla JS · IndexedDB · Whisper · Canvas", "demo_url": "/static/demos/smart-notebook/index.html"}, {"id": 14, "title_en": "ShirazYar", "title_fa": "شیرازیار", "desc_en": "Persian-first, offline-first Shiraz itinerary app: a Flutter Android client, a deterministic planner over 34 destinations, Jalali calendar, premium PDF export, and a FastAPI backend with Myket entitlement verification. Designed RTL from the first screen, not translated afterwards.", "desc_fa": "اپلیکیشن سفر شیراز، فارسی و آفلاین‌محور: کلاینت اندروید Flutter، برنامه‌ریز قطعی روی ۳۴ مکان دیدنی، تقویم جلالی، خروجی PDF ویژه و بک‌اند FastAPI با تأیید خرید مایکت. از اولین صفحه راست‌به‌چپ طراحی شده، نه ترجمهٔ بعدی.", "image": "/static/projects/shirazyar.webp", "tech": "Flutter · Dart · FastAPI · SQLite · Myket Billing", "demo_url": "/static/demos/shirazyar/index.html"}, {"id": 12, "title_en": "Amazon Seller Dashboard", "title_fa": "داشبورد فروشندگی آمازون", "desc_en": "A fourteen-module control centre for running an Amazon.ae seller account end to end: intake, stock, FBA, pricing with full history, orders and profit, advertising, deals, events, market analysis, hazmat and inactive listings, and optimisation. Configuration, tasks, price history and catalogue state persist in SQLite. It runs today on mock data and local file uploads, and switches to the live SP-API and Ads API behind a single flag.", "desc_fa": "مرکز کنترل چهارده‌ماژولی برای اداره کامل یک حساب فروشندگی در آمازون امارات: ورود کالا، موجودی، FBA، قیمت‌گذاری با تاریخچه کامل، سفارش‌ها و سود، تبلیغات، کمپین‌ها، رویدادها، تحلیل بازار، کالاهای خطرناک و غیرفعال، و بهینه‌سازی. تنظیمات، وظایف، تاریخچه قیمت و وضعیت کاتالوگ در SQLite ذخیره می‌شوند. امروز با داده آزمایشی و بارگذاری فایل کار می‌کند و با یک کلید به SP-API و Ads API واقعی سوییچ می‌شود.", "image": "/static/projects/amazon-dashboard.svg", "tech": "Python · Streamlit · SQLite · Pandas · Amazon SP-API", "demo_url": "/static/demos/amazon-dashboard/index.html"}]}</script>
+  <script src="/static/js/i18n.js?v=64"></script>
+  <script src="/static/js/consent.js?v=2"></script>
+  <script src="/static/js/morph.js?v=24"></script>
+  <script src="/static/js/particles.js?v=3"></script>
+  <script src="/static/js/product.js?v=16"></script>
+  <script src="/static/js/chat.js?v=7" defer></script>
+</body>
+</html>
