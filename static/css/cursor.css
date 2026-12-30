@@ -1,0 +1,76 @@
+/* Built by Nima Zare - https://nimabuild.podu.dev/ */
+/* Interaction policy
+   - Arrow cursor over static text and media
+   - Pointer over interactive controls
+   - I-beam only inside editable fields
+   - No text selection on page copy (typing fields stay selectable) */
+
+html,
+body {
+  cursor: default;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+html body * {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+/* Interactive controls: hand cursor */
+a[href],
+area[href],
+button,
+[role="button"],
+[onclick],
+summary,
+select,
+input[type="button"],
+input[type="submit"],
+input[type="reset"],
+input[type="checkbox"],
+input[type="radio"],
+input[type="file"],
+input[type="range"],
+label[for],
+label:has(input[type="checkbox"], input[type="radio"]),
+[data-consent-open],
+.work-card,
+.order-service,
+.ba-option,
+.ba-chip,
+.lang-opt,
+.legal-links button {
+  cursor: pointer;
+}
+
+/* Disabled controls should not look clickable */
+button:disabled,
+input:disabled,
+select:disabled,
+textarea:disabled,
+[aria-disabled="true"] {
+  cursor: default;
+}
+
+/* Editable fields: keep the I-beam and normal text selection where typing happens */
+html body input,
+html body textarea,
+html body [contenteditable="true"],
+html body [contenteditable=""] {
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
+  user-select: text;
+}
+
+html body input:not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="checkbox"]):not([type="radio"]):not([type="file"]):not([type="range"]):not([type="color"]):not([type="hidden"]),
+html body textarea,
+html body [contenteditable="true"],
+html body [contenteditable=""] {
+  cursor: text;
+}

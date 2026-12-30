@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+Disallow: /lab/
+Sitemap: https://nimabuild.podu.dev/sitemap.xml
+
+# Site summary: https://nimabuild.podu.dev/llms.txt

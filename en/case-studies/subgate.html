@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta name="nima-mode" content="static">
+  <meta name="nima-api-base" content="https://nimabuilds.pythonanywhere.com">
+  <meta name="nima-static-whatsapp" content="https://wa.me/989176057349">
+  <meta name="nima-static-email" content="nima1991zare@gmail.com">
+<!-- Built by Nima Zare - https://nimabuild.podu.dev/ -->
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>SubGate case study — Telegram bot | Nima Zare</title>
+  <meta name="description" content="A Telegram bot product for creators who sell access to private channels. SubGate creates a USDT invoice, checks incoming transfers with watch-only wallets…">
+  <meta name="keywords" content="SubGate, Telegram bot, case study, Python, aiogram, USDT, TRON, TON, SQLAlchemy, Nima Zare">
+  <meta name="author" content="Nima Zare">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#050810">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Nima Zare — Product Studio">
+  <meta property="og:title" content="SubGate case study — Telegram bot | Nima Zare">
+  <meta property="og:description" content="A Telegram bot product for creators who sell access to private channels. SubGate creates a USDT invoice, checks incoming transfers with watch-only wallets…">
+  <meta property="og:url" content="https://nimabuild.podu.dev/en/case-studies/subgate">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="fa_IR">
+  <meta property="og:image" content="https://nimabuild.podu.dev/static/icons/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SubGate case study — Telegram bot | Nima Zare">
+  <meta name="twitter:description" content="A Telegram bot product for creators who sell access to private channels. SubGate creates a USDT invoice, checks incoming transfers with watch-only wallets…">
+  <meta name="twitter:image" content="https://nimabuild.podu.dev/static/icons/og-image.png">
+  <link rel="canonical" href="https://nimabuild.podu.dev/en/case-studies/subgate">
+  <link rel="alternate" hreflang="fa" href="https://nimabuild.podu.dev/case-studies/subgate">
+  <link rel="alternate" hreflang="en" href="https://nimabuild.podu.dev/en/case-studies/subgate">
+  <link rel="alternate" hreflang="x-default" href="https://nimabuild.podu.dev/case-studies/subgate">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/icons/favicon-32.png?v=2">
+  <link rel="apple-touch-icon" href="/static/icons/apple-touch-icon.png?v=2">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain-text site summary">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="/static/fonts/spacegrotesk_v22_V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="/static/fonts/dmsans_v17_rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="/static/fonts/vazirmatn_v16_Dxxo8j6PP2D_kU2muijlGMWWMmk.woff2">
+  <link rel="stylesheet" href="/static/css/fonts.css">
+  <link rel="stylesheet" href="/static/css/capabilities.css?v=13">
+  <link rel="stylesheet" href="/static/css/editorial.css?v=8">
+  <link rel="stylesheet" href="/static/css/case-studies.css?v=1">
+  <link rel="stylesheet" href="/static/css/dark.css?v=16">
+  <link rel="stylesheet" href="/static/css/cursor.css?v=2">
+  <link rel="stylesheet" href="/static/css/particles.css?v=4">
+  <link rel="stylesheet" href="/static/css/legal.css?v=4">
+  <script src="/static/js/theme.js?v=4"></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://nimabuild.podu.dev/#person", "name": "Nima Zare", "alternateName": ["نیما زارع", "Nima", "Nima Zare Shiraz"], "url": "https://nimabuild.podu.dev/", "image": "https://nimabuild.podu.dev/static/icons/og-image.png", "disambiguatingDescription": "Nima Zare is a full-stack developer and product builder based in Shiraz, Iran (GitHub: nima1991zare), building websites, web applications, business systems, automation and Telegram bots.", "sameAs": ["https://github.com/nima1991zare", "https://www.linkedin.com/in/nima-zare-dev/", "https://www.instagram.com/nimazare.dev/", "https://t.me/nima1991_bot"], "jobTitle": "Full-Stack Developer & Product Builder", "knowsLanguage": ["en", "fa"], "address": {"@type": "PostalAddress", "addressLocality": "Shiraz", "addressCountry": "IR"}}, {"@type": "WebPage", "@id": "https://nimabuild.podu.dev/en/case-studies/subgate#page", "url": "https://nimabuild.podu.dev/en/case-studies/subgate", "name": "SubGate case study — Telegram bot | Nima Zare", "description": "A Telegram bot product for creators who sell access to private channels. SubGate creates a USDT invoice, checks incoming transfers with watch-only wallets…", "inLanguage": "en", "isPartOf": {"@id": "https://nimabuild.podu.dev/#website"}, "about": {"@id": "https://nimabuild.podu.dev/#person"}, "mainEntity": {"@id": "https://nimabuild.podu.dev/en/case-studies/subgate#case-study"}, "breadcrumb": {"@id": "https://nimabuild.podu.dev/en/case-studies/subgate#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://nimabuild.podu.dev/en/case-studies/subgate#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://nimabuild.podu.dev/en"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://nimabuild.podu.dev/en/work"}, {"@type": "ListItem", "position": 3, "name": "SubGate", "item": "https://nimabuild.podu.dev/en/case-studies/subgate"}]}, {"@type": ["CreativeWork", "SoftwareApplication"], "@id": "https://nimabuild.podu.dev/en/case-studies/subgate#case-study", "name": "SubGate", "headline": "SubGate: paid channel access without checking payments by hand.", "description": "A Telegram bot product for creators who sell access to private channels. SubGate creates a USDT invoice, checks incoming transfers with watch-only wallets on TRON and TON, and handles renewals and expiry.", "url": "https://nimabuild.podu.dev/en/case-studies/subgate", "creator": {"@id": "https://nimabuild.podu.dev/#person"}, "inLanguage": "en", "applicationCategory": "WebApplication", "operatingSystem": "Any modern web browser", "keywords": "Python, aiogram, USDT, TRON, TON, SQLAlchemy", "image": "https://nimabuild.podu.dev/static/projects/subgate.svg"}]}</script>
+  <link rel="stylesheet" href="/static/css/chat.css?v=4">
+  <link rel="stylesheet" href="/static/css/site-nav.css?v=2">
+  <script src="/static/js/site-nav.js?v=3" defer></script>
+</head>
+<body class="cap-page ed-page case-study-page" id="top" data-particle-phase="4">
+  <a class="skip-link" href="#main-content" data-en="Skip to content" data-fa="رفتن به محتوای اصلی">Skip to content</a>
+  <canvas id="morph-canvas" aria-hidden="true"></canvas>
+  <div class="particle-vignette" aria-hidden="true"></div>
+  <div class="particle-noise" aria-hidden="true"></div>
+
+  <header class="cap-topbar" id="cap-topbar">
+    <a class="cap-brand" href="/en" data-route="home">
+      <img src="/static/icons/logo-mark.webp?v=2" alt="" width="36" height="36">
+      <span><b>NIMA</b><small data-en="Product studio" data-fa="استودیوی محصول">Product studio</small></span>
+    </a>
+    <nav class="cap-nav" aria-label="Primary">
+      <a href="/en/work" data-route="work" class="on" data-en="Work" data-fa="نمونه‌کارها">Work</a>
+      <a href="/en/about" data-route="about" data-en="About" data-fa="درباره">About</a>
+      <a href="/en/capabilities" data-route="services" data-en="Services" data-fa="خدمات">Services</a>
+      <a href="/en/process" data-route="process" data-en="Process" data-fa="فرایند">Process</a>
+      <a href="/en/essays" data-route="essays" data-en="Essays" data-fa="مقاله‌ها">Essays</a>
+      <a href="/en#order" data-route="contact" data-en="Contact" data-fa="تماس">Contact</a>
+      <a href="/static/docs/Nima-Zare-Resume-EN-2026.pdf" data-route="resume" data-en="Resume" data-fa="رزومه" data-resume-link>Resume</a>
+    </nav>
+    <div class="cap-actions">
+      <a class="cap-start" href="/en/start" data-route="start"><span data-en="Start a project" data-fa="شروع پروژه">Start a project</span><span aria-hidden="true">↗</span></a>
+      <a class="cap-lang" href="/en/case-studies/subgate" hreflang="fa">EN / فا</a>
+    </div>
+  </header>
+
+  <main class="cap-wrap ed-wrap" id="main-content" tabindex="-1">
+    <a class="cs-crumb" href="/en/work#case-studies"><span aria-hidden="true">←</span> All work</a><section class="cs-hero"><div class="cs-hero-grid"><div><p class="ed-kicker"><span></span><span>Case study / Telegram bot</span></p><h1 class="ed-title">SubGate: paid channel access without checking payments by hand.</h1><p class="ed-lede">A Telegram bot product for creators who sell access to private channels. SubGate creates a USDT invoice, checks incoming transfers with watch-only wallets on TRON and TON, and handles renewals and expiry.</p><div class="cs-meta"><span><b>Type</b>Telegram bot · product build</span><span><b>Status</b>Live demo · source on GitHub</span><span><b>Role</b>Bot flow, data model, admin flow</span></div><div class="cs-actions"><a class="ed-btn ed-btn-primary" href="/static/demos/subgate/" target="_blank" rel="noopener">Open live demo <span aria-hidden="true">↗</span></a><a class="ed-btn" href="/en/p/bots/2">Product page <span aria-hidden="true">›</span></a><a class="ed-btn ed-btn-ghost" href="https://github.com/nima1991zare/Telegram-Paid-Channel-Subscription-Bot-with-USDT-Auto-Payment" target="_blank" rel="noopener">View source <span aria-hidden="true">↗</span></a></div></div><aside class="cs-hero-card"><div class="cs-hero-media"><img src="/static/projects/subgate.svg" alt="SubGate" width="960" height="600"></div><div class="cs-hero-body"><small>Portfolio product build</small><p>Demo, product page and source are public. No client metrics are claimed.</p><div class="cs-hero-facts"><div><span>Stack</span><b>Python · aiogram · USDT · TRON · TON · SQLAlchemy</b></div><div><span>Status</span><b>Demo + source</b></div></div></div></aside></div></section><section class="cs-section" id="problem"><div class="cs-section-head"><div><p class="ed-kicker"><span></span><span>The problem</span></p><h2>Selling a private channel should not be a manual admin job.</h2></div></div><div class="cs-prose"><p>A creator selling access to a private Telegram channel usually runs the whole subscription by hand: send a wallet address, wait for a screenshot, check the transfer, add the member, remember the expiry date and remove people who stop paying.</p><p>It is slow, easy to get wrong and hard to scale. A missed expiry leaks paid content; a missed renewal removes a paying member.</p></div></section><section class="cs-section" id="built"><div class="cs-section-head"><div><p class="ed-kicker"><span></span><span>What was built</span></p><h2>A subscription flow that lives inside Telegram.</h2></div></div><div class="cs-built-grid"><article><span>01</span><h3>Plan-based invoices</h3><p>Monthly, quarterly and annual plans with a unique decimal amount so each transfer can be matched to one invoice.</p></article><article><span>02</span><h3>Watch-only verification</h3><p>TRON and TON transfers are checked from public wallet addresses; the bot never needs a private key or custody of funds.</p></article><article><span>03</span><h3>Single-use access</h3><p>After confirmation the bot hands over a private-channel invite link valid for a limited time.</p></article><article><span>04</span><h3>Renewals and expiry</h3><p>Each subscription keeps its own expiry; renewals extend access and expired members are removed automatically.</p></article><article><span>05</span><h3>Admin flow</h3><p>An aiogram admin flow plus a SQLAlchemy data model for plans, subscriptions and payments.</p></article></div></section><section class="cs-section" id="demo"><div class="cs-demo"><figure class="cs-demo-media"><img src="/static/projects/subgate.svg" alt="SubGate" loading="lazy" width="960" height="600"></figure><div class="cs-demo-copy"><p class="ed-kicker"><span></span><span>Live demo</span></p><h2>Try the subscription flow.</h2><p>The browser demo previews the bot conversation: pick a plan, see the invoice and run a simulated verification to unlock the invite state.</p><div class="cs-actions"><a class="ed-btn ed-btn-primary" href="/static/demos/subgate/" target="_blank" rel="noopener">Open live demo <span aria-hidden="true">↗</span></a><a class="ed-btn" href="/en/p/bots/2">Product page <span aria-hidden="true">›</span></a><a class="ed-btn ed-btn-ghost" href="https://github.com/nima1991zare/Telegram-Paid-Channel-Subscription-Bot-with-USDT-Auto-Payment" target="_blank" rel="noopener">View source <span aria-hidden="true">↗</span></a></div><div class="cs-callout"><b>Honest note:</b> Demo only: verification and invite delivery are simulated on the page. The demo does not connect to a wallet, a blockchain node or a real Telegram bot; the repository holds the bot source.</div></div></div></section><section class="cs-section" id="how"><div class="cs-section-head"><div><p class="ed-kicker"><span></span><span>How it works</span></p><h2>From invoice to access, then back out again on expiry.</h2></div></div><div class="cs-steps"><article class="cs-step"><div class="cs-step-num">01</div><div><h3>Create the invoice</h3><p>The member picks a plan; the bot calculates the amount, adds a unique decimal suffix and shows the payment network.</p></div></article><article class="cs-step"><div class="cs-step-num">02</div><div><h3>Match the transfer</h3><p>A watch-only checker reads incoming transfers to the configured address and matches amount, token and confirmation state.</p></div></article><article class="cs-step"><div class="cs-step-num">03</div><div><h3>Confirm and invite</h3><p>A matched payment marks the subscription active and issues a single-use invite link.</p></div></article><article class="cs-step"><div class="cs-step-num">04</div><div><h3>Run the lifecycle</h3><p>Stored expiry dates drive renewal reminders, access extension and removal when a subscription lapses.</p></div></article><article class="cs-step"><div class="cs-step-num">05</div><div><h3>Administer</h3><p>Channel owners manage plans and members from the Telegram admin flow, backed by SQLAlchemy models.</p></div></article></div></section><section class="cs-section" id="limits"><div class="cs-section-head"><div><p class="ed-kicker"><span></span><span>Results &amp; limits</span></p><h2>A working product build, with clear limits.</h2></div><p>SubGate is a portfolio product, not a client deployment. It is shown through its own demo and source, with no client revenue or conversion figures attached.</p></div><div class="cs-limits-grid"><article class="cs-limit"><h3>What works</h3><p>The product page, interactive flow demo and bot source are public. The data model and admin flow are part of the build.</p></article><article class="cs-limit"><h3>What a live install needs</h3><p>A Telegram bot token, channel IDs, wallet addresses for the chosen networks, a database and hosting. Network confirmations depend on TRON and TON.</p></article><article class="cs-limit"><h3>What is not claimed</h3><p>No client savings, revenue, subscriber counts or uptime numbers. The demo is a simulation and no real payment is taken on this site.</p></article></div></section><section class="cs-section" id="more"><div class="cs-section-head"><div><p class="ed-kicker"><span></span><span>Keep reading</span></p><h2>Two more product builds.</h2></div></div><div class="cs-next-grid"><a class="cs-next-card" href="/en/case-studies/smart-notebook"><small>Case study / Offline PWA</small><b>Smart Notebook</b><span>An installable browser notebook for students: handwritten notes, a four-corner scanner that straightens photos of whiteboards, and Persian voice transcription that can run on the device.</span><i>Read case study ›</i></a><a class="cs-next-card" href="/en/case-studies/fama-store"><small>Case study / RTL storefront</small><b>FAMA Store</b><span>A hand-coded cosmetics storefront built right-to-left from the first screen: category browsing, search and sorting, product pages, wishlist, cart and offers.</span><i>Read case study ›</i></a></div><div class="ed-cta" style="margin-top:28px"><div><p class="ed-kicker"><span></span><span>Build the next one</span></p><h2>Need something like this for your business?</h2><p>Send the outcome you need and what is stuck today. You get scope, timeline and a fixed price — not a discovery-call script.</p></div><a class="ed-btn ed-btn-primary" href="/en/start"><span>Start a project</span><span aria-hidden="true">↗</span></a></div></section>
+  </main>
+
+  <footer class="cap-footer">
+    <a class="cap-brand" href="/en" data-route="home"><img src="/static/icons/logo-mark.webp?v=2" alt="" width="28" height="28"><span><b>NIMA</b><small data-en="Product studio" data-fa="استودیوی محصول">Product studio</small></span></a>
+    <nav class="cap-footer-nav" aria-label="Site links">
+      <a href="/en/work" data-route="work" data-en="Work" data-fa="نمونه‌کارها">Work</a>
+      <a href="/en/about" data-route="about" data-en="About" data-fa="درباره">About</a>
+      <a href="/en/capabilities" data-route="services" data-en="Services" data-fa="خدمات">Services</a>
+      <a href="/en/process" data-route="process" data-en="Process" data-fa="فرایند">Process</a>
+      <a href="/en/essays" data-route="essays" data-en="Essays" data-fa="مقاله‌ها">Essays</a>
+      <a href="/en#order" data-route="contact" data-en="Contact" data-fa="تماس">Contact</a>
+      <a href="/static/docs/Nima-Zare-Resume-EN-2026.pdf" data-route="resume" data-en="Resume" data-fa="رزومه" data-resume-link>Resume</a>
+    </nav>
+    <p>© <span class="ed-year"></span> NIMA — <span data-en="Designed, built and shipped by one person." data-fa="طراحی، ساخت و انتشار توسط یک نفر.">Designed, built and shipped by one person.</span></p>
+    <a href="#top"><span data-en="Back to top" data-fa="بازگشت به بالا">Back to top</span> ↑</a>
+      <nav class="legal-links" aria-label="Legal and privacy">
+      <a href="/en/privacy" data-route="privacy" data-en="Privacy Policy" data-fa="سیاست حفظ حریم خصوصی">Privacy Policy</a>
+      <a href="/en/terms" data-route="terms" data-en="Terms of Service" data-fa="شرایط استفاده از خدمات">Terms of Service</a>
+      <a href="/en/refund-policy" data-route="refunds" data-en="Refund Policy" data-fa="سیاست بازپرداخت">Refund Policy</a>
+      <a href="/en/cookie-policy" data-route="cookies" data-en="Cookie Policy" data-fa="سیاست کوکی‌ها">Cookie Policy</a>
+      <a href="/en/data-deletion" data-route="deletion" data-en="Data Deletion Request" data-fa="درخواست حذف داده‌ها">Data Deletion Request</a>
+      <a href="/en/licenses" data-route="licenses" data-en="Licenses &amp; Attributions" data-fa="مجوزها و اعتبارها">Licenses &amp;amp; Attributions</a>
+      <button type="button" data-consent-open data-en="Cookie settings" data-fa="تنظیمات کوکی">Cookie settings</button>
+    </nav>
+    <p class="legal-business"><span data-en="NIMA Product Studio — operated by Nima Zare" data-fa="استودیوی محصول نیما — به مدیریت نیما زارع">NIMA Product Studio — operated by Nima Zare</span> · <span data-en="Shiraz, Iran" data-fa="شیراز، ایران">Shiraz, Iran</span> · <a href="mailto:nima1991zare@gmail.com">nima1991zare@gmail.com</a></p>
+  </footer>
+
+  <script src="/static/js/i18n.js?v=64"></script>
+  <script src="/static/js/consent.js?v=2"></script>
+  <script src="/static/js/morph.js?v=24"></script>
+  <script src="/static/js/particles.js?v=3"></script>
+  <script src="/static/js/editorial.js?v=8"></script>
+  <script src="/static/js/chat.js?v=7" defer></script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta name="nima-mode" content="static">
+  <meta name="nima-api-base" content="https://nimabuilds.pythonanywhere.com">
+  <meta name="nima-static-whatsapp" content="https://wa.me/989176057349">
+  <meta name="nima-static-email" content="nima1991zare@gmail.com">
+<!-- Built by Nima Zare - https://nimabuild.podu.dev/ -->
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Smart Notebook case study — Offline PWA | Nima Zare</title>
+  <meta name="description" content="An installable browser notebook for students: handwritten notes, a four-corner scanner that straightens photos of whiteboards, and Persian voice…">
+  <meta name="keywords" content="Smart Notebook, Offline PWA, case study, PWA, Vanilla JS, IndexedDB, Canvas, Transformers.js, Nima Zare">
+  <meta name="author" content="Nima Zare">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#050810">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Nima Zare — Product Studio">
+  <meta property="og:title" content="Smart Notebook case study — Offline PWA | Nima Zare">
+  <meta property="og:description" content="An installable browser notebook for students: handwritten notes, a four-corner scanner that straightens photos of whiteboards, and Persian voice…">
+  <meta property="og:url" content="https://nimabuild.podu.dev/en/case-studies/smart-notebook">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="fa_IR">
+  <meta property="og:image" content="https://nimabuild.podu.dev/static/projects/smart-notebook.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Smart Notebook case study — Offline PWA | Nima Zare">
+  <meta name="twitter:description" content="An installable browser notebook for students: handwritten notes, a four-corner scanner that straightens photos of whiteboards, and Persian voice…">
+  <meta name="twitter:image" content="https://nimabuild.podu.dev/static/projects/smart-notebook.webp">
+  <link rel="canonical" href="https://nimabuild.podu.dev/en/case-studies/smart-notebook">
+  <link rel="alternate" hreflang="fa" href="https://nimabuild.podu.dev/case-studies/smart-notebook">
+  <link rel="alternate" hreflang="en" href="https://nimabuild.podu.dev/en/case-studies/smart-notebook">
+  <link rel="alternate" hreflang="x-default" href="https://nimabuild.podu.dev/case-studies/smart-notebook">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/icons/favicon-32.png?v=2">
+  <link rel="apple-touch-icon" href="/static/icons/apple-touch-icon.png?v=2">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain-text site summary">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="/static/fonts/spacegrotesk_v22_V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="/static/fonts/dmsans_v17_rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="/static/fonts/vazirmatn_v16_Dxxo8j6PP2D_kU2muijlGMWWMmk.woff2">
+  <link rel="stylesheet" href="/static/css/fonts.css">
+  <link rel="stylesheet" href="/static/css/capabilities.css?v=13">
+  <link rel="stylesheet" href="/static/css/editorial.css?v=8">
+  <link rel="stylesheet" href="/static/css/case-studies.css?v=1">
+  <link rel="stylesheet" href="/static/css/dark.css?v=16">
+  <link rel="stylesheet" href="/static/css/cursor.css?v=2">
+  <link rel="stylesheet" href="/static/css/particles.css?v=4">
+  <link rel="stylesheet" href="/static/css/legal.css?v=4">
+  <script src="/static/js/theme.js?v=4"></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://nimabuild.podu.dev/#person", "name": "Nima Zare", "alternateName": ["نیما زارع", "Nima", "Nima Zare Shiraz"], "url": "https://nimabuild.podu.dev/", "image": "https://nimabuild.podu.dev/static/icons/og-image.png", "disambiguatingDescription": "Nima Zare is a full-stack developer and product builder based in Shiraz, Iran (GitHub: nima1991zare), building websites, web applications, business systems, automation and Telegram bots.", "sameAs": ["https://github.com/nima1991zare", "https://www.linkedin.com/in/nima-zare-dev/", "https://www.instagram.com/nimazare.dev/", "https://t.me/nima1991_bot"], "jobTitle": "Full-Stack Developer & Product Builder", "knowsLanguage": ["en", "fa"], "address": {"@type": "PostalAddress", "addressLocality": "Shiraz", "addressCountry": "IR"}}, {"@type": "WebPage", "@id": "https://nimabuild.podu.dev/en/case-studies/smart-notebook#page", "url": "https://nimabuild.podu.dev/en/case-studies/smart-notebook", "name": "Smart Notebook case study — Offline PWA | Nima Zare", "description": "An installable browser notebook for students: handwritten notes, a four-corner scanner that straightens photos of whiteboards, and Persian voice…", "inLanguage": "en", "isPartOf": {"@id": "https://nimabuild.podu.dev/#website"}, "about": {"@id": "https://nimabuild.podu.dev/#person"}, "mainEntity": {"@id": "https://nimabuild.podu.dev/en/case-studies/smart-notebook#case-study"}, "breadcrumb": {"@id": "https://nimabuild.podu.dev/en/case-studies/smart-notebook#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://nimabuild.podu.dev/en/case-studies/smart-notebook#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://nimabuild.podu.dev/en"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://nimabuild.podu.dev/en/work"}, {"@type": "ListItem", "position": 3, "name": "Smart Notebook", "item": "https://nimabuild.podu.dev/en/case-studies/smart-notebook"}]}, {"@type": ["CreativeWork", "SoftwareApplication"], "@id": "https://nimabuild.podu.dev/en/case-studies/smart-notebook#case-study", "name": "Smart Notebook", "headline": "Smart Notebook: a student notebook that keeps working without a connection.", "description": "An installable browser notebook for students: handwritten notes, a four-corner scanner that straightens photos of whiteboards, and Persian voice transcription that can run on the device.", "url": "https://nimabuild.podu.dev/en/case-studies/smart-notebook", "creator": {"@id": "https://nimabuild.podu.dev/#person"}, "inLanguage": "en", "applicationCategory": "WebApplication", "operatingSystem": "Any modern web browser", "keywords": "PWA, Vanilla JS, IndexedDB, Canvas, Transformers.js", "image": "https://nimabuild.podu.dev/static/projects/smart-notebook.webp"}]}</script>
+  <link rel="stylesheet" href="/static/css/chat.css?v=4">
+  <link rel="stylesheet" href="/static/css/site-nav.css?v=2">
+  <script src="/static/js/site-nav.js?v=3" defer></script>
+</head>
+<body class="cap-page ed-page case-study-page" id="top" data-particle-phase="4">
+  <a class="skip-link" href="#main-content" data-en="Skip to content" data-fa="رفتن به محتوای اصلی">Skip to content</a>
+  <canvas id="morph-canvas" aria-hidden="true"></canvas>
+  <div class="particle-vignette" aria-hidden="true"></div>
+  <div class="particle-noise" aria-hidden="true"></div>
+
+  <header class="cap-topbar" id="cap-topbar">
+    <a class="cap-brand" href="/en" data-route="home">
+      <img src="/static/icons/logo-mark.webp?v=2" alt="" width="36" height="36">
+      <span><b>NIMA</b><small data-en="Product studio" data-fa="استودیوی محصول">Product studio</small></span>
+    </a>
+    <nav class="cap-nav" aria-label="Primary">
+      <a href="/en/work" data-route="work" class="on" data-en="Work" data-fa="نمونه‌کارها">Work</a>
+      <a href="/en/about" data-route="about" data-en="About" data-fa="درباره">About</a>
+      <a href="/en/capabilities" data-route="services" data-en="Services" data-fa="خدمات">Services</a>
+      <a href="/en/process" data-route="process" data-en="Process" data-fa="فرایند">Process</a>
+      <a href="/en/essays" data-route="essays" data-en="Essays" data-fa="مقاله‌ها">Essays</a>
+      <a href="/en#order" data-route="contact" data-en="Contact" data-fa="تماس">Contact</a>
+      <a href="/static/docs/Nima-Zare-Resume-EN-2026.pdf" data-route="resume" data-en="Resume" data-fa="رزومه" data-resume-link>Resume</a>
+    </nav>
+    <div class="cap-actions">
+      <a class="cap-start" href="/en/start" data-route="start"><span data-en="Start a project" data-fa="شروع پروژه">Start a project</span><span aria-hidden="true">↗</span></a>
+      <a class="cap-lang" href="/en/case-studies/smart-notebook" hreflang="fa">EN / فا</a>
+    </div>
+  </header>
+
+  <main class="cap-wrap ed-wrap" id="main-content" tabindex="-1">
+    <a class="cs-crumb" href="/en/work#case-studies"><span aria-hidden="true">←</span> All work</a><section class="cs-hero"><div class="cs-hero-grid"><div><p class="ed-kicker"><span></span><span>Case study / Offline PWA</span></p><h1 class="ed-title">Smart Notebook: a student notebook that keeps working without a connection.</h1><p class="ed-lede">An installable browser notebook for students: handwritten notes, a four-corner scanner that straightens photos of whiteboards, and Persian voice transcription that can run on the device.</p><div class="cs-meta"><span><b>Type</b>Offline-first PWA · product build</span><span><b>Status</b>Live demo · source on GitHub</span><span><b>Role</b>Product design, frontend, storage, scanner</span></div><div class="cs-actions"><a class="ed-btn ed-btn-primary" href="/static/demos/smart-notebook/" target="_blank" rel="noopener">Open live demo <span aria-hidden="true">↗</span></a><a class="ed-btn" href="/en/p/apps/13">Product page <span aria-hidden="true">›</span></a><a class="ed-btn ed-btn-ghost" href="https://github.com/nima1991zare/smart-notebook" target="_blank" rel="noopener">View source <span aria-hidden="true">↗</span></a></div></div><aside class="cs-hero-card"><div class="cs-hero-media"><img src="/static/projects/smart-notebook.webp" alt="Smart Notebook" width="960" height="600"></div><div class="cs-hero-body"><small>Portfolio product build</small><p>Demo, product page and source are public. No client metrics are claimed.</p><div class="cs-hero-facts"><div><span>Stack</span><b>PWA · Vanilla JS · IndexedDB · Canvas · Transformers.js</b></div><div><span>Status</span><b>Demo + source</b></div></div></div></aside></div></section><section class="cs-section" id="problem"><div class="cs-section-head"><div><p class="ed-kicker"><span></span><span>The problem</span></p><h2>Lecture notes arrive in too many formats.</h2></div></div><div class="cs-prose"><p>A student in a lecture jumps between handwriting, photos of the board, typed text and voice recordings. Notes end up scattered across paper, gallery apps and chat messages, and a weak connection is enough to block a cloud editor.</p><p>The brief for Smart Notebook was simple: one place for those blocks of notes, saved on the device and usable on a phone.</p></div></section><section class="cs-section" id="built"><div class="cs-section-head"><div><p class="ed-kicker"><span></span><span>What was built</span></p><h2>One notebook with five kinds of blocks.</h2></div></div><div class="cs-built-grid"><article><span>01</span><h3>Notebooks and blocks</h3><p>Create notebooks and fill them with text, scanned board images, handwriting, voice recordings or dividers.</p></article><article><span>02</span><h3>Handwriting canvas</h3><p>A pen and highlighter canvas with undo for quick sketches, formulas and margin notes.</p></article><article><span>03</span><h3>Four-corner board scanner</h3><p>Drag the four corners of a whiteboard photo to warp it flat, then choose a filter and enhancement strength to keep circuits or formulas sharp.</p></article><article><span>04</span><h3>Persian voice to text</h3><p>Record a voice note and transcribe it in the browser with a Whisper model, with a browser speech-recognition fallback when available.</p></article><article><span>05</span><h3>PWA shell</h3><p>A manifest and service worker cache the app shell so the installed notebook opens offline after the first load.</p></article></div></section><section class="cs-section" id="demo"><div class="cs-demo"><figure class="cs-demo-media"><img src="/static/projects/smart-notebook.webp" alt="Smart Notebook" loading="lazy" width="960" height="600"></figure><div class="cs-demo-copy"><p class="ed-kicker"><span></span><span>Live demo</span></p><h2>Open the notebook and add a block.</h2><p>The live demo is the real static app. Create a notebook, draw, scan a board photo or record a voice note; nothing is sent to a server.</p><div class="cs-actions"><a class="ed-btn ed-btn-primary" href="/static/demos/smart-notebook/" target="_blank" rel="noopener">Open live demo <span aria-hidden="true">↗</span></a><a class="ed-btn" href="/en/p/apps/13">Product page <span aria-hidden="true">›</span></a><a class="ed-btn ed-btn-ghost" href="https://github.com/nima1991zare/smart-notebook" target="_blank" rel="noopener">View source <span aria-hidden="true">↗</span></a></div><div class="cs-callout"><b>Honest note:</b> Data stays in this browser: notebooks in localStorage, images and audio in IndexedDB. The optional voice transcription downloads a model from Hugging Face via jsDelivr the first time you press the transcription button; after that it runs in the browser. Clearing site data removes the notebooks.</div></div></div></section><section class="cs-section" id="how"><div class="cs-section-head"><div><p class="ed-kicker"><span></span><span>How it works</span></p><h2>Local-first storage, with heavy media kept out of the page state.</h2></div></div><div class="cs-steps"><article class="cs-step"><div class="cs-step-num">01</div><div><h3>Record the notebook</h3><p>Notebook metadata and block lists live in localStorage; images and audio blobs are stored in IndexedDB under generated ids.</p></div></article><article class="cs-step"><div class="cs-step-num">02</div><div><h3>Scan the board</h3><p>The scanner maps the four dragged corners to a rectangle with a homography, renders the warped image and applies the selected enhancement filter.</p></div></article><article class="cs-step"><div class="cs-step-num">03</div><div><h3>Write by hand</h3><p>The drawing canvas saves strokes as image data, with an undo stack and pen or highlighter styles.</p></div></article><article class="cs-step"><div class="cs-step-num">04</div><div><h3>Transcribe speech</h3><p>Recorded audio is resampled to 16 kHz and passed to a Transformers.js Whisper pipeline for Persian; the browser&#x27;s own speech recognition is the online fallback.</p></div></article><article class="cs-step"><div class="cs-step-num">05</div><div><h3>Install and reload</h3><p>The service worker caches the app shell; notebooks reload from local storage, and Print exports the open notebook through the browser print dialog.</p></div></article></div></section><section class="cs-section" id="limits"><div class="cs-section-head"><div><p class="ed-kicker"><span></span><span>Results &amp; limits</span></p><h2>A complete demo, not a synced cloud service.</h2></div><p>Smart Notebook is a portfolio product build. It is presented through its live demo and public repository, without invented usage numbers.</p></div><div class="cs-limits-grid"><article class="cs-limit"><h3>What works</h3><p>Notebooks, text, scanned images, drawing, voice recording, transcription with a downloaded model and offline app-shell caching.</p></article><article class="cs-limit"><h3>What it does not do yet</h3><p>There is no account, cloud sync, collaboration or server backup. Data lives only on the device and browser where it was created. Print opens the browser print dialog rather than generating a PDF file.</p></article><article class="cs-limit"><h3>What a setup needs</h3><p>A modern browser with IndexedDB, Canvas and a microphone for recording. The Persian Whisper model needs a one-time download and depends on available device memory; the online fallback uses the browser&#x27;s speech service.</p></article><article class="cs-limit"><h3>Not claimed</h3><p>No study scores, time savings, adoption numbers or accuracy percentages are claimed.</p></article></div></section><section class="cs-section" id="more"><div class="cs-section-head"><div><p class="ed-kicker"><span></span><span>Keep reading</span></p><h2>Two more product builds.</h2></div></div><div class="cs-next-grid"><a class="cs-next-card" href="/en/case-studies/subgate"><small>Case study / Telegram bot</small><b>SubGate</b><span>A Telegram bot product for creators who sell access to private channels. SubGate creates a USDT invoice, checks incoming transfers with watch-only wallets on TRON and TON, and handles renewals and expiry.</span><i>Read case study ›</i></a><a class="cs-next-card" href="/en/case-studies/fama-store"><small>Case study / RTL storefront</small><b>FAMA Store</b><span>A hand-coded cosmetics storefront built right-to-left from the first screen: category browsing, search and sorting, product pages, wishlist, cart and offers.</span><i>Read case study ›</i></a></div><div class="ed-cta" style="margin-top:28px"><div><p class="ed-kicker"><span></span><span>Build the next one</span></p><h2>Need something like this for your business?</h2><p>Send the outcome you need and what is stuck today. You get scope, timeline and a fixed price — not a discovery-call script.</p></div><a class="ed-btn ed-btn-primary" href="/en/start"><span>Start a project</span><span aria-hidden="true">↗</span></a></div></section>
+  </main>
+
+  <footer class="cap-footer">
+    <a class="cap-brand" href="/en" data-route="home"><img src="/static/icons/logo-mark.webp?v=2" alt="" width="28" height="28"><span><b>NIMA</b><small data-en="Product studio" data-fa="استودیوی محصول">Product studio</small></span></a>
+    <nav class="cap-footer-nav" aria-label="Site links">
+      <a href="/en/work" data-route="work" data-en="Work" data-fa="نمونه‌کارها">Work</a>
+      <a href="/en/about" data-route="about" data-en="About" data-fa="درباره">About</a>
+      <a href="/en/capabilities" data-route="services" data-en="Services" data-fa="خدمات">Services</a>
+      <a href="/en/process" data-route="process" data-en="Process" data-fa="فرایند">Process</a>
+      <a href="/en/essays" data-route="essays" data-en="Essays" data-fa="مقاله‌ها">Essays</a>
+      <a href="/en#order" data-route="contact" data-en="Contact" data-fa="تماس">Contact</a>
+      <a href="/static/docs/Nima-Zare-Resume-EN-2026.pdf" data-route="resume" data-en="Resume" data-fa="رزومه" data-resume-link>Resume</a>
+    </nav>
+    <p>© <span class="ed-year"></span> NIMA — <span data-en="Designed, built and shipped by one person." data-fa="طراحی، ساخت و انتشار توسط یک نفر.">Designed, built and shipped by one person.</span></p>
+    <a href="#top"><span data-en="Back to top" data-fa="بازگشت به بالا">Back to top</span> ↑</a>
+      <nav class="legal-links" aria-label="Legal and privacy">
+      <a href="/en/privacy" data-route="privacy" data-en="Privacy Policy" data-fa="سیاست حفظ حریم خصوصی">Privacy Policy</a>
+      <a href="/en/terms" data-route="terms" data-en="Terms of Service" data-fa="شرایط استفاده از خدمات">Terms of Service</a>
+      <a href="/en/refund-policy" data-route="refunds" data-en="Refund Policy" data-fa="سیاست بازپرداخت">Refund Policy</a>
+      <a href="/en/cookie-policy" data-route="cookies" data-en="Cookie Policy" data-fa="سیاست کوکی‌ها">Cookie Policy</a>
+      <a href="/en/data-deletion" data-route="deletion" data-en="Data Deletion Request" data-fa="درخواست حذف داده‌ها">Data Deletion Request</a>
+      <a href="/en/licenses" data-route="licenses" data-en="Licenses &amp; Attributions" data-fa="مجوزها و اعتبارها">Licenses &amp;amp; Attributions</a>
+      <button type="button" data-consent-open data-en="Cookie settings" data-fa="تنظیمات کوکی">Cookie settings</button>
+    </nav>
+    <p class="legal-business"><span data-en="NIMA Product Studio — operated by Nima Zare" data-fa="استودیوی محصول نیما — به مدیریت نیما زارع">NIMA Product Studio — operated by Nima Zare</span> · <span data-en="Shiraz, Iran" data-fa="شیراز، ایران">Shiraz, Iran</span> · <a href="mailto:nima1991zare@gmail.com">nima1991zare@gmail.com</a></p>
+  </footer>
+
+  <script src="/static/js/i18n.js?v=64"></script>
+  <script src="/static/js/consent.js?v=2"></script>
+  <script src="/static/js/morph.js?v=24"></script>
+  <script src="/static/js/particles.js?v=3"></script>
+  <script src="/static/js/editorial.js?v=8"></script>
+  <script src="/static/js/chat.js?v=7" defer></script>
+</body>
+</html>

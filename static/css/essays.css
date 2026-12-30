@@ -1,0 +1,163 @@
+/* Built by Nima Zare - https://nimabuild.podu.dev/ */
+/* Essays index + essay detail — scalable, dark-only NIMA glass identity. */
+.essays-page .essays-hero { padding-bottom: clamp(28px, 4vw, 46px); }
+.essays-page .essays-hero .ed-title { max-width: 18ch; }
+.essays-page .essays-list { display: grid; gap: clamp(14px, 2vw, 20px); padding-bottom: 72px; }
+
+/* ---------------- index card ---------------- */
+.essays-page .essay-card {
+  display: grid;
+  grid-template-columns: 230px minmax(0, 1fr);
+  gap: clamp(16px, 2.4vw, 28px);
+  align-items: center;
+  padding: clamp(15px, 2vw, 22px);
+  border: 1px solid rgba(170, 198, 255, .17);
+  border-radius: 24px;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(46, 91, 255, .14), transparent 44%),
+    linear-gradient(155deg, rgba(255, 255, 255, .06), rgba(255, 255, 255, .018));
+  box-shadow: 0 26px 70px rgba(0, 0, 34, .38), inset 0 1px 0 rgba(255, 255, 255, .07);
+}
+.essays-page .essay-cover {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 3 / 4.15;
+  border-radius: 16px;
+  border: 1px solid rgba(180, 205, 255, .2);
+  background: #fff;
+  box-shadow: 0 18px 40px rgba(0, 0, 20, .45);
+}
+.essays-page .essay-cover img {
+  display: block; width: 100%; height: 100%; object-fit: cover; object-position: top center;
+  transition: transform .3s ease;
+}
+.essays-page .essay-cover:hover img { transform: scale(1.025); }
+.essays-page .essay-cover-tag {
+  position: absolute; inset-inline-start: 10px; bottom: 10px;
+  padding: 5px 9px; border-radius: 999px;
+  background: rgba(5, 10, 24, .82); border: 1px solid rgba(160, 186, 255, .3);
+  color: #dbe6ff; font-family: var(--font-m); font-size: 8.5px; letter-spacing: .04em;
+  backdrop-filter: blur(8px);
+}
+.essays-page .essay-card-body { min-width: 0; }
+.essays-page .essay-card-meta {
+  margin: 0 0 8px; color: var(--muted-2);
+  font-family: var(--font-m); font-size: 8.5px; letter-spacing: .1em; text-transform: uppercase;
+}
+.essays-page .essay-status {
+  display: inline-flex; align-items: center; gap: 5px; margin-inline-start: 6px;
+  padding: 2px 8px; border-radius: 999px;
+  border: 1px solid rgba(255, 190, 100, .32); background: rgba(255, 170, 40, .08);
+  color: #ffd28a; font-family: var(--font-b); font-size: 9px; font-weight: 600;
+  letter-spacing: 0; text-transform: none; vertical-align: middle;
+}
+.essay-detail-page .essay-meta .essay-status { margin-inline-start: 0; }
+.essay-detail-page .essay-meta .essay-status::before { display: none; }
+.essays-page .essay-card h2 {
+  margin: 0 0 8px; font-family: var(--font-d);
+  font-size: clamp(23px, 2.8vw, 36px); font-weight: 600; line-height: 1.18; letter-spacing: -.03em;
+}
+.essays-page .essay-card h2 a { color: #fff; text-decoration: none; }
+.essays-page .essay-card h2 a:hover { color: #b9ceff; }
+html[dir="rtl"] .essays-page .essay-card h2 { line-height: 1.38; letter-spacing: -.01em; }
+.essays-page .essay-official {
+  margin: 0 0 10px; color: var(--muted-2); font-size: 10px; line-height: 1.65;
+}
+.essays-page .essay-desc {
+  margin: 0; color: var(--muted); font-size: 12.5px; line-height: 1.85; max-width: 76ch;
+}
+.essays-page .essay-result-chips {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 7px; margin-top: 15px;
+}
+.essays-page .essay-chip {
+  padding: 9px 10px; border-radius: 12px;
+  border: 1px solid rgba(150, 178, 255, .16);
+  background: rgba(255, 255, 255, .035);
+}
+.essays-page .essay-chip b {
+  display: block; direction: ltr; unicode-bidi: isolate;
+  color: #fff; font-family: var(--font-d); font-size: 15px; font-weight: 600; letter-spacing: -.02em;
+}
+.essays-page .essay-chip span { display: block; margin-top: 2px; color: var(--muted-2); font-size: 9px; line-height: 1.4; }
+.essays-page .essay-card-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+
+/* ---------------- detail page ---------------- */
+.essay-detail-page .essay-crumb {
+  display: inline-flex; align-items: center; gap: 7px; margin-bottom: 22px;
+  color: var(--muted-2); font-family: var(--font-m); font-size: 9.5px; letter-spacing: .06em; text-transform: uppercase;
+}
+.essay-detail-page .essay-crumb:hover { color: #fff; }
+.essay-detail-page .essay-hero { max-width: 1080px; padding-bottom: clamp(30px, 4vw, 46px); }
+.essay-detail-page .essay-hero .ed-title { max-width: 16ch; }
+html[dir="rtl"] .essay-detail-page .essay-hero .ed-title { max-width: 18ch; }
+.essay-detail-page .essay-official {
+  margin: 16px 0 0; max-width: 76ch; color: var(--muted-2); font-size: 11.5px; line-height: 1.7;
+}
+.essay-detail-page .essay-hero .ed-lede { margin-top: 16px; }
+.essay-detail-page .essay-meta {
+  display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 18px; color: var(--muted-2); font-size: 10px;
+}
+.essay-detail-page .essay-meta span { display: inline-flex; align-items: center; gap: 7px; }
+.essay-detail-page .essay-meta span::before {
+  content: ""; width: 4px; height: 4px; border-radius: 50%; background: var(--acid);
+}
+.essay-detail-page .essay-detail-section { padding-block: clamp(30px, 4.5vw, 56px); border-top: 1px solid var(--line); }
+.essay-detail-page .essay-detail-grid {
+  display: grid; grid-template-columns: minmax(220px, .56fr) minmax(0, 1.44fr); gap: clamp(16px, 2.6vw, 30px);
+  align-items: start;
+}
+.essay-detail-page .essay-paper-card {
+  padding: 12px; border: 1px solid rgba(170, 198, 255, .18); border-radius: 22px;
+  background: linear-gradient(155deg, rgba(255, 255, 255, .06), rgba(255, 255, 255, .018));
+  box-shadow: 0 24px 60px rgba(0, 0, 34, .38);
+}
+.essay-detail-page .essay-paper-cover {
+  display: block; overflow: hidden; border-radius: 13px; border: 1px solid rgba(180, 205, 255, .18);
+  background: #fff; box-shadow: 0 12px 30px rgba(0, 0, 20, .35);
+}
+.essay-detail-page .essay-paper-cover img { display: block; width: 100%; height: auto; }
+.essay-detail-page .essay-paper-meta {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  padding: 11px 4px 3px; color: var(--muted-2); font-family: var(--font-m); font-size: 8.5px;
+  letter-spacing: .08em; text-transform: uppercase;
+}
+.essay-detail-page .essay-fixes {
+  padding: clamp(16px, 2vw, 24px);
+  border: 1px solid rgba(170, 198, 255, .17); border-radius: 22px;
+  background: linear-gradient(155deg, rgba(12, 24, 58, .62), rgba(5, 9, 22, .5));
+}
+.essay-detail-page .essay-fixes h2 {
+  margin: 8px 0 14px; color: #fff; font-family: var(--font-d);
+  font-size: clamp(23px, 2.7vw, 34px); font-weight: 600; line-height: 1.2; letter-spacing: -.03em;
+}
+html[dir="rtl"] .essay-detail-page .essay-fixes h2 { line-height: 1.35; letter-spacing: -.01em; }
+.essay-detail-page .essay-fixes-list { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.essay-detail-page .essay-fix {
+  display: flex; align-items: flex-start; gap: 10px;
+  padding: 11px 12px; border-radius: 14px;
+  border: 1px solid rgba(150, 178, 255, .14); background: rgba(255, 255, 255, .03);
+}
+.essay-detail-page .essay-fix-num {
+  flex: 0 0 auto; width: 23px; height: 23px; border-radius: 8px;
+  display: grid; place-items: center; color: #fff; font-family: var(--font-m); font-size: 9px;
+  background: linear-gradient(135deg, rgba(46, 91, 255, .86), rgba(0, 0, 139, .9));
+}
+.essay-detail-page .essay-fix b { display: block; color: #fff; font-size: 11.5px; font-weight: 600; }
+.essay-detail-page .essay-fix span { display: block; margin-top: 2px; color: var(--muted); font-size: 10.5px; line-height: 1.65; }
+.essay-detail-page .essay-fixes-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.essay-detail-page .essay-back { margin-top: 26px; }
+.essay-detail-page .rs-compare { margin-top: 0; }
+
+@media (max-width: 900px) {
+  .essays-page .essay-card { grid-template-columns: 160px minmax(0, 1fr); }
+  .essays-page .essay-result-chips { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .essay-detail-page .essay-detail-grid { grid-template-columns: 1fr; }
+  .essay-detail-page .essay-paper-card { max-width: 320px; }
+}
+@media (max-width: 620px) {
+  .essays-page .essay-card { grid-template-columns: 1fr; }
+  .essays-page .essay-cover { max-width: 210px; }
+  .essays-page .essay-result-chips { grid-template-columns: 1fr 1fr; }
+  .essays-page .essay-card-actions .ed-btn { flex: 1 1 auto; }
+}
